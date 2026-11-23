@@ -58,7 +58,7 @@ class ClarificationTests(unittest.TestCase):
         self.assertTrue(next(x for x in r.specification_rows if x['key']=='main_flow')['values'])
         self.assertEqual(RequirementClarification.query.one().status,'applied')
         html=self.client.get(f'/interviews/{i.id}').get_data(as_text=True)
-        self.assertIn('Versión 1',html)
+        self.assertIn('Entrevista inicial',html)
         self.assertIn('Aclaración 1',html)
         html=self.client.get(f'/interviews/{i.id}/requirements').get_data(as_text=True)
         self.assertIn('Transcribir y actualizar este RF',html)

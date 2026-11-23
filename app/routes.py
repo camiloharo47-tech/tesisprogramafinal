@@ -58,6 +58,95 @@ main = Blueprint(
 )
 
 
+@main.route('/interviews/<int:interview_id>/improve', methods=['POST'])
+@main.route('/clarifications/<int:clarification_id>/improve', methods=['POST'])
+def improve_transcript(interview_id=None, clarification_id=None):
+    from app.models import TranscriptionCorrection
+    from app.services.transcription_correction import improve_transcription
+    item = RequirementClarification.query.get_or_404(clarification_id) if clarification_id else None
+    interview = Interview.query.get_or_404(item.interview_id if item else interview_id)
+    if item and RequirementClarification.query.filter(
+            RequirementClarification.requirement_id == item.requirement_id,
+            RequirementClarification.id > item.id).first():
+        flash('Mejora la aclaración más reciente de este RF para conservar sus cambios posteriores.', 'info')
+        return redirect(url_for('main.interview_detail', interview_id=interview.id))
+    source = item.transcription if item else (interview.corrected_transcription or
+             interview.original_transcription or interview.transcription)
+    try:
+        proposed = improve_transcription(source)
+        if proposed.strip() == source.strip():
+            flash('No se detectaron correcciones claras. Se conserva el texto actual.', 'info')
+            return redirect(url_for('main.interview_detail', interview_id=interview.id))
+        correction = TranscriptionCorrection(interview_id=interview.id,
+            clarification_id=item.id if item else None, original=source, proposed=proposed)
+        db.session.add(correction)
+        db.session.commit()
+        return redirect(url_for('main.transcript_proposal', correction_id=correction.id))
+    except Exception as error:
+        db.session.rollback()
+        flash('No se pudo mejorar la transcripción: ' + str(error), 'warning')
+        return redirect(url_for('main.interview_detail', interview_id=interview.id))
+
+
+@main.route('/transcription-corrections/<int:correction_id>', methods=['GET', 'POST'])
+def transcript_proposal(correction_id):
+    from app.models import TranscriptionCorrection
+    from app.services.clarification_service import consolidate, apply_clarification
+    correction = TranscriptionCorrection.query.get_or_404(correction_id)
+    interview = Interview.query.get_or_404(correction.interview_id)
+    item = RequirementClarification.query.get_or_404(correction.clarification_id) if correction.clarification_id else None
+    if request.method == 'GET':
+        return render_template('transcription_correction.html', correction=correction, interview=interview, item=item)
+    if correction.applied:
+        flash('Esta propuesta ya fue aplicada.', 'info')
+        return redirect(url_for('main.interview_detail', interview_id=interview.id))
+    current = item.transcription if item else (interview.corrected_transcription or
+              interview.original_transcription or interview.transcription)
+    if current != correction.original:
+        flash('El texto cambió después de generar esta propuesta. Genera una nueva corrección.', 'warning')
+        return redirect(url_for('main.interview_detail', interview_id=interview.id))
+    if item:
+        if RequirementClarification.query.filter(
+                RequirementClarification.requirement_id == item.requirement_id,
+                RequirementClarification.id > item.id).first():
+            flash('Este RF tiene aclaraciones posteriores. Mejora la más reciente para conservar sus cambios.', 'warning')
+            return redirect(url_for('main.interview_detail', interview_id=interview.id))
+        # Keep the original clarification and its evidence. The correction is an
+        # explicitly labelled subsequent contribution, never a replacement audio.
+        corrected = RequirementClarification(requirement_id=item.requirement_id,
+            interview_id=interview.id, code=item.code, audio_path=item.audio_path,
+            transcription=correction.proposed, fields='[]', status='pending', correction_of_id=item.id)
+        if item.status != 'applied':
+            item.status = 'superseded'
+        db.session.add(corrected)
+        db.session.flush()
+        consolidate(interview)
+    else:
+        if interview.original_transcription is None:
+            interview.original_transcription = interview.transcription
+        interview.corrected_transcription = correction.proposed
+        if interview.clarifications:
+            consolidate(interview)
+        else:
+            interview.transcription = correction.proposed
+    correction.applied = True
+    db.session.commit()
+    if item:
+        try:
+            apply_clarification(corrected)
+            flash('Texto corregido incorporado y RF actualizado. El audio y el texto anterior se conservan.', 'success')
+        except Exception as error:
+            db.session.rollback()
+            corrected.error = str(error)
+            db.session.commit()
+            flash('Corrección guardada. Puedes reintentar la actualización del RF: ' + str(error), 'warning')
+        return redirect(url_for('main.view_requirements', interview_id=interview.id))
+    flash('Transcripción corregida guardada. Los RF y documentos existentes no cambian automáticamente. '
+          + ('Actualiza cada RF mediante sus aclaraciones.' if interview.clarifications else
+             'Pulsa Analizar requisitos funcionales para utilizar el texto corregido.'), 'success')
+    return redirect(url_for('main.interview_detail', interview_id=interview.id))
+
+
 @main.route('/requirements/<int:requirement_id>/clarifications', methods=['POST'])
 def upload_clarification(requirement_id):
     from app.services.requirement_specification import FIELDS
@@ -386,11 +475,65 @@ def interview_detail(interview_id):
         interview.project_id
     )
 
+    clarifications = interview.clarifications
+    replaced_ids = {item.correction_of_id for item in clarifications if item.correction_of_id}
+    visible_clarifications = [item for item in clarifications if item.id not in replaced_ids]
+    initial_text = (interview.corrected_transcription or interview.original_transcription
+                    or interview.transcription or '')
+    sections = [initial_text]
+    for number, item in enumerate(visible_clarifications, 1):
+        sections.append(f'Aclaración {number} — {item.code}\n{item.transcription}')
+    current_transcription = '\n\n'.join(sections)
+    has_previous_text = bool((interview.corrected_transcription and
+                             interview.corrected_transcription != interview.original_transcription) or replaced_ids)
+
     return render_template(
         "interview.html",
         interview=interview,
-        project=project
+        project=project,
+        current_transcription=current_transcription,
+        initial_text=initial_text,
+        has_previous_text=has_previous_text,
+        visible_clarifications=visible_clarifications
     )
+
+
+@main.route('/interviews/<int:interview_id>/transcription-history/delete', methods=['POST'])
+def delete_transcription_history(interview_id):
+    from app.models import TranscriptionCorrection
+    from app.services.clarification_service import consolidate
+    interview = Interview.query.get_or_404(interview_id)
+    items = RequirementClarification.query.filter_by(interview_id=interview.id).all()
+    replaced_ids = {item.correction_of_id for item in items if item.correction_of_id}
+    try:
+        # Retain only citations already used by RF fiches, not full old transcripts.
+        for requirement in Requirement.query.filter_by(interview_id=interview.id).all():
+            quotes = [requirement.source_excerpt or '', requirement.retained_evidence or '']
+            for row in requirement.specification_rows:
+                quotes.extend(row['values'])
+            requirement.retained_evidence = '\n'.join(dict.fromkeys(q for q in quotes if q))
+        TranscriptionCorrection.query.filter_by(interview_id=interview.id).delete(synchronize_session=False)
+        if interview.corrected_transcription:
+            interview.original_transcription = interview.corrected_transcription
+            interview.transcription = interview.corrected_transcription
+        for item in items:
+            if item.id in replaced_ids:
+                # Keep the audio record, but remove its obsolete text.
+                item.transcription = ''
+                item.status = 'superseded'
+                item.error = None
+                item.fields = '[]'
+            item.correction_of_id = None
+            item.previous_specification = None
+        db.session.flush()
+        if interview.clarifications:
+            consolidate(interview)
+        db.session.commit()
+        flash('Historial de textos eliminado. Se conservaron el texto vigente, los audios y las citas de los requisitos.', 'success')
+    except Exception:
+        db.session.rollback()
+        flash('No se pudo borrar el historial. No se realizaron cambios.', 'warning')
+    return redirect(url_for('main.interview_detail', interview_id=interview.id))
 
 
 # =====================================================
@@ -733,7 +876,9 @@ def delete_project(project_id):
         )
 
         for interview in interviews:
-            for item in interview.clarifications:
+            from app.models import TranscriptionCorrection
+            TranscriptionCorrection.query.filter_by(interview_id=interview.id).delete(synchronize_session=False)
+            for item in RequirementClarification.query.filter_by(interview_id=interview.id).all():
                 extra_path = os.path.join(current_app.config['UPLOAD_FOLDER'], item.audio_path)
                 if os.path.isfile(extra_path):
                     os.remove(extra_path)

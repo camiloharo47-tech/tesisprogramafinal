@@ -4,6 +4,8 @@ BASE_DIR = os.path.abspath(os.path.dirname(__file__))
 
 
 class Config:
+    TRANSCRIPTION_CORRECTION_MODEL = os.getenv('TRANSCRIPTION_CORRECTION_MODEL', 'gemma3:12b')
+    TRANSCRIPTION_CORRECTION_TIMEOUT = int(os.getenv('TRANSCRIPTION_CORRECTION_TIMEOUT', '900'))
 
     SECRET_KEY = "tesis-srs"
 

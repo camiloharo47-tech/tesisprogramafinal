@@ -60,6 +60,8 @@ class TranscriptionAgent:
             )
 
         interview.transcription = transcription
+        interview.original_transcription = transcription
+        interview.corrected_transcription = None
 
         db.session.commit()
 

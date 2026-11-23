@@ -30,12 +30,17 @@ def consolidate(interview):
         original = interview.transcription or ''
         interview.original_transcription = original
     sections = ['Entrevista original — Versión 1\n' + original]
+    if interview.corrected_transcription:
+        sections.append('Entrevista — Texto corregido con IA\n' + interview.corrected_transcription)
     for number, item in enumerate(interview.clarifications, 1):
-        sections.append(f'Aclaración {number} — {item.code}\n{item.transcription}')
+        label = 'Corrección de transcripción con IA' if item.correction_of_id else 'Aclaración'
+        sections.append(f'{label} {number} — {item.code}\n{item.transcription}')
     interview.transcription = '\n\n'.join(sections)
 
 
 def apply_clarification(item, llm=None):
+    if item.status == 'superseded':
+        return
     requirement = db.session.get(Requirement, item.requirement_id)
     from app.services.requirement_quality import sync_quality
     if item.status == 'applied':

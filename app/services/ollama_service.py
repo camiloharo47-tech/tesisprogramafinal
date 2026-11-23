@@ -7,11 +7,13 @@ class OllamaService:
     def __init__(
         self,
         model_name="llama3.2:3b",
-        base_url="http://127.0.0.1:11434"
+        base_url="http://127.0.0.1:11434",
+        thinking=None
     ):
 
         self.model_name = model_name
         self.url = f"{base_url}/api/generate"
+        self.thinking = thinking
 
     def generate(self, prompt):
 
@@ -47,6 +49,7 @@ class OllamaService:
                 "prompt": prompt,
                 "stream": False,
                 "format": schema,
+                **({"think": self.thinking} if self.thinking is not None else {}),
                 "options": {
                     "temperature": 0,
                     "num_ctx": 4096,
@@ -58,7 +61,10 @@ class OllamaService:
 
         response.raise_for_status()
 
-        text = response.json().get(
+        data = response.json()
+        if data.get('done_reason') == 'length':
+            raise ValueError('El modelo alcanzó el límite de respuesta; el texto original se conserva.')
+        text = data.get(
             "response",
             ""
         ).strip()

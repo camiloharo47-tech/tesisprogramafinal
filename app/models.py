@@ -42,11 +42,13 @@ class ProjectContext(db.Model):
 
 class Interview(db.Model):
 
+    corrected_transcription = db.Column(db.Text, nullable=True)
+
     original_transcription = db.Column(db.Text, nullable=True)
 
     @property
     def clarifications(self):
-        return RequirementClarification.query.filter_by(interview_id=self.id).order_by(RequirementClarification.id).all()
+        return RequirementClarification.query.filter_by(interview_id=self.id).filter(RequirementClarification.transcription != '').order_by(RequirementClarification.id).all()
 
     id = db.Column(
         db.Integer,
@@ -80,6 +82,7 @@ class Interview(db.Model):
 # =====================================================
 
 class Requirement(db.Model):
+    retained_evidence = db.Column(db.Text, nullable=True)
 
     specification = db.Column(db.Text, nullable=True)
 
@@ -121,13 +124,17 @@ class Requirement(db.Model):
 
     @property
     def clarifications(self):
-        return RequirementClarification.query.filter_by(requirement_id=self.id).order_by(RequirementClarification.id).all()
+        return RequirementClarification.query.filter_by(requirement_id=self.id).filter(RequirementClarification.transcription != '').order_by(RequirementClarification.id).all()
 
     @property
     def specification_rows(self):
         from app.services.requirement_specification import specification_rows
         interview = db.session.get(Interview, self.interview_id)
         source = interview.transcription if interview else self.source_excerpt
+        if interview and interview.corrected_transcription:
+            source = (source or '') + '\n' + (interview.original_transcription or '')
+        if self.retained_evidence:
+            source = (source or '') + '\n' + self.retained_evidence
         return specification_rows(self.specification, source or "", {
             "description": self.description, "source_excerpt": self.source_excerpt})
 
@@ -246,6 +253,7 @@ class SRSDocument(db.Model):
 
 class RequirementClarification(db.Model):
     id = db.Column(db.Integer, primary_key=True)
+    correction_of_id = db.Column(db.Integer, nullable=True)
     requirement_id = db.Column(db.Integer, db.ForeignKey('requirement.id'), nullable=False)
     interview_id = db.Column(db.Integer, db.ForeignKey('interview.id'), nullable=False)
     code = db.Column(db.String(20), nullable=False)
@@ -256,3 +264,12 @@ class RequirementClarification(db.Model):
     status = db.Column(db.String(30), default='pending', nullable=False)
     error = db.Column(db.Text, nullable=True)
     created_at = db.Column(db.DateTime, default=datetime.utcnow, nullable=False)
+
+
+class TranscriptionCorrection(db.Model):
+    id = db.Column(db.Integer, primary_key=True)
+    interview_id = db.Column(db.Integer, db.ForeignKey('interview.id'), nullable=False)
+    clarification_id = db.Column(db.Integer, db.ForeignKey('requirement_clarification.id'), nullable=True)
+    original = db.Column(db.Text, nullable=False)
+    proposed = db.Column(db.Text, nullable=False)
+    applied = db.Column(db.Boolean, default=False, nullable=False)

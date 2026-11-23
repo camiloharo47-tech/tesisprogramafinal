@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}Mejorar transcripción{% endblock %}
+{% block content %}
+<h1 class="h3">Propuesta de corrección</h1>
+<p class="text-muted">La IA mejora la redacción y propone palabras coherentes con el contexto cuando detecta errores de transcripción. No vuelve a escuchar el audio. Compara la propuesta antes de usarla, especialmente los nombres, cantidades y permisos.</p>
+<p class="small text-muted">Los cambios se comprueban por fragmento: si uno altera cifras o negaciones, se conserva su texto original y se mantienen las demás correcciones válidas.</p>
+<div class="row g-3">
+  <div class="col-md-6"><div class="card h-100"><div class="card-body">
+    <h2 class="h5">Texto anterior</h2><div style="white-space: pre-wrap">{{ correction.original }}</div>
+  </div></div></div>
+  <div class="col-md-6"><div class="card h-100"><div class="card-body">
+    <h2 class="h5">Propuesta de la IA</h2><div style="white-space: pre-wrap">{{ correction.proposed }}</div>
+  </div></div></div>
+</div>
+{% if not correction.applied %}
+<form method="POST" class="mt-3" onsubmit="this.querySelector('button').disabled=true; this.querySelector('button').textContent='Aplicando…';">
+  <button class="btn btn-primary" type="submit">{{ 'Usar corrección y actualizar este RF' if item else 'Usar texto corregido' }}</button>
+  <a class="btn btn-outline-secondary" href="{{ url_for('main.interview_detail', interview_id=interview.id) }}">Conservar texto anterior</a>
+</form>
+{% else %}<p class="mt-3">Esta propuesta ya fue aplicada.</p>{% endif %}
+{% endblock %}

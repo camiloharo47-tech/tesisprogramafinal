@@ -94,6 +94,8 @@ class Orchestrator:
             consolidate(interview)
             db.session.commit()
             print('ORQUESTADOR → conservando transcripción original y aclaraciones.')
+        elif interview.corrected_transcription:
+            print('ORQUESTADOR → utilizando la transcripción corregida y aceptada.')
         else:
             if self.transcription_agent is None:
                 self.transcription_agent = TranscriptionAgent()
@@ -117,7 +119,7 @@ class Orchestrator:
         if clarifications:
             from app.services.clarification_service import apply_clarification
             for item in clarifications:
-                if item.status != 'applied':
+                if item.status not in ('applied', 'superseded'):
                     try:
                         apply_clarification(item)
                     except Exception as error:

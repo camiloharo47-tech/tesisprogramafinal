@@ -30,8 +30,13 @@
     <summary>Historial de aclaraciones ({{ requirement.clarifications|length }})</summary>
     {% for item in requirement.clarifications %}
     <div class="border-top mt-3 pt-2">
-        <strong>Aclaración {{ loop.index }}</strong> — {{ 'Aplicada' if item.status == 'applied' else 'Pendiente de aplicar' }}
-        {% if item.status != 'applied' or (loop.last and (quality.clarity.status == 'unavailable' or quality.verifiability.status == 'unavailable')) %}
+        <strong>{{ 'Corrección de texto' if item.correction_of_id else 'Aclaración' }} {{ loop.index }}</strong> — {{ 'Aplicada' if item.status == 'applied' else ('Sustituida por texto corregido' if item.status == 'superseded' else 'Pendiente de aplicar') }}
+        {% if loop.last %}
+        <form method="POST" class="mt-2" action="{{ url_for('main.improve_transcript', clarification_id=item.id) }}" onsubmit="this.querySelector('button').disabled=true; this.querySelector('button').textContent='Preparando corrección…';">
+            <button class="btn btn-outline-secondary" type="submit">Mejorar transcripción</button>
+        </form>
+        {% endif %}
+        {% if item.status == 'pending' or (item.status == 'applied' and loop.last and (quality.clarity.status == 'unavailable' or quality.verifiability.status == 'unavailable')) %}
         <p class="text-warning">{{ item.error or 'Falta completar el procesamiento del audio guardado.' }}</p>
         <form method="POST" action="{{ url_for('main.retry_clarification', clarification_id=item.id) }}">
             <button class="btn btn-outline-primary" type="submit">Reintentar sin subir el audio</button>
