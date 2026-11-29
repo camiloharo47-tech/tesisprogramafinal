@@ -1,0 +1,136 @@
+CONDICIONES PARA CONTINUAR — revisión 28/11/2026
+
+CONFIGURACIÓN FINAL RF-1.5 (prevalece sobre las notas históricas inferiores):
+Optimización 29/11/2026: directa-2-prefijo-compartido. Los textos íntegros y
+las instrucciones comunes preceden a la métrica variable para permitir reutilizar
+la caché de entrada en Ollama. No se cambia el modelo, los criterios, el número
+de métricas ni la extensión de las justificaciones. El hash registra esta versión;
+la reordenación del prompt puede afectar las respuestas, aunque la rúbrica sea igual.
+Se registran también las duraciones de lectura, generación y carga del modelo.
+No hay garantía de 15 minutos por entrevista en CPU. medir_cache.py es una prueba
+de rendimiento, con salida limitada deliberadamente, y no genera notas utilizables.
+El comando ejecutar_caso.py acepta --contexto 40960 para entradas que excedan
+el presupuesto de 32768. El límite declarado del Gemma instalado es 131072;
+el contexto efectivo sigue limitado por memoria y rendimiento del equipo.
+Se registra el contexto en cada resultado y en el hash del protocolo. Para
+una serie homogénea, fijar el mismo contexto en todos los casos de esa serie.
+Cuatro dimensiones sin cambios: completitud, coherencia, claridad y verificabilidad.
+Gemma3:12b es el único juez. Una llamada por documento y dimensión: ocho llamadas
+por caso en condiciones normales, sin Qwen inicial ni segunda revisión. Se mantiene
+DeepEval GEval; su adaptador obtiene la valoración con evidencias numeradas.
+Temperatura 0, semilla 42, contexto 32768, salida máxima 1536 tokens, keep_alive 30m.
+Se mantiene el texto íntegro. Máximo tres hallazgos breves; el esquema permite
+seleccionar solo identificadores existentes y categorías de la métrica actual.
+Las referencias faltantes o mal interpretadas generan advertencias, no descarte
+de notas. Solo JSON/nota no interpretable permite un reintento. Un fallo técnico
+sin respuesta no se reemplaza por una nota inventada ni un cero automático.
+CSV: estado_revision=no_aplica_valoracion_directa; puntaje_inicial coincide con
+puntaje por compatibilidad de formato, no indica dos evaluaciones. No hay
+fallo_conserva_inicial porque ya no existe una etapa revisora.
+Se esperan menores tiempos por menos llamadas, explicaciones cortas y ausencia
+de cambios de modelo, pero no se garantiza un porcentaje de aceleración.
+Este cambio no certifica la exactitud semántica del juez. Conservar advertencias
+y revisión humana. No mezclar RF-1.5 con versiones anteriores en la misma comparación.
+Los resultados previos permanecen como pilotos; no se recalculan automáticamente.
+Prueba breve real guardada en comprobacion_directa.json: 128,8 segundos en el
+equipo de prueba. Reconoció la cobertura de los adicionales, pero todavía señaló
+la prioridad no proporcionada como omisión. No es evidencia de fiabilidad plena
+ni permite extrapolar la duración de una entrevista completa. Son límites del
+juez que deben declararse; no se ajustan las notas manualmente para ocultarlos.
+
+HISTORIAL:
+
+ACTUALIZACIÓN RF-1.4 (prevalece sobre las notas históricas siguientes):
+Se mantienen las cuatro métricas y el juez inicial qwen3:8b. Cada nota recibe
+una revisión con gemma3:12b sobre ambos textos completos, numerados
+por línea no vacía. La revisión debe enlazar sus hallazgos a IDs existentes.
+Es otro modelo local, no una validación humana; los modelos pueden compartir
+sesgos. Se registra también el identificador y digest del revisor.
+El esquema limita los tipos de defecto a la dimensión evaluada. Se revisan
+tanto penalizaciones injustificadas como cumplimientos no respaldados.
+La nota revisada puede subir, bajar o mantenerse; no se selecciona la mayor.
+Si falla la revisión, se conserva la nota inicial con aviso. Se guardan ambas
+notas, respuestas, justificaciones y fragmentos. El CSV muestra la nota final,
+la inicial y el estado de revisión. Esta lectura adicional aumenta la duración.
+Las versiones anteriores se conservan y no se mezclan como mediciones de un
+mismo protocolo. Para una tabla comparativa final homogénea, los casos de esa
+tabla deben evaluarse con RF-1.4; los anteriores pueden documentarse como piloto.
+La presencia de IDs correctos no garantiza que la interpretación sea correcta.
+El revisor recibe también hasta ocho pasajes relacionados léxicamente con la
+crítica inicial. Se incluyen los apartados adicionales. Esta selección no
+sustituye el texto íntegro ni determina automáticamente la cobertura.
+
+Comprobación puntual: Qwen como revisor siguió penalizando información presente
+por no ser un RF separado. Gemma con pasajes destacados reconoció que SALON-03
+sí incluía reprogramación y confirmaciones. Evidencia guardada en
+comprobacion_revision_gemma3_12b.json. Es una comprobación de ese error concreto,
+no una validación de fiabilidad de las cuatro métricas ni de todo el conjunto.
+
+NOTAS HISTÓRICAS RF-1.3:
+
+Esta nota reemplaza la recomendación anterior de tres repeticiones en LEEME.txt.
+Se fija una repetición por documento y dimensión para el análisis descriptivo
+auxiliar. No permite estimar la variabilidad del juez entre ejecuciones.
+
+Juez: qwen3:8b local. Rúbrica: RF-1.3.
+Temperatura 0, semilla 42, contexto 32768, num_predict 4096, think=false.
+DeepEval 4.3.6. Cuatro dimensiones: completitud, coherencia, claridad y
+verificabilidad. Una ejecución produce ocho puntuaciones si no hay fallos.
+
+No se modifica el generador ni se selecciona un juez por favorecer al sistema.
+La calibración detectó errores de aplicación de la rúbrica en Qwen. Esta
+configuración fija las condiciones, NO certifica la validez del juez.
+Las puntuaciones son evidencia auxiliar exploratoria, requieren contraste
+humano y no sustituyen el instrumento de juicio de expertos del capítulo III.
+
+Cada JSON conserva fuentes, hashes, configuración, respuestas, errores y
+protocolo_sha256. Comparar solo ejecuciones con condiciones equivalentes.
+Los resultados anteriores se conservan. El piloto RF-1.0 no se mezcla con
+RF-1.1, RF-1.2 ni RF-1.3; SALON-01 se informa separado por haberse utilizado durante el desarrollo.
+No repetir una ejecución correcta para escoger una nota más alta. Un fallo
+técnico se documenta; si se repite el caso se conserva la ejecución anterior
+y se declara la sustitución por error técnico, nunca por puntaje.
+Un error en una métrica deja su puntaje ausente y permite continuar las demás.
+RF-1.3 solicita hallazgos estructurados y comprueba que las citas existan en su
+fuente. Los problemas de citas o categorías generan ADVERTENCIAS y NO excluyen
+ni cambian la nota. Las medias incluyen todas las notas numéricas disponibles,
+también las que tienen advertencias. No se interpreta estado=ok como validación
+de la calidad del juicio: solo indica que se obtuvo una puntuación.
+Para omisiones, el juez debe comprobar cobertura semántica en todo el documento.
+La existencia literal de las citas NO certifica su interpretación ni demuestra
+por sí sola una omisión: esta limitación exige mantener revisión humana.
+Solo se reintenta por JSON o puntuación no interpretable, nunca por evidencia
+incorrecta ni para obtener una nota mayor. Un fallo técnico sin nota no puede
+convertirse en una puntuación inventada. Un cero emitido por el juez se conserva.
+Los JSON y CSV incluyen advertencias para acompañar las puntuaciones.
+Se amplía el máximo de salida a 4096 tokens para incluir las evidencias.
+Esta revisión se comprueba con pruebas automatizadas; no equivale a una nueva
+validación empírica del juez. Las nuevas entrevistas deben usar RF-1.3.
+recuperar_puntuaciones.py puede recuperar notas de respuestas ya guardadas:
+elige la primera respuesta numérica válida, conserva el original y escribe
+recuperacion_exploratoria/ dentro de su carpeta. No vuelve a ejecutar al juez.
+Esa recuperación conserva la versión original de la rúbrica y no debe
+presentarse como una ejecución nueva de RF-1.3 ni mezclarse con ella.
+Las diferencias se calculan solo sobre pares completos, sin convertir errores
+en cero. No comparar medias de casos distintos como si fueran pares.
+
+ARCHIVOS EN C:\Users\sebastian\Desktop\RF
+SALON-02.txt: entrevista fuente completa usada para preparar el audio.
+M.SALON-02.txt: referencia de ESA entrevista, identificando su procedencia.
+A.SALON-02.txt: requisitos producidos por el prototipo, sin corregirlos para puntuar.
+La M es una etiqueta de archivo, no acredita autoría o validación manual.
+No incluir conversaciones distintas dentro del mismo proyecto de evaluación.
+
+COMANDO DESDE LA RAÍZ DEL PROYECTO
+.\evaluacion\.venv\Scripts\python.exe evaluacion/ejecutar_caso.py SALON-02
+
+Cambiar únicamente el código para otros casos. Para comprobar los archivos
+sin ejecutar el juez, añadir --validar. Ollama debe estar funcionando.
+La ejecución es secuencial; evitar otras inferencias simultáneas en el equipo.
+El control previo de tamaño estima tokens como bytes UTF-8 / 2 más una reserva
+de 10000 tokens. Es una estimación para prosa española/inglesa, no un conteo
+exacto del tokenizador. Se registra en el JSON junto con prompt_eval_count
+devuelto por Ollama. El evaluador no recorta los documentos. Este ajuste solo
+cambia la admisión por tamaño; mantiene rúbrica, modelo y contexto de 32768.
+No enviar a la evaluación como RF esperado un elemento NO IDENTIFICADO.
+Conservar estos elementos como anotaciones de alcance, no como obligaciones.

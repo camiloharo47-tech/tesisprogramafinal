@@ -1,0 +1,637 @@
+{
+  "source": "antes.json:interview.transcription",
+  "model": "llama3.2:3b",
+  "input_sha256": "8af0bc65371890da78accd4a13916b41790f0f99513eec8892192ad4a5588c3d",
+  "seconds": 546.5289695000029,
+  "requirements": [
+    {
+      "description": "El sistema deberá permitir a los clientes reservar citas",
+      "actor": "clientes",
+      "priority": "no_especificada",
+      "priority_reason": "La entrevista no expresa una prioridad explícita.",
+      "source_excerpt": "El sistema de reservas debería permitir a los clientes reservar citas",
+      "ambiguity_detected": false,
+      "ambiguity_reason": "No se identificaron ambigüedades relevantes.",
+      "verifiable": true,
+      "verification_reason": "El comportamiento puede comprobarse mediante una prueba funcional.",
+      "specification": {
+        "schema_version": 3,
+        "extraction_status": "extracted",
+        "fields": {
+          "preconditions": [],
+          "inputs": [],
+          "main_flow": [
+            "El sistema de reservas debería permitir a los clientes reservar citas"
+          ],
+          "business_rules": [],
+          "alternatives": [],
+          "outputs": [],
+          "acceptance_criteria": []
+        },
+        "quality": {
+          "clarity": {
+            "sufficient": true,
+            "reason": ""
+          },
+          "verifiability": {
+            "sufficient": true,
+            "reason": ""
+          }
+        },
+        "scope": [
+          "El sistema de reservas debería permitir a los clientes reservar citas"
+        ]
+      }
+    },
+    {
+      "description": "El sistema deberá seleccionar peluqueros.",
+      "actor": "clientes",
+      "priority": "no_especificada",
+      "priority_reason": "La entrevista no expresa una prioridad explícita.",
+      "source_excerpt": "seleccionar peluqueros",
+      "ambiguity_detected": false,
+      "ambiguity_reason": "No se identificaron ambigüedades relevantes.",
+      "verifiable": true,
+      "verification_reason": "El comportamiento puede comprobarse mediante una prueba funcional.",
+      "specification": {
+        "schema_version": 3,
+        "extraction_status": "extracted",
+        "fields": {
+          "preconditions": [],
+          "inputs": [],
+          "main_flow": [
+            "seleccionar peluqueros"
+          ],
+          "business_rules": [],
+          "alternatives": [],
+          "outputs": [],
+          "acceptance_criteria": []
+        },
+        "quality": {
+          "clarity": {
+            "sufficient": true,
+            "reason": "La función se entiende claramente y no hay contradicciones concretas."
+          },
+          "verifiability": {
+            "sufficient": true,
+            "reason": "El comportamiento, resultado y criterios permiten comprobar qué debe ocurrir."
+          }
+        },
+        "scope": [
+          "seleccionar peluqueros"
+        ]
+      }
+    },
+    {
+      "description": "El sistema deberá gestionar listas de espera y sin cronizarse con la agenda digital para una planificación eficiente de los horarios del personal.",
+      "actor": "clientes",
+      "priority": "no_especificada",
+      "priority_reason": "La entrevista no expresa una prioridad explícita.",
+      "source_excerpt": "gestionar listas de espera y sin cronizarse con la agenda digital para una planificación eficiente de los horarios del personal.",
+      "ambiguity_detected": false,
+      "ambiguity_reason": "No se identificaron ambigüedades relevantes.",
+      "verifiable": true,
+      "verification_reason": "El comportamiento puede comprobarse mediante una prueba funcional.",
+      "specification": {
+        "schema_version": 3,
+        "extraction_status": "extracted",
+        "fields": {
+          "preconditions": [],
+          "inputs": [
+            "gestionar listas de espera y sin cronizarse con la agenda digital para una planificación eficiente de los horarios del personal."
+          ],
+          "main_flow": [
+            "gestionar listas de espera y sin cronizarse con la agenda digital para una planificación eficiente de los horarios del personal.",
+            "La agenda manual de reservas se utiliza para gestionar las citas, los horarios del personal y los registros del negocio, pero carece de integración con otros procesos."
+          ],
+          "business_rules": [],
+          "alternatives": [],
+          "outputs": [],
+          "acceptance_criteria": []
+        },
+        "quality": {
+          "clarity": {
+            "sufficient": true,
+            "reason": ""
+          },
+          "verifiability": {
+            "sufficient": true,
+            "reason": ""
+          }
+        },
+        "scope": [
+          "gestionar listas de espera y sin cronizarse con la agenda digital para una planificación eficiente de los horarios del personal.",
+          "La agenda manual de reservas se utiliza para gestionar las citas, los horarios del personal y los registros del negocio, pero carece de integración con otros procesos.",
+          "Excelente, eso nos proporciona una dirección clara."
+        ]
+      }
+    },
+    {
+      "description": "El sistema deberá gestionar los comprobantes de ingresos.",
+      "actor": null,
+      "priority": "no_especificada",
+      "priority_reason": "La entrevista no expresa una prioridad explícita.",
+      "source_excerpt": "La gestión automatizada de registros debería gestionar los comprobantes de ingresos, los gastos y los salarios.",
+      "ambiguity_detected": false,
+      "ambiguity_reason": "No se identificaron ambigüedades relevantes.",
+      "verifiable": true,
+      "verification_reason": "El comportamiento puede comprobarse mediante una prueba funcional.",
+      "specification": {
+        "schema_version": 3,
+        "extraction_status": "extracted",
+        "fields": {
+          "preconditions": [],
+          "inputs": [],
+          "main_flow": [
+            "La gestión automatizada de registros debería gestionar los comprobantes de ingresos, los gastos y los salarios."
+          ],
+          "business_rules": [],
+          "alternatives": [],
+          "outputs": [],
+          "acceptance_criteria": []
+        },
+        "quality": {
+          "clarity": {
+            "sufficient": true,
+            "reason": "La entrevista proporciona una descripción clara de la función y sus requisitos."
+          },
+          "verifiability": {
+            "sufficient": true,
+            "reason": "La entrevista proporciona suficientes detalles sobre el comportamiento y los resultados esperados."
+          }
+        },
+        "scope": [
+          "La gestión automatizada de registros debería gestionar los comprobantes de ingresos, los gastos y los salarios."
+        ]
+      }
+    },
+    {
+      "description": "El sistema deberá gestionar los gastos.",
+      "actor": null,
+      "priority": "no_especificada",
+      "priority_reason": "La entrevista no expresa una prioridad explícita.",
+      "source_excerpt": "La gestión automatizada de registros debería gestionar los comprobantes de ingresos, los gastos y los salarios.",
+      "ambiguity_detected": false,
+      "ambiguity_reason": "No se identificaron ambigüedades relevantes.",
+      "verifiable": true,
+      "verification_reason": "El comportamiento puede comprobarse mediante una prueba funcional.",
+      "specification": {
+        "schema_version": 3,
+        "extraction_status": "extracted",
+        "fields": {
+          "preconditions": [],
+          "inputs": [],
+          "main_flow": [
+            "La gestión automatizada de registros debería gestionar los comprobantes de ingresos, los gastos y los salarios."
+          ],
+          "business_rules": [],
+          "alternatives": [],
+          "outputs": [],
+          "acceptance_criteria": []
+        },
+        "quality": {
+          "clarity": {
+            "sufficient": true,
+            "reason": "La entrevista proporciona una descripción clara de la función y sus requisitos."
+          },
+          "verifiability": {
+            "sufficient": true,
+            "reason": "La entrevista proporciona suficientes detalles sobre el comportamiento y los resultados esperados."
+          }
+        },
+        "scope": [
+          "La gestión automatizada de registros debería gestionar los comprobantes de ingresos, los gastos y los salarios."
+        ]
+      }
+    },
+    {
+      "description": "El sistema deberá gestionar los salarios.",
+      "actor": null,
+      "priority": "no_especificada",
+      "priority_reason": "La entrevista no expresa una prioridad explícita.",
+      "source_excerpt": "La gestión automatizada de registros debería gestionar los comprobantes de ingresos, los gastos y los salarios.",
+      "ambiguity_detected": false,
+      "ambiguity_reason": "No se identificaron ambigüedades relevantes.",
+      "verifiable": true,
+      "verification_reason": "El comportamiento puede comprobarse mediante una prueba funcional.",
+      "specification": {
+        "schema_version": 3,
+        "extraction_status": "extracted",
+        "fields": {
+          "preconditions": [],
+          "inputs": [],
+          "main_flow": [
+            "La gestión automatizada de registros debería gestionar los comprobantes de ingresos, los gastos y los salarios."
+          ],
+          "business_rules": [],
+          "alternatives": [],
+          "outputs": [],
+          "acceptance_criteria": []
+        },
+        "quality": {
+          "clarity": {
+            "sufficient": true,
+            "reason": "La entrevista proporciona una descripción clara de la función y sus requisitos."
+          },
+          "verifiability": {
+            "sufficient": true,
+            "reason": "La entrevista proporciona suficientes detalles sobre el comportamiento y los resultados esperados."
+          }
+        },
+        "scope": [
+          "La gestión automatizada de registros debería gestionar los comprobantes de ingresos, los gastos y los salarios."
+        ]
+      }
+    },
+    {
+      "description": "El sistema deberá reemplazar el libro de caja manual",
+      "actor": null,
+      "priority": "no_especificada",
+      "priority_reason": "La entrevista no expresa una prioridad explícita.",
+      "source_excerpt": "El sistema automatizado reemplazaría el libro de caja manual mediante la sin cronización de los datos de las reservas y los horarios del personal, agilizando el seguimiento financiero y generando informes en tiempo real para el contador.",
+      "ambiguity_detected": false,
+      "ambiguity_reason": "No se identificaron ambigüedades relevantes.",
+      "verifiable": true,
+      "verification_reason": "El comportamiento puede comprobarse mediante una prueba funcional.",
+      "specification": {
+        "schema_version": 3,
+        "extraction_status": "extracted",
+        "fields": {
+          "preconditions": [],
+          "inputs": [
+            "El sistema automatizado reemplazaría el libro de caja manual mediante la sin cronización de los datos de las reservas y los horarios del personal, agilizando el seguimiento financiero y generando informes en tiempo real para el contador."
+          ],
+          "main_flow": [
+            "El sistema automatizado reemplazaría el libro de caja manual mediante la sin cronización de los datos de las reservas y los horarios del personal, agilizando el seguimiento financiero y generando informes en tiempo real para el contador."
+          ],
+          "business_rules": [
+            "El sistema automatizado reemplazaría el libro de caja manual mediante la sin cronización de los datos de las reservas y los horarios del personal, agilizando el seguimiento financiero y generando informes en tiempo real para el contador."
+          ],
+          "alternatives": [],
+          "outputs": [],
+          "acceptance_criteria": []
+        },
+        "quality": {
+          "clarity": {
+            "sufficient": true,
+            "reason": "La función se entiende claramente y no hay contradicciones concretas."
+          },
+          "verifiability": {
+            "sufficient": true,
+            "reason": "El comportamiento, resultado y criterios permiten comprobar qué debe ocurrir."
+          }
+        },
+        "scope": [
+          "El sistema automatizado reemplazaría el libro de caja manual mediante la sin cronización de los datos de las reservas y los horarios del personal, agilizando el seguimiento financiero y generando informes en tiempo real para el contador.",
+          "Eso parece eficiente.",
+          "No.",
+          "Perfecto."
+        ]
+      }
+    },
+    {
+      "description": "El sistema deberá agilizar el seguimiento financiero",
+      "actor": null,
+      "priority": "no_especificada",
+      "priority_reason": "La entrevista no expresa una prioridad explícita.",
+      "source_excerpt": "El sistema automatizado reemplazaría el libro de caja manual mediante la sin cronización de los datos de las reservas y los horarios del personal, agilizando el seguimiento financiero y generando informes en tiempo real para el contador.",
+      "ambiguity_detected": false,
+      "ambiguity_reason": "No se identificaron ambigüedades relevantes.",
+      "verifiable": true,
+      "verification_reason": "El comportamiento puede comprobarse mediante una prueba funcional.",
+      "specification": {
+        "schema_version": 3,
+        "extraction_status": "extracted",
+        "fields": {
+          "preconditions": [],
+          "inputs": [
+            "El sistema automatizado reemplazaría el libro de caja manual mediante la sin cronización de los datos de las reservas y los horarios del personal, agilizando el seguimiento financiero y generando informes en tiempo real para el contador."
+          ],
+          "main_flow": [
+            "El sistema automatizado reemplazaría el libro de caja manual mediante la sin cronización de los datos de las reservas y los horarios del personal, agilizando el seguimiento financiero y generando informes en tiempo real para el contador."
+          ],
+          "business_rules": [
+            "El sistema automatizado reemplazaría el libro de caja manual mediante la sin cronización de los datos de las reservas y los horarios del personal, agilizando el seguimiento financiero y generando informes en tiempo real para el contador."
+          ],
+          "alternatives": [],
+          "outputs": [],
+          "acceptance_criteria": []
+        },
+        "quality": {
+          "clarity": {
+            "sufficient": true,
+            "reason": "La función se entiende claramente y no hay contradicciones"
+          },
+          "verifiability": {
+            "sufficient": true,
+            "reason": "El comportamiento, resultado y criterios permiten comprobar la función"
+          }
+        },
+        "scope": [
+          "El sistema automatizado reemplazaría el libro de caja manual mediante la sin cronización de los datos de las reservas y los horarios del personal, agilizando el seguimiento financiero y generando informes en tiempo real para el contador.",
+          "Eso parece eficiente.",
+          "No.",
+          "Perfecto."
+        ]
+      }
+    },
+    {
+      "description": "El sistema deberá generar informes en tiempo real para el contador",
+      "actor": null,
+      "priority": "no_especificada",
+      "priority_reason": "La entrevista no expresa una prioridad explícita.",
+      "source_excerpt": "El sistema automatizado reemplazaría el libro de caja manual mediante la sin cronización de los datos de las reservas y los horarios del personal, agilizando el seguimiento financiero y generando informes en tiempo real para el contador.",
+      "ambiguity_detected": false,
+      "ambiguity_reason": "No se identificaron ambigüedades relevantes.",
+      "verifiable": true,
+      "verification_reason": "El comportamiento puede comprobarse mediante una prueba funcional.",
+      "specification": {
+        "schema_version": 3,
+        "extraction_status": "extracted",
+        "fields": {
+          "preconditions": [],
+          "inputs": [
+            "El sistema automatizado reemplazaría el libro de caja manual mediante la sin cronización de los datos de las reservas y los horarios del personal, agilizando el seguimiento financiero y generando informes en tiempo real para el contador."
+          ],
+          "main_flow": [
+            "El sistema automatizado reemplazaría el libro de caja manual mediante la sin cronización de los datos de las reservas y los horarios del personal, agilizando el seguimiento financiero y generando informes en tiempo real para el contador."
+          ],
+          "business_rules": [
+            "El sistema automatizado reemplazaría el libro de caja manual mediante la sin cronización de los datos de las reservas y los horarios del personal, agilizando el seguimiento financiero y generando informes en tiempo real para el contador."
+          ],
+          "alternatives": [],
+          "outputs": [],
+          "acceptance_criteria": []
+        },
+        "quality": {
+          "clarity": {
+            "sufficient": true,
+            "reason": "La función se entiende claramente y no hay contradicciones concretas entre sus datos."
+          },
+          "verifiability": {
+            "sufficient": true,
+            "reason": "El comportamiento, resultado y criterios permiten comprobar qué debe ocurrir."
+          }
+        },
+        "scope": [
+          "El sistema automatizado reemplazaría el libro de caja manual mediante la sin cronización de los datos de las reservas y los horarios del personal, agilizando el seguimiento financiero y generando informes en tiempo real para el contador.",
+          "Eso parece eficiente.",
+          "No.",
+          "Perfecto."
+        ]
+      }
+    },
+    {
+      "description": "El sistema deberá monitorear los niveles de inventario",
+      "actor": null,
+      "priority": "no_especificada",
+      "priority_reason": "La entrevista no expresa una prioridad explícita.",
+      "source_excerpt": "El sistema de seguimiento de suministros debería monitorear los niveles de inventario",
+      "ambiguity_detected": false,
+      "ambiguity_reason": "No se identificaron ambigüedades relevantes.",
+      "verifiable": true,
+      "verification_reason": "El comportamiento puede comprobarse mediante una prueba funcional.",
+      "specification": {
+        "schema_version": 3,
+        "extraction_status": "extracted",
+        "fields": {
+          "preconditions": [],
+          "inputs": [],
+          "main_flow": [
+            "El sistema de seguimiento de suministros debería monitorear los niveles de inventario"
+          ],
+          "business_rules": [],
+          "alternatives": [],
+          "outputs": [],
+          "acceptance_criteria": []
+        },
+        "quality": {
+          "clarity": {
+            "sufficient": true,
+            "reason": "El requisito es claro y explícito en cuanto a lo que debe hacer el sistema."
+          },
+          "verifiability": {
+            "sufficient": true,
+            "reason": "El comportamiento y el resultado del sistema son explícitos y se pueden comprobar."
+          }
+        },
+        "scope": [
+          "El sistema de seguimiento de suministros debería monitorear los niveles de inventario"
+        ]
+      }
+    },
+    {
+      "description": "El sistema deberá proporcionar alertas cuando las existencias sean bajas.",
+      "actor": null,
+      "priority": "no_especificada",
+      "priority_reason": "La entrevista no expresa una prioridad explícita.",
+      "source_excerpt": "proporcionar alertas cuando las existencias sean bajas.",
+      "ambiguity_detected": false,
+      "ambiguity_reason": "No se identificaron ambigüedades relevantes.",
+      "verifiable": true,
+      "verification_reason": "El comportamiento puede comprobarse mediante una prueba funcional.",
+      "specification": {
+        "schema_version": 3,
+        "extraction_status": "extracted",
+        "fields": {
+          "preconditions": [],
+          "inputs": [],
+          "main_flow": [
+            "proporcionar alertas cuando las existencias sean bajas."
+          ],
+          "business_rules": [],
+          "alternatives": [],
+          "outputs": [],
+          "acceptance_criteria": []
+        },
+        "quality": {
+          "clarity": {
+            "sufficient": true,
+            "reason": "El requisito es claro y explícito en cuanto a lo que debe hacer el sistema."
+          },
+          "verifiability": {
+            "sufficient": true,
+            "reason": "El comportamiento y resultado del sistema son explícitos y se pueden comprobar."
+          }
+        },
+        "scope": [
+          "proporcionar alertas cuando las existencias sean bajas.",
+          "Gracias.",
+          "Los principales problemas incluyen un seguimiento impreciso, retrasos en la reposición de suministros y dificultades para gestionar los niveles de inventario."
+        ]
+      }
+    },
+    {
+      "description": "El sistema deberá proporcionar información sobre las tendencias de las citas",
+      "actor": null,
+      "priority": "no_especificada",
+      "priority_reason": "La entrevista no expresa una prioridad explícita.",
+      "source_excerpt": "Los informes de eficiencia deberían proporcionar información sobre las tendencias de las citas, el rendimiento del personal, los ingresos y los horarios de mayor demanda para mejorar la toma de decisiones.",
+      "ambiguity_detected": false,
+      "ambiguity_reason": "No se identificaron ambigüedades relevantes.",
+      "verifiable": true,
+      "verification_reason": "El comportamiento puede comprobarse mediante una prueba funcional.",
+      "specification": {
+        "schema_version": 3,
+        "extraction_status": "extracted",
+        "fields": {
+          "preconditions": [],
+          "inputs": [],
+          "main_flow": [
+            "Los informes de eficiencia deberían proporcionar información sobre las tendencias de las citas, el rendimiento del personal, los ingresos y los horarios de mayor demanda para mejorar la toma de decisiones."
+          ],
+          "business_rules": [],
+          "alternatives": [],
+          "outputs": [],
+          "acceptance_criteria": []
+        },
+        "quality": {
+          "clarity": {
+            "sufficient": true,
+            "reason": ""
+          },
+          "verifiability": {
+            "sufficient": true,
+            "reason": ""
+          }
+        },
+        "scope": [
+          "Los informes de eficiencia deberían proporcionar información sobre las tendencias de las citas, el rendimiento del personal, los ingresos y los horarios de mayor demanda para mejorar la toma de decisiones.",
+          "Esa información es muy valiosa.",
+          "Semanal o mensualmente, los principales usuarios serán Nancy y Jim y el equipo de administración.",
+          "No.",
+          "Es aparece una visión sólida del éxito."
+        ]
+      }
+    },
+    {
+      "description": "El sistema deberá proporcionar información sobre el rendimiento del personal",
+      "actor": null,
+      "priority": "no_especificada",
+      "priority_reason": "La entrevista no expresa una prioridad explícita.",
+      "source_excerpt": "Los informes de eficiencia deberían proporcionar información sobre las tendencias de las citas, el rendimiento del personal, los ingresos y los horarios de mayor demanda para mejorar la toma de decisiones.",
+      "ambiguity_detected": false,
+      "ambiguity_reason": "No se identificaron ambigüedades relevantes.",
+      "verifiable": true,
+      "verification_reason": "El comportamiento puede comprobarse mediante una prueba funcional.",
+      "specification": {
+        "schema_version": 3,
+        "extraction_status": "extracted",
+        "fields": {
+          "preconditions": [],
+          "inputs": [],
+          "main_flow": [
+            "Los informes de eficiencia deberían proporcionar información sobre las tendencias de las citas, el rendimiento del personal, los ingresos y los horarios de mayor demanda para mejorar la toma de decisiones."
+          ],
+          "business_rules": [],
+          "alternatives": [],
+          "outputs": [],
+          "acceptance_criteria": []
+        },
+        "quality": {
+          "clarity": {
+            "sufficient": true,
+            "reason": "La información proporcionada es clara y fácil de entender"
+          },
+          "verifiability": {
+            "sufficient": true,
+            "reason": "El comportamiento y los resultados son verificables y se pueden comprobar"
+          }
+        },
+        "scope": [
+          "Los informes de eficiencia deberían proporcionar información sobre las tendencias de las citas, el rendimiento del personal, los ingresos y los horarios de mayor demanda para mejorar la toma de decisiones.",
+          "Esa información es muy valiosa.",
+          "Semanal o mensualmente, los principales usuarios serán Nancy y Jim y el equipo de administración.",
+          "No.",
+          "Es aparece una visión sólida del éxito."
+        ]
+      }
+    },
+    {
+      "description": "El sistema deberá proporcionar información sobre los ingresos",
+      "actor": null,
+      "priority": "no_especificada",
+      "priority_reason": "La entrevista no expresa una prioridad explícita.",
+      "source_excerpt": "Los informes de eficiencia deberían proporcionar información sobre las tendencias de las citas, el rendimiento del personal, los ingresos y los horarios de mayor demanda para mejorar la toma de decisiones.",
+      "ambiguity_detected": false,
+      "ambiguity_reason": "No se identificaron ambigüedades relevantes.",
+      "verifiable": true,
+      "verification_reason": "El comportamiento puede comprobarse mediante una prueba funcional.",
+      "specification": {
+        "schema_version": 3,
+        "extraction_status": "extracted",
+        "fields": {
+          "preconditions": [],
+          "inputs": [],
+          "main_flow": [
+            "Los informes de eficiencia deberían proporcionar información sobre las tendencias de las citas, el rendimiento del personal, los ingresos y los horarios de mayor demanda para mejorar la toma de decisiones."
+          ],
+          "business_rules": [],
+          "alternatives": [],
+          "outputs": [],
+          "acceptance_criteria": []
+        },
+        "quality": {
+          "clarity": {
+            "sufficient": true,
+            "reason": "La información proporcionada es clara y no hay contradicciones"
+          },
+          "verifiability": {
+            "sufficient": true,
+            "reason": "El comportamiento y los resultados son explícitos y se pueden comprobar"
+          }
+        },
+        "scope": [
+          "Los informes de eficiencia deberían proporcionar información sobre las tendencias de las citas, el rendimiento del personal, los ingresos y los horarios de mayor demanda para mejorar la toma de decisiones.",
+          "Esa información es muy valiosa.",
+          "Semanal o mensualmente, los principales usuarios serán Nancy y Jim y el equipo de administración.",
+          "No.",
+          "Es aparece una visión sólida del éxito."
+        ]
+      }
+    },
+    {
+      "description": "El sistema deberá proporcionar información sobre los horarios de mayor demanda",
+      "actor": null,
+      "priority": "no_especificada",
+      "priority_reason": "La entrevista no expresa una prioridad explícita.",
+      "source_excerpt": "Los informes de eficiencia deberían proporcionar información sobre las tendencias de las citas, el rendimiento del personal, los ingresos y los horarios de mayor demanda para mejorar la toma de decisiones.",
+      "ambiguity_detected": false,
+      "ambiguity_reason": "No se identificaron ambigüedades relevantes.",
+      "verifiable": true,
+      "verification_reason": "El comportamiento puede comprobarse mediante una prueba funcional.",
+      "specification": {
+        "schema_version": 3,
+        "extraction_status": "extracted",
+        "fields": {
+          "preconditions": [],
+          "inputs": [],
+          "main_flow": [
+            "Los informes de eficiencia deberían proporcionar información sobre las tendencias de las citas, el rendimiento del personal, los ingresos y los horarios de mayor demanda para mejorar la toma de decisiones."
+          ],
+          "business_rules": [],
+          "alternatives": [],
+          "outputs": [],
+          "acceptance_criteria": []
+        },
+        "quality": {
+          "clarity": {
+            "sufficient": true,
+            "reason": ""
+          },
+          "verifiability": {
+            "sufficient": true,
+            "reason": ""
+          }
+        },
+        "scope": [
+          "Los informes de eficiencia deberían proporcionar información sobre las tendencias de las citas, el rendimiento del personal, los ingresos y los horarios de mayor demanda para mejorar la toma de decisiones.",
+          "Esa información es muy valiosa.",
+          "Semanal o mensualmente, los principales usuarios serán Nancy y Jim y el equipo de administración.",
+          "No.",
+          "Es aparece una visión sólida del éxito."
+        ]
+      }
+    }
+  ]
+}

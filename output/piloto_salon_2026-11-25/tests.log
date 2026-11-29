@@ -1,0 +1,123 @@
+C:\Users\sebastian\Desktop\tesis_srs\venv\Lib\site-packages\sqlalchemy\sql\schema.py:3627: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  return util.wrap_callable(lambda ctx: fn(), fn)  # type: ignore
+C:\Users\sebastian\Desktop\tesis_srs\venv\Lib\site-packages\flask_sqlalchemy\query.py:30: LegacyAPIWarning: The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+  rv = self.get(ident)
+Valoración de atributos no completada: TimeoutError
+Valoración de atributos no completada: TypeError
+Valoración de atributos no completada: TypeError
+Valoración de atributos no completada: TypeError
+Valoración de atributos no completada: TypeError
+----------------------------------------------------------------------
+Ran 98 tests in 16.701s
+
+OK
+
+============================================================
+ORQUESTADOR → INICIO
+Entrevista: 1
+Proyecto: 1
+============================================================
+
+ORQUESTADOR → Agente 1: Transcripción
+ORQUESTADOR → conservando transcripción original y aclaraciones.
+ORQUESTADOR → Agente 1 completado.
+
+ORQUESTADOR → Agente 2: Requisitos
+ORQUESTADOR → utilizando los RF actualizados; se conservan códigos e historial.
+ORQUESTADOR → Agente 2 completado.
+
+ORQUESTADOR → Agente 3: RAG
+ORQUESTADOR → Agente 3 completado.
+
+ORQUESTADOR → Agente 4: SRS
+ORQUESTADOR → Agente 4 completado.
+
+============================================================
+ORQUESTADOR → PROCESO COMPLETADO
+Documento SRS ID: 42
+============================================================
+
+============================================================
+ORQUESTADOR → INICIO
+Entrevista: 1
+Proyecto: 1
+============================================================
+
+ORQUESTADOR → Agente 1: Transcripción
+ORQUESTADOR → Agente 1 completado.
+
+ORQUESTADOR → Agente 2: Requisitos
+ORQUESTADOR → Agente 2 completado.
+
+ORQUESTADOR → Agente 3: RAG
+ORQUESTADOR → Agente 3 completado.
+
+ORQUESTADOR → Agente 4: SRS
+ORQUESTADOR → Agente 4 completado.
+
+============================================================
+ORQUESTADOR → PROCESO COMPLETADO
+Documento SRS ID: 42
+============================================================
+Proyecto 1 eliminado.
+
+============================================================
+Agente 2 → entrevista 1 | proyecto 1
+============================================================
+Transcripción actual → El bibliotecario debe registrar libros con título y autor. El título es obligatorio.
+
+Agente 2 → 1 RF guardado(s).
+
+============================================================
+Agente 2 → entrevista 1 | proyecto 1
+============================================================
+Transcripción actual → El sistema deberá registrar pacientes, agendar citas y emitir facturas. El sistema deberá consultar pacientes. El sistema deberá registrar pagos de clientes. El sistema deberá registrar pagos de proveedores.
+
+Agente 2 → 6 RF guardado(s).
+
+============================================================
+Agente 2 → entrevista 1 | proyecto 1
+============================================================
+Transcripción actual → Soy el duño de una tienda de ropa, me ayudan y yo queremos llevar todo en un cuaderno, necesitamos un programa para registrar productos, buscarlos a notar, rentar, registrar evoluciones, recibir aviso, de poca mercadería y consultar un desumen de las
+
+Agente 2 → 6 RF guardado(s).
+
+============================================================
+Agente 2 → entrevista 1 | proyecto 1
+============================================================
+Transcripción actual → Soy el responsable de la biblioteca y necesitamos un sistema para festionar nuestro catálogo. En esta entrevista voy a explicar únicamente la función de registrar libros. Esta funcionalidad es esencial y la utilizará el bibliotecario. El sistema debe
+
+Agente 2 → 1 RF guardado(s).
+
+============================================================
+Agente 2 → entrevista 1 | proyecto 1
+============================================================
+Transcripción actual → El bibliotecario debe registrar libros con título y autor. El título es obligatorio.
+
+============================================================
+Agente 2 → entrevista 1 | proyecto 1
+============================================================
+Transcripción actual → Soy el responsable de una biblioteca universitaria. Necesitamos un sistema que permita registrar libros, consultar el catálogo, registrar préstamos y generar un reporte de los libros más prestados. Voy a explicar cada funcionalidad por separado. El s
+
+Agente 2 → 4 RF guardado(s).
+
+============================================================
+Agente 2 → entrevista 1 | proyecto 1
+============================================================
+Transcripción actual → Soy el dueño de un taller de bicicletas. Actualmente anotamos los trabajos en un cuaderno y a veces se nos pierde información. Quiero un programa que nos ayude a registrar las bicicletas que recibimos, consultar los trabajos, avisar a los clientes y 
+
+Agente 2 → 4 RF guardado(s).
+
+============================================================
+Agente 2 → entrevista 1 | proyecto 1
+============================================================
+Transcripción actual → Nos hace falta conservar un historial de tratamientos.
+
+Agente 2 → 1 RF guardado(s).
+
+============================================================
+Agente 2 → entrevista 1 | proyecto 1
+============================================================
+Transcripción actual → El sistema deberá registrar libros con título y autor. El título es obligatorio. El sistema deberá consultar préstamos por fecha. Los datos de entrada son dos fechas. El sistema no debe permitir borrar préstamos activos.
+
+Agente 2 → 3 RF guardado(s).

@@ -249,7 +249,9 @@ class SRSAgent:
                 "**Actor:** " + (item.get("actor") or PENDING), "",
                 "**Prioridad:** " + self._priority(item.get("priority")), "",
             ]
-            rows = specification_rows(item.get("specification"), interviews.get(item.get("interview_id")) or item.get("source_excerpt") or "", item)
+            source = interviews.get(item.get("interview_id")) or item.get("source_excerpt") or ""
+            source += "\n" + (item.get("retained_evidence") or "")
+            rows = specification_rows(item.get("specification"), source, item)
             for row in rows:
                 if row["key"] == "acceptance_criteria":
                     continue

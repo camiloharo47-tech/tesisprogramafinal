@@ -1,0 +1,480 @@
+3.2 Requisitos funcionales
+Los RF se organizan mediante una ficha adaptada de identificación, comportamiento y criterios de aceptación. La estructura del documento permanece basada en IEEE 830-1998; la ficha no es una plantilla literal ni una declaración de cumplimiento de ISO/IEC/IEEE 29148. Los campos sin evidencia quedan pendientes de aclaración y los detalles se reproducen literalmente de la entrevista.
+RF-001
+Nombre: permitir a los clientes programar citas
+Origen: Entrevista 2
+Enunciado: El sistema deberá permitir a los clientes programar citas.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Quiero un sistema de reservas que permita a los clientes programar citas con anticipación para saber cuantos empleados deben trabajar ese día.
+Comportamiento principal:
+•	Quiero un sistema de reservas que permita a los clientes programar citas con anticipación para saber cuantos empleados deben trabajar ese día.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-002
+Nombre: Mostrar qué empleados trabajan cada día
+Origen: Entrevista 2
+Enunciado: Mostrar qué empleados trabajan cada día
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Existe algún otro detalle o preferencia que los clientes deban ingresar como la fefecha y hora de su preferencia o alguna observación adicional para el peluquero.
+Comportamiento principal:
+•	También debería mostrar qué empleados trabajan cada día, porque algunos clientes desean que un peluquero en particular les corte el cabello.
+•	Debería tener una apariencia sencilla.
+•	Los clientes tendrían que proporcionar información sobre su género, la longitud de su cabello y si desean cortarse el cabello, tenírselo entre otros servicios.
+•	Sí, eso también debería incluirse.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-003
+Nombre: preparar los registros en la computadora
+Origen: Entrevista 2
+Enunciado: El sistema deberá preparar los registros en la computadora
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Podrías especificar qué tipos de registros prepararás en la computadora, como los ingresos por servicios, los gastos, los salarios y posiblemente otros.
+Comportamiento principal:
+•	Me gustaría preparar los registros en la computadora y enviarlos por correo electrónico al contador, quien posteriormente preparará la declaración de impuestos.
+•	Entonces, deseas que el sistema se integre con Fast Acunce, para calcular el impuesto sobre bienes y servicios y gestionar la preparación de los registros que posteriormente serán enviados por correo electrónico a tu contador.
+•	Podrías especificar qué tipos de registros prepararás en la computadora, como los ingresos por servicios, los gastos, los salarios y posiblemente otros.
+•	Necesito todos esos registros para calcular el impuesto sobre bienes y servicios.
+•	Parece que deseas que el sistema lleve un registro de todas las transacciones financieras, incluidos los ingresos por servicios, los diferentes gastos y los salarios, para garantizar un cálculo preciso de los impuestos sobre bienes y servicios.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-004
+Nombre: enviar los registros por correo electrónico al contador
+Origen: Entrevista 2
+Enunciado: El sistema deberá enviar los registros por correo electrónico al contador
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Podrías especificar qué tipos de registros prepararás en la computadora, como los ingresos por servicios, los gastos, los salarios y posiblemente otros.
+Comportamiento principal:
+•	Me gustaría preparar los registros en la computadora y enviarlos por correo electrónico al contador, quien posteriormente preparará la declaración de impuestos.
+•	Entonces, deseas que el sistema se integre con Fast Acunce, para calcular el impuesto sobre bienes y servicios y gestionar la preparación de los registros que posteriormente serán enviados por correo electrónico a tu contador.
+•	Parece que deseas que el sistema lleve un registro de todas las transacciones financieras, incluidos los ingresos por servicios, los diferentes gastos y los salarios, para garantizar un cálculo preciso de los impuestos sobre bienes y servicios.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-005
+Nombre: recibir la declaración de impuestos del contador
+Origen: Entrevista 2
+Enunciado: El sistema deberá recibir la declaración de impuestos del contador
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Podrías especificar qué tipos de registros prepararás en la computadora, como los ingresos por servicios, los gastos, los salarios y posiblemente otros.
+Comportamiento principal:
+•	Me gustaría preparar los registros en la computadora y enviarlos por correo electrónico al contador, quien posteriormente preparará la declaración de impuestos.
+•	Entonces, deseas que el sistema se integre con Fast Acunce, para calcular el impuesto sobre bienes y servicios y gestionar la preparación de los registros que posteriormente serán enviados por correo electrónico a tu contador.
+•	Podrías especificar qué tipos de registros prepararás en la computadora, como los ingresos por servicios, los gastos, los salarios y posiblemente otros.
+•	Necesito todos esos registros para calcular el impuesto sobre bienes y servicios.
+•	Parece que deseas que el sistema lleve un registro de todas las transacciones financieras, incluidos los ingresos por servicios, los diferentes gastos y los salarios, para garantizar un cálculo preciso de los impuestos sobre bienes y servicios.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-006
+Nombre: controlar los suministros
+Origen: Entrevista 2
+Enunciado: El sistema deberá controlar los suministros
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+Pendiente de aclaración
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-007
+Nombre: notificar sobre los suministros
+Origen: Entrevista 2
+Enunciado: El sistema deberá notificar sobre los suministros
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+Pendiente de aclaración
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-008
+Nombre: tener preferencias de notificación
+Origen: Entrevista 2
+Enunciado: El sistema deberá tener preferencias de notificación
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+Pendiente de aclaración
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-009
+Nombre: realizar un seguimiento de productos como el shampoo, otros productos para el cabello, café, agua y diversos artículos, incluidos los equipos que se dañen
+Origen: Entrevista 2
+Enunciado: El sistema deberá realizar un seguimiento de productos como el shampoo, otros productos para el cabello, café, agua y diversos artículos, incluidos los equipos que se dañen.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	El sistema debería realizar un seguimiento de productos como el shampoo, otros productos para el cabello, café, agua y diversos artículos, incluidos los equipos que se dañen.
+•	Por ejemplo, podría enviarte alertas por correo electrónico o mediante notificaciones en intervalos específicos como una vez por semana para revisar y solicitar los suministros necesarios.
+•	Finalmente, hablemos sobre la generación de informes para administrar tu negocio de manera más eficiente.
+•	Para resumir, has mencionado como requisitos principales un sistema de reservas, el seguimiento de los registros financieros integrado con Fast Acquins, la gestión de inventario con notificaciones y la generación de informes completos.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+•	RF-009-CA-01: Si eso estaría bien.
+RF-010
+Nombre: sincronización en tiempo real
+Origen: Entrevista 2
+Enunciado: sincronización en tiempo real
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Como te gustaría interactuar con la integración de Fast Acounts, por ejemplo, preferirías una sincronización en tiempo real, exportaciones periódicas de datos, u otro método.
+Comportamiento principal:
+•	No sé cuál es la mejor opción, por lo que ustedes deberían elegir la masa adecuada.
+•	De acuerdo con los estándares de la industria, una sincronización en tiempo real con Fast Acounts proporcionaría una experiencia más fluida, garantizando que tus datos financieros estén siempre actualizados sin necesidad de intervención manual.
+Reglas de negocio:
+•	De acuerdo con los estándares de la industria, una sincronización en tiempo real con Fast Acounts proporcionaría una experiencia más fluida, garantizando que tus datos financieros estén siempre actualizados sin necesidad de intervención manual.
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-011
+Nombre: exportaciones periódicas de datos
+Origen: Entrevista 2
+Enunciado: exportaciones periódicas de datos
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Como te gustaría interactuar con la integración de Fast Acounts, por ejemplo, preferirías una sincronización en tiempo real, exportaciones periódicas de datos, u otro método.
+Comportamiento principal:
+•	No sé cuál es la mejor opción, por lo que ustedes deberían elegir la masa adecuada.
+Reglas de negocio:
+•	De acuerdo con los estándares de la industria, una sincronización en tiempo real con Fast Acounts proporcionaría una experiencia más fluida, garantizando que tus datos financieros estén siempre actualizados sin necesidad de intervención manual.
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-012
+Nombre: realizar a pedidos automáticamente cuando los suministros estén por agotarse
+Origen: Entrevista 2
+Enunciado: El sistema deberá realizar a pedidos automáticamente cuando los suministros estén por agotarse
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Preferirías que el sistema realizar a pedidos automáticamente cuando los suministros estén por agotarse o te gustaría recibir notificaciones para revisar
+Comportamiento principal:
+Pendiente de aclaración
+Reglas de negocio:
+•	Preferirías que el sistema realizar a pedidos automáticamente cuando los suministros estén por agotarse o te gustaría recibir notificaciones para revisar
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-013
+Nombre: notificar al usuario para revisar los pedidos
+Origen: Entrevista 2
+Enunciado: El sistema deberá notificar al usuario para revisar los pedidos
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Preferirías que el sistema realizar a pedidos automáticamente cuando los suministros estén por agotarse o te gustaría recibir notificaciones para revisar
+Comportamiento principal:
+Pendiente de aclaración
+Reglas de negocio:
+•	Preferirías que el sistema realizar a pedidos automáticamente cuando los suministros estén por agotarse o te gustaría recibir notificaciones para revisar
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-014
+Nombre: realizar los pedidos manualmente
+Origen: Entrevista 2
+Enunciado: El sistema deberá realizar los pedidos manualmente.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	realizar los pedidos manualmente.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-015
+Nombre: No, me gustaría realizar los pedidos personalmente, pero sí quisiera recibir las notificaciones
+Origen: Entrevista 2
+Enunciado: No, me gustaría realizar los pedidos personalmente, pero sí quisiera recibir las notificaciones.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+Pendiente de aclaración
+Reglas de negocio:
+•	No, me gustaría realizar los pedidos personalmente, pero sí quisiera recibir las notificaciones.
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-016
+Nombre: gestionar las citas de los clientes
+Origen: Entrevista 2
+Enunciado: El sistema deberá gestionar las citas de los clientes
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	En primer lugar, el sistema de reservas deberá gestionar las citas de los clientes y los horarios de los empleados.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-017
+Nombre: gestionar los horarios de los empleados
+Origen: Entrevista 2
+Enunciado: El sistema deberá gestionar los horarios de los empleados
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	En primer lugar, el sistema de reservas deberá gestionar las citas de los clientes y los horarios de los empleados.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-018
+Nombre: considerar servicios específicos como el secado de cabello, los cortes de estilo, la manicura y los tratamientos faciales
+Origen: Entrevista 2
+Enunciado: El sistema deberá considerar servicios específicos como el secado de cabello, los cortes de estilo, la manicura y los tratamientos faciales.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	También deberá considerar servicios específicos como el secado de cabello, los cortes de estilo, la manicura y los tratamientos faciales.
+•	Además, se deberá contar con una aplicación móvil o web fácil de utilizar, tanto para los clientes como para el personal del salón.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-019
+Nombre: sincronizar los registros financieros con Fast at Accentus en tiempo real, garantizando el cálculo y registro preciso de los impuestos sobreviniendo, servicios, ingresos, gastos y salarios
+Origen: Entrevista 2
+Enunciado: El sistema deberá sincronizar los registros financieros con Fast at Accentus en tiempo real, garantizando el cálculo y registro preciso de los impuestos sobreviniendo, servicios, ingresos, gastos y salarios.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	En segundo lugar, el seguimiento de los registros financieros deberá integrarse con Fast at Accentus mediante una sincronización en tiempo real, garantizando el cálculo y registro preciso de los impuestos sobrevieneis y servicios, los ingresos, los gastos y los salarios.
+Comportamiento principal:
+•	En segundo lugar, el seguimiento de los registros financieros deberá integrarse con Fast at Accentus mediante una sincronización en tiempo real, garantizando el cálculo y registro preciso de los impuestos sobrevieneis y servicios, los ingresos, los gastos y los salarios.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-020
+Nombre: permitir preparar los registros para enviarlos por correo electrónico al contador, quien se encargará de las declaraciones de impuestos
+Origen: Entrevista 2
+Enunciado: El sistema deberá permitir preparar los registros para enviarlos por correo electrónico al contador, quien se encargará de las declaraciones de impuestos.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	También deberá permitir preparar los registros para enviarlos por correo electrónico al contador, quien se encargará de las declaraciones de impuestos.
+Comportamiento principal:
+•	También deberá permitir preparar los registros para enviarlos por correo electrónico al contador, quien se encargará de las declaraciones de impuestos.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+•	RF-020-CA-01: También deberá permitir preparar los registros para enviarlos por correo electrónico al contador, quien se encargará de las declaraciones de impuestos.
+RF-021
+Nombre: realizar un seguimiento de suministros como el shampoo, los productos para el cabello, el café, el agua y los equipos
+Origen: Entrevista 2
+Enunciado: El sistema deberá realizar un seguimiento de suministros como el shampoo, los productos para el cabello, el café, el agua y los equipos.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	En tercer lugar, la gestión de inventario deberá realizar un seguimiento de suministros como el shampoo, los productos para el cabello, el café, el agua y los equipos.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-022
+Nombre: Notificarte con anticipación cuando los suministros estén por agotarse sin realizar pedidos de manera automática
+Origen: Entrevista 2
+Enunciado: Notificarte con anticipación cuando los suministros estén por agotarse sin realizar pedidos de manera automática.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	También deberá notificarte con anticipación cuando los suministros estén por agotarse sin realizar pedidos de manera automática.
+Comportamiento principal:
+•	También deberá notificarte con anticipación cuando los suministros estén por agotarse sin realizar pedidos de manera automática.
+Reglas de negocio:
+•	También deberá notificarte con anticipación cuando los suministros estén por agotarse sin realizar pedidos de manera automática.
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-023
+Nombre: proporcionar información sobre la demanda de los clientes y otros indicadores operativos que permitan administrar el negocio de manera más eficiente
+Origen: Entrevista 2
+Enunciado: El sistema deberá proporcionar información sobre la demanda de los clientes y otros indicadores operativos que permitan administrar el negocio de manera más eficiente.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	En cuarto lugar, la generación de informes completos deberá proporcionar información sobre la demanda de los clientes y otros indicadores operativos que permitan administrar el negocio de manera más eficiente.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración

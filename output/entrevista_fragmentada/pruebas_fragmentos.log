@@ -1,0 +1,77 @@
+C:\Users\sebastian\Desktop\tesis_srs\venv\Lib\site-packages\sqlalchemy\sql\schema.py:3627: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  return util.wrap_callable(lambda ctx: fn(), fn)  # type: ignore
+C:\Users\sebastian\Desktop\tesis_srs\venv\Lib\site-packages\flask_sqlalchemy\query.py:30: LegacyAPIWarning: The Query.get() method is considered legacy as of the 1.x series of SQLAlchemy and becomes a legacy construct in 2.0. The method is now available as Session.get() (deprecated since: 2.0) (Background on SQLAlchemy 2.0 at: https://sqlalche.me/e/b8d9)
+  rv = self.get(ident)
+[2026-11-25 23:59:45,051] ERROR in routes: No se pudo guardar la entrevista con sus fragmentos.
+Traceback (most recent call last):
+  File "C:\Users\sebastian\Desktop\tesis_srs\app\routes.py", line 404, in upload_interview
+    audio.save(path)
+    ~~~~~~~~~~^^^^^^
+  File "C:\Users\sebastian\Desktop\tesis_srs\tests\test_interview_audio_parts.py", line 71, in fail_second
+    raise OSError('Disco de prueba lleno')
+OSError: Disco de prueba lleno
+======================================================================
+FAIL: test_extraction_uses_details_from_the_next_fragment (test_interview_audio_parts.InterviewAudioPartsTests.test_extraction_uses_details_from_the_next_fragment)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\sebastian\Desktop\tesis_srs\tests\test_interview_audio_parts.py", line 162, in test_extraction_uses_details_from_the_next_fragment
+    self.assertTrue(any('stock' in quote for quote in fields['alternatives']))
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true
+
+----------------------------------------------------------------------
+Ran 12 tests in 2.824s
+
+FAILED (failures=1)
+Proyecto 1 eliminado.
+Agente 1 → transcribiendo entrevista 1...
+Agente 1 → transcripción completada.
+
+============================================================
+Agente 2 → entrevista 1 | proyecto 1
+============================================================
+Transcripción actual → El sistema deberá registrar ventas.
+
+Los datos de entrada son producto y cantidad. Si no hay stock, no se guarda la venta.
+
+Agente 2 → 1 RF guardado(s).
+Agente 1 → transcribiendo entrevista 1...
+Agente 1 → transcribiendo entrevista 1...
+
+============================================================
+ORQUESTADOR → INICIO
+Entrevista: 1
+Proyecto: 1
+============================================================
+
+ORQUESTADOR → Agente 1: Transcripción
+Agente 1 → transcribiendo entrevista 1...
+Agente 1 → transcribiendo entrevista 1...
+Agente 1 → transcripción completada.
+
+============================================================
+ORQUESTADOR → INICIO
+Entrevista: 1
+Proyecto: 1
+============================================================
+
+ORQUESTADOR → Agente 1: Transcripción
+Agente 1 → transcribiendo entrevista 1...
+Agente 1 → transcripción completada.
+ORQUESTADOR → Agente 1 completado.
+
+ORQUESTADOR → Agente 2: Requisitos
+ORQUESTADOR → Agente 2 completado.
+
+ORQUESTADOR → Agente 3: RAG
+ORQUESTADOR → Agente 3 completado.
+
+ORQUESTADOR → Agente 4: SRS
+ORQUESTADOR → Agente 4 completado.
+
+============================================================
+ORQUESTADOR → PROCESO COMPLETADO
+Documento SRS ID: 1
+============================================================
+Agente 1 → transcribiendo entrevista 1...
+Agente 1 → transcripción completada.

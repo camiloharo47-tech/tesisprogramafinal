@@ -1,0 +1,383 @@
+Los RF se organizan mediante una ficha adaptada de identificación, comportamiento y criterios de aceptación. La estructura del documento permanece basada en IEEE 830-1998; la ficha no es una plantilla literal ni una declaración de cumplimiento de ISO/IEC/IEEE 29148. Los campos sin evidencia quedan pendientes de aclaración y los detalles se reproducen literalmente de la entrevista.
+RF-001
+Nombre: mostrar una lista de servicios disponibles en el salón de belleza
+Origen: Entrevista 6
+Enunciado: El sistema deberá mostrar una lista de servicios disponibles en el salón de belleza.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+Pendiente de aclaración
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-002
+Nombre: permitir a los clientes realizar reservas de servicios
+Origen: Entrevista 6
+Enunciado: El sistema deberá permitir a los clientes realizar reservas de servicios.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+Pendiente de aclaración
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-003
+Nombre: mostrar la disponibilidad de los servicios en el salón de belleza
+Origen: Entrevista 6
+Enunciado: El sistema deberá mostrar la disponibilidad de los servicios en el salón de belleza.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+Pendiente de aclaración
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-004
+Nombre: gestionar actualmente los horarios de los empleados y las citas
+Origen: Entrevista 6
+Enunciado: El sistema deberá gestionar actualmente los horarios de los empleados y las citas.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Excelente, utilizo una agenda de reservas en la que también están registrados los horarios de trabajo.
+•	Si alguien desea reservar una cita, se verifica la disponibilidad en la agenda y si es posible, se registra la cita.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+•	Existe algún problema o ineficiencia particular con este método, como reservas duplicadas o conflictos de horarios.
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+•	RF-004-CA-01: Si alguien desea reservar una cita, se verifica la disponibilidad en la agenda y si es posible, se registra la cita.
+RF-005
+Nombre: resolver desafíos específicos con el método actual de gestión de horarios y citas
+Origen: Entrevista 6
+Enunciado: El sistema deberá resolver desafíos específicos con el método actual de gestión de horarios y citas.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Excelente, utilizo una agenda de reservas en la que también están registrados los horarios de trabajo.
+•	Si alguien desea reservar una cita, se verifica la disponibilidad en la agenda y si es posible, se registra la cita.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+•	Existe algún problema o ineficiencia particular con este método, como reservas duplicadas o conflictos de horarios.
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-006
+Nombre: Garantizar que todos tengan suficientes horas de trabajo, sin que trabajen demasiado horas
+Origen: Entrevista 6
+Enunciado: Garantizar que todos tengan suficientes horas de trabajo, sin que trabajen demasiado horas
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Garantizar que todos tengan suficientes horas de trabajo, sin que trabajen demasiado horas, es complicado y requiere mucho tiempo.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-007
+Nombre: mostrar una lista de citas y horarios de trabajo
+Origen: Entrevista 6
+Enunciado: El sistema deberá mostrar una lista de citas y horarios de trabajo
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	En el sistema quiero poder asignar al personal de acuerdo con la demanda, de modo que nadie esté en el salón innecesariamente, ni tenga una carga de trabajo excesiva debido a la falta de personal.
+Comportamiento principal:
+•	En el sistema quiero poder asignar al personal de acuerdo con la demanda, de modo que nadie esté en el salón innecesariamente, ni tenga una carga de trabajo excesiva debido a la falta de personal.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-008
+Nombre: permitir que el usuario agregue nuevas citas y horarios de trabajo
+Origen: Entrevista 6
+Enunciado: El sistema deberá permitir que el usuario agregue nuevas citas y horarios de trabajo
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	En el sistema quiero poder asignar al personal de acuerdo con la demanda, de modo que nadie esté en el salón innecesariamente, ni tenga una carga de trabajo excesiva debido a la falta de personal.
+Comportamiento principal:
+•	En el sistema quiero poder asignar al personal de acuerdo con la demanda, de modo que nadie esté en el salón innecesariamente, ni tenga una carga de trabajo excesiva debido a la falta de personal.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-009
+Nombre: eliminar citas y horarios de trabajo
+Origen: Entrevista 6
+Enunciado: El sistema deberá eliminar citas y horarios de trabajo
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	En el sistema quiero poder asignar al personal de acuerdo con la demanda, de modo que nadie esté en el salón innecesariamente, ni tenga una carga de trabajo excesiva debido a la falta de personal.
+Comportamiento principal:
+•	En el sistema quiero poder asignar al personal de acuerdo con la demanda, de modo que nadie esté en el salón innecesariamente, ni tenga una carga de trabajo excesiva debido a la falta de personal.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-010
+Nombre: integrarse directamente con el sistema contable
+Origen: Entrevista 6
+Enunciado: El sistema deberá integrarse directamente con el sistema contable.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Solo para aclarar, te gustaría que el software se integrara directamente con tu sistema contable o preferirías que generará informes que posteriormente pudieran ser utilizados por tu contador.
+Comportamiento principal:
+•	Solo para aclarar, te gustaría que el software se integrara directamente con tu sistema contable o preferirías que generará informes que posteriormente pudieran ser utilizados por tu contador.
+Reglas de negocio:
+•	Solo para aclarar, te gustaría que el software se integrara directamente con tu sistema contable o preferirías que generará informes que posteriormente pudieran ser utilizados por tu contador.
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-011
+Nombre: generar informes que posteriormente puedan ser utilizados por el contador
+Origen: Entrevista 6
+Enunciado: El sistema deberá generar informes que posteriormente puedan ser utilizados por el contador.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Solo para aclarar, te gustaría que el software se integrara directamente con tu sistema contable o preferirías que generará informes que posteriormente pudieran ser utilizados por tu contador.
+Comportamiento principal:
+•	Solo para aclarar, te gustaría que el software se integrara directamente con tu sistema contable o preferirías que generará informes que posteriormente pudieran ser utilizados por tu contador.
+Reglas de negocio:
+•	Solo para aclarar, te gustaría que el software se integrara directamente con tu sistema contable o preferirías que generará informes que posteriormente pudieran ser utilizados por tu contador.
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-012
+Nombre: ayudar en la planificación de horarios
+Origen: Entrevista 6
+Enunciado: El sistema deberá ayudar en la planificación de horarios
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+Pendiente de aclaración
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-013
+Nombre: ayudar en la contabilidad
+Origen: Entrevista 6
+Enunciado: El sistema deberá ayudar en la contabilidad
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+Pendiente de aclaración
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-014
+Nombre: Enviar registros por correo electrónico al contador
+Origen: Entrevista 6
+Enunciado: Enviar registros por correo electrónico al contador
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Los registros deberían enviarse por correo electrónico al contador.
+Comportamiento principal:
+•	Los registros deberían enviarse por correo electrónico al contador.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-015
+Nombre: Proporcionar credenciales de accesos individuales a los empleados
+Origen: Entrevista 6
+Enunciado: Proporcionar credenciales de accesos individuales a los empleados
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Proporcionar credenciales de accesos individuales a los empleados puede mejorar la accesibilidad y la comunicación.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-016
+Nombre: permitir a los clientes realizar una reserva
+Origen: Entrevista 6
+Enunciado: El sistema deberá permitir a los clientes realizar una reserva
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Sí, un sitio web para realizar reservas sería ideal, pero los empleados también necesitan poder registrar citas, en caso de que alguien llame y realice una reserva de esa manera.
+Reglas de negocio:
+•	Sí, un sitio web para realizar reservas sería ideal, pero los empleados también necesitan poder registrar citas, en caso de que alguien llame y realice una reserva de esa manera.
+Excepciones y alternativas:
+•	Por ejemplo, te gustaría contar con una aplicación o un portal web para clientes donde puedan reservar, modificar o cancelar citas.
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-017
+Nombre: incluir recordatorios decitas
+Origen: Entrevista 6
+Enunciado: El sistema deberá incluir recordatorios decitas
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	En cuanto a la interacción con los clientes, te gustaría incluir alguna funcionalidad adicional, como recordatorios decitas, programas de fidelización o recopilación de opiniones de los clientes.
+Comportamiento principal:
+•	Un sistema basado en la nube está bien, ya que de esa manera puedo realizar un seguimiento desde casa.
+Reglas de negocio:
+•	Tienes alguna restricción presupuestaria particular o has considerado si prefieres una solución basada en la nube o una instalada localmente.
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-018
+Nombre: incluir programas de fidelización
+Origen: Entrevista 6
+Enunciado: El sistema deberá incluir programas de fidelización
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	En cuanto a la interacción con los clientes, te gustaría incluir alguna funcionalidad adicional, como recordatorios decitas, programas de fidelización o recopilación de opiniones de los clientes.
+Comportamiento principal:
+•	Un sistema basado en la nube está bien, ya que de esa manera puedo realizar un seguimiento desde casa.
+Reglas de negocio:
+•	Tienes alguna restricción presupuestaria particular o has considerado si prefieres una solución basada en la nube o una instalada localmente.
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-019
+Nombre: recopilar opiniones de los clientes
+Origen: Entrevista 6
+Enunciado: El sistema deberá recopilar opiniones de los clientes
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	En cuanto a la interacción con los clientes, te gustaría incluir alguna funcionalidad adicional, como recordatorios decitas, programas de fidelización o recopilación de opiniones de los clientes.
+Comportamiento principal:
+•	Un sistema basado en la nube está bien, ya que de esa manera puedo realizar un seguimiento desde casa.
+Reglas de negocio:
+•	Tienes alguna restricción presupuestaria particular o has considerado si prefieres una solución basada en la nube o una instalada localmente.
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración

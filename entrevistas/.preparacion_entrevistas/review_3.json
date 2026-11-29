@@ -1,0 +1,1481 @@
+{
+  "cases": [
+    {
+      "case_id": "ESQUI-10",
+      "notes": [
+        "Los programas de fidelización, la expansión a otros centros y las visitas virtuales se plantean como posibilidades futuras; no se convierten en funciones obligatorias actuales.",
+        "La entrevista solicita clima y nieve actuales; no concreta un horizonte de pronóstico."
+      ],
+      "catalog": [
+        {
+          "id": "R1",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá permitir reservar y alquilar los servicios de los centros desde el sitio web y tramitar automáticamente las reservas que no presenten problemas.",
+          "evidence": [
+            {
+              "position": 9,
+              "quote": "book or rent our services directly"
+            },
+            {
+              "position": 15,
+              "quote": "it should be dealing with reservations automatically as long as there are no problems."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R2",
+          "status": "respaldado",
+          "requirement_es": "El sitio web deberá conectarse con redes sociales para realizar promociones y publicidad.",
+          "evidence": [
+            {
+              "position": 11,
+              "quote": "We do want to be able to easily run promotions and advertisments through social media."
+            },
+            {
+              "position": 13,
+              "quote": "social media platforms should be connected."
+            }
+          ],
+          "note": "No se nombran plataformas concretas."
+        },
+        {
+          "id": "R3",
+          "status": "parcial",
+          "requirement_es": "El sistema deberá centralizar en una base de datos las reservas y los préstamos de los centros.",
+          "evidence": [
+            {
+              "position": 9,
+              "quote": "We want to keep track of the bookings and lendings in one database"
+            }
+          ],
+          "note": "La centralización de inventario no se explicita con la misma claridad."
+        },
+        {
+          "id": "R4",
+          "status": "parcial",
+          "requirement_es": "El sistema deberá registrar el equipo disponible y el que ya se encuentra alquilado.",
+          "evidence": [
+            {
+              "position": 15,
+              "quote": "The system should keep track of equipment and how much is available or already rented out."
+            }
+          ],
+          "note": "No se detalla inventario de ropa u otros artículos."
+        },
+        {
+          "id": "R5",
+          "status": "parcial",
+          "requirement_es": "El sitio deberá mostrar información actualizada del clima y las condiciones de nieve de los centros.",
+          "evidence": [
+            {
+              "position": 35,
+              "quote": "Can we add a live weather service for our customers to stay up to date with the current weather and snow conditions at the resorts?"
+            }
+          ],
+          "note": "Se solicitan condiciones actuales; el catálogo incluye pronósticos."
+        },
+        {
+          "id": "R6",
+          "status": "respaldado",
+          "requirement_es": "El sitio deberá permitir reservar clases de esquí y alquilar el equipo y la ropa ofrecidos por los centros.",
+          "evidence": [
+            {
+              "position": 5,
+              "quote": "They can book rooms, borrow ski equipment and clothing and book ski training classes with us."
+            },
+            {
+              "position": 9,
+              "quote": "book or rent our services directly"
+            }
+          ],
+          "note": "Los servicios descritos en M005 se incorporan a la reserva y alquiler en línea solicitados en M009."
+        },
+        {
+          "id": "R7",
+          "status": "parcial",
+          "requirement_es": "El sistema deberá ofrecer opciones de pago habituales para los clientes.",
+          "evidence": [
+            {
+              "position": 33,
+              "quote": "So offering common payment options should be included of course."
+            }
+          ],
+          "note": "No se concretan los medios ni el alcance de pagos para cada categoría de servicio."
+        },
+        {
+          "id": "R8",
+          "status": "parcial",
+          "requirement_es": "El sistema deberá generar reportes contables programados y bajo demanda, permitir reportes por centro o conjuntos y generar reportes de promociones a partir de plantillas.",
+          "evidence": [
+            {
+              "position": 9,
+              "quote": "generate reports for all resorts at once or individually"
+            },
+            {
+              "position": 15,
+              "quote": "Accounting reports should be generated automatically at given times, but we should also be able to generate them on demand."
+            },
+            {
+              "position": 21,
+              "quote": "It would be great if we could specify a report template that is generated by the system after a promotion has ended"
+            }
+          ],
+          "note": "Se piden análisis de reservas, alcance y recepción de promociones; no se explicitan todos los reportes de inventario del catálogo."
+        }
+      ],
+      "additional": [
+        {
+          "requirement_es": "El sistema deberá permitir al personal agregar, eliminar y corregir manualmente registros contables, reservas y alquileres.",
+          "evidence": [
+            {
+              "position": 15,
+              "quote": "So accounting, booking or rents can be added or removed manually if needed."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "requirement_es": "El sistema deberá permitir incorporar reseñas de clientes y recomendaciones personalizadas.",
+          "evidence": [
+            {
+              "position": 10,
+              "quote": "customer reviews, personalized recommendations, or loyalty programs"
+            },
+            {
+              "position": 11,
+              "quote": "I want to be able to add these features. I think customer reviews and personalized recommendations are pretty standard"
+            }
+          ],
+          "note": "La fidelización se deja para el futuro."
+        },
+        {
+          "requirement_es": "El sistema deberá recibir comentarios inmediatos de los clientes durante su estancia, incluidas incidencias y sugerencias de funciones futuras.",
+          "evidence": [
+            {
+              "position": 25,
+              "quote": "the option to give feedback as soon as they find something that they didn't like"
+            },
+            {
+              "position": 39,
+              "quote": "Can we add customer suggestions for future features to the real-time feedback system"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "requirement_es": "El sistema deberá permitir al personal disponible acceder a los comentarios de clientes y recibir avisos para atenderlos.",
+          "evidence": [
+            {
+              "position": 26,
+              "quote": "trigger alerts for specific staff members or departments"
+            },
+            {
+              "position": 27,
+              "quote": "Yes. Maybe an email system or something where staff members that are avilable can access this feedback and react to it would be great."
+            }
+          ],
+          "note": "El correo es una alternativa propuesta, no el único canal fijado."
+        },
+        {
+          "requirement_es": "El sistema deberá ofrecer sugerencias de actuación al personal para responder a comentarios o incidencias.",
+          "evidence": [
+            {
+              "position": 28,
+              "quote": "help them handle various types of feedback or issues as they arise"
+            },
+            {
+              "position": 29,
+              "quote": "maybe suggestions for actions that they can do would be great"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "requirement_es": "El sitio deberá mostrar el estado de operación y los tiempos de espera de los remontes en tiempo real.",
+          "evidence": [
+            {
+              "position": 37,
+              "quote": "The real time updates on ski lift operations and wait times would be great."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "requirement_es": "El sitio deberá incluir un calendario de eventos e imágenes de los centros.",
+          "evidence": [
+            {
+              "position": 37,
+              "quote": "Also the event calendar sounds like a good idea."
+            },
+            {
+              "position": 37,
+              "quote": "maybe we can start with some nice pictures or something like that."
+            }
+          ],
+          "note": ""
+        }
+      ]
+    },
+    {
+      "case_id": "ESQUI-11",
+      "notes": [
+        "Las preferencias estéticas y la protección de datos se conservan en la entrevista, pero no se clasifican aquí como requisitos funcionales."
+      ],
+      "catalog": [
+        {
+          "id": "R1",
+          "status": "respaldado",
+          "requirement_es": "El sitio deberá permitir reservas de habitaciones y mostrar disponibilidad por centro, habitación y período solicitado.",
+          "evidence": [
+            {
+              "position": 9,
+              "quote": "reservation, booking and payment is possible online"
+            },
+            {
+              "position": 21,
+              "quote": "For the reservation, they should be able to see the different rooms and if they are available for their desired time"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R2",
+          "status": "respaldado",
+          "requirement_es": "El sitio deberá conectarse con Twitter, Facebook e Instagram para anunciar los centros y sus ofertas.",
+          "evidence": [
+            {
+              "position": 23,
+              "quote": "I would like the website to be connected with social media which will help in advertising on varios platforms like Twitter, Facebook and Instagram."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R3",
+          "status": "respaldado",
+          "requirement_es": "El sitio deberá conectarse con una base central que registre reservas, clases, alquileres e inventario de cada centro, incluidos los datos de clientes y servicios reservados.",
+          "evidence": [
+            {
+              "position": 5,
+              "quote": "The website should be connected with a centralized database that keeps track of reservations, bookings, hires and inventory in each resort."
+            },
+            {
+              "position": 19,
+              "quote": "For reservation, the time span, room, and personal data of the customer needs to be stored."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R4",
+          "status": "parcial",
+          "requirement_es": "El sistema deberá registrar inventario y equipo reservado, con tallas, nivel y datos del cliente.",
+          "evidence": [
+            {
+              "position": 19,
+              "quote": "For inventory the shoe size, size, skill level and personal data  and the booked equipement needs to be stored."
+            }
+          ],
+          "note": "No se identifica expresamente la ropa ni otros tipos de artículos del catálogo."
+        },
+        {
+          "id": "R5",
+          "status": "respaldado",
+          "requirement_es": "El sitio deberá mostrar el pronóstico del tiempo de las próximas dos semanas y las condiciones de nieve del día.",
+          "evidence": [
+            {
+              "position": 29,
+              "quote": "The weather forecast for the next two weeks and the snow condition for the day. Best is from wetter-online."
+            }
+          ],
+          "note": "Wetter-online es la fuente preferida mencionada."
+        },
+        {
+          "id": "R6",
+          "status": "parcial",
+          "requirement_es": "El sitio deberá permitir reservar clases según horario y nivel, y registrar el equipo reservado por los clientes.",
+          "evidence": [
+            {
+              "position": 19,
+              "quote": "For bookings of training classes the time, the skill level and the personal data of the customer needs to be stored."
+            },
+            {
+              "position": 19,
+              "quote": "the booked equipement needs to be stored."
+            },
+            {
+              "position": 21,
+              "quote": "For the booking of the classes they should see what different classes there are (skill level, times, ..)."
+            }
+          ],
+          "note": "No se especifica el alquiler de ropa."
+        },
+        {
+          "id": "R7",
+          "status": "respaldado",
+          "requirement_es": "El sitio deberá permitir pagos en línea con tarjeta de crédito y PayPal.",
+          "evidence": [
+            {
+              "position": 9,
+              "quote": "payment is possible online"
+            },
+            {
+              "position": 21,
+              "quote": "For the payment options they should be able to pay with credit card or paypal."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R8",
+          "status": "parcial",
+          "requirement_es": "El sistema deberá generar reportes financieros semanales, mensuales y anuales, e identificar qué clientes ya pagaron.",
+          "evidence": [
+            {
+              "position": 27,
+              "quote": "I want to have nice overviews of financial aspects in the time spans: week, month, year"
+            },
+            {
+              "position": 27,
+              "quote": "I want to be able to see which costumer already payed."
+            }
+          ],
+          "note": "Se detallan reportes financieros, pero no todos los reportes de reservas e inventario del catálogo."
+        }
+      ],
+      "additional": [
+        {
+          "requirement_es": "El sistema deberá restringir el acceso a los reportes al propietario y a su equipo.",
+          "evidence": [
+            {
+              "position": 27,
+              "quote": "The reports should, for sure, only be accessed by me and my team."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "requirement_es": "El sitio deberá mostrar imágenes en vivo de las cámaras situadas en las montañas próximas a los centros.",
+          "evidence": [
+            {
+              "position": 29,
+              "quote": "There should be the real-time view of the life-cam that is situated on the mountains next to my resorts"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "requirement_es": "La página principal deberá mostrar las opciones de reserva y clases, con enlaces para consultar cada servicio, e imágenes de los centros.",
+          "evidence": [
+            {
+              "position": 25,
+              "quote": "There should be nice pictures of our beautiful resorts."
+            },
+            {
+              "position": 25,
+              "quote": "On the homepage, the differents options should be visible (Reservation, Booking of classes,...). Then the user can click on the subject he is interested in / wants to inform about."
+            }
+          ],
+          "note": ""
+        }
+      ]
+    },
+    {
+      "case_id": "ESQUI-12",
+      "notes": [
+        "M003 reproduce una descripción extensa del escenario en la voz del participante; forma parte de la entrada original.",
+        "M019 contiene un error textual en la descripción del contenido semanal. No se corrige ni se interpreta automáticamente ese término.",
+        "Las confirmaciones breves se leen junto con la pregunta inmediatamente anterior."
+      ],
+      "catalog": [
+        {
+          "id": "R1",
+          "status": "respaldado",
+          "requirement_es": "El sistema en línea deberá permitir reservas y contrataciones de los servicios de los centros.",
+          "evidence": [
+            {
+              "position": 3,
+              "quote": "an online system with reservation, booking, and payment options"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R2",
+          "status": "respaldado",
+          "requirement_es": "El sitio deberá enlazarse con Twitter, Facebook e Instagram para promocionar los centros mediante publicaciones que incluyan información meteorológica e imágenes.",
+          "evidence": [
+            {
+              "position": 3,
+              "quote": "a social media connection with the website"
+            },
+            {
+              "position": 15,
+              "quote": "the platform should be linked to Twitter, Facebooka and Instagram"
+            },
+            {
+              "position": 19,
+              "quote": "weather and pictures"
+            }
+          ],
+          "note": "La creación y gestión del contenido será interna; no se solicitan herramientas de coordinación del equipo."
+        },
+        {
+          "id": "R3",
+          "status": "respaldado",
+          "requirement_es": "El sitio deberá conectarse a una base central que registre reservas, contrataciones, alquileres e inventario de los tres centros.",
+          "evidence": [
+            {
+              "position": 3,
+              "quote": "connect the online website with a centralized database of her/his business that keeps track of reservations, bookings, hires, and inventory in each resort."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R4",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá gestionar el inventario de los centros, incluidos los artículos de alquiler.",
+          "evidence": [
+            {
+              "position": 3,
+              "quote": "ski equipment and clothing hire"
+            },
+            {
+              "position": 3,
+              "quote": "inventory in each resort"
+            },
+            {
+              "position": 3,
+              "quote": "Inventory management"
+            }
+          ],
+          "note": "M003 relaciona los servicios de alquiler con el inventario centralizado."
+        },
+        {
+          "id": "R5",
+          "status": "respaldado",
+          "requirement_es": "El sitio deberá mostrar pronósticos meteorológicos y condiciones de nieve actualizados en tiempo real, tanto en la página principal como durante la reserva.",
+          "evidence": [
+            {
+              "position": 10,
+              "quote": "displayed on both the main page and during the booking process"
+            },
+            {
+              "position": 11,
+              "quote": "Yes, it should be displayed on both pages."
+            },
+            {
+              "position": 13,
+              "quote": "The weather should be updated realtime and with snow conditions"
+            }
+          ],
+          "note": "El participante pide utilizar una fuente meteorológica estadounidense sin identificar un proveedor preciso."
+        },
+        {
+          "id": "R6",
+          "status": "respaldado",
+          "requirement_es": "El sitio deberá permitir reservar clases y alquilar equipo y ropa de esquí.",
+          "evidence": [
+            {
+              "position": 3,
+              "quote": "ski equipment and clothing hire, and ski training classes"
+            },
+            {
+              "position": 3,
+              "quote": "Online hotel reservation, hiring, and booking training classes"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R7",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá permitir pagos en línea de los servicios ofrecidos.",
+          "evidence": [
+            {
+              "position": 3,
+              "quote": "an online system with reservation, booking, and payment options"
+            }
+          ],
+          "note": "No se detallan los medios de pago."
+        },
+        {
+          "id": "R8",
+          "status": "parcial",
+          "requirement_es": "El sistema deberá ofrecer reportes de ocupación, niveles de inventario y tendencias de reservas, por centro y para el conjunto de centros.",
+          "evidence": [
+            {
+              "position": 26,
+              "quote": "occupancy rates, inventory levels, or booking trends, both for individual resorts and across all locations"
+            },
+            {
+              "position": 27,
+              "quote": "Yes, all.of them"
+            }
+          ],
+          "note": "No se concretan reportes de pagos."
+        }
+      ],
+      "additional": [
+        {
+          "requirement_es": "El sistema deberá sincronizar de manera programada los datos de los centros con la base central.",
+          "evidence": [
+            {
+              "position": 28,
+              "quote": "scheduled data synchronizations between the resorts and the central system"
+            },
+            {
+              "position": 29,
+              "quote": "Scheduled"
+            }
+          ],
+          "note": "La frecuencia no queda definida; M031 solo indica que no será frecuente."
+        }
+      ]
+    },
+    {
+      "case_id": "ESQUI-13",
+      "notes": [
+        "No se solicita explícitamente cobrar en línea; registrar depósitos de alquiler no demuestra la existencia de una pasarela de pago.",
+        "Los reportes generales de pagos y reservas no se detallan. Se piden estadísticas de alquiler y de campañas.",
+        "Los recordatorios de devolución, controles de depósitos y autorización de reposición son ampliaciones concretas del alcance de alquiler e inventario."
+      ],
+      "catalog": [
+        {
+          "id": "R1",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá permitir reservas de habitaciones, equipo y clases, mostrando disponibilidad en tiempo real y precios dinámicos.",
+          "evidence": [
+            {
+              "position": 5,
+              "quote": "I definitely want real-time availability and dynamic pricing for the bookings of the rooms, equipment and lessons."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R2",
+          "status": "respaldado",
+          "requirement_es": "El sitio deberá conectarse con Instagram, Facebook y X y publicar automáticamente ofertas promocionales y novedades.",
+          "evidence": [
+            {
+              "position": 3,
+              "quote": "connect the website to social media platforms like instagram, facebook and x"
+            },
+            {
+              "position": 9,
+              "quote": "automatic posts of promotion offers and updates on social media platforms would be crucial for me."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R3",
+          "status": "respaldado",
+          "requirement_es": "El sitio deberá conectarse con una base central que registre reservas, alquileres de ropa y equipo e inventario de cada centro.",
+          "evidence": [
+            {
+              "position": 3,
+              "quote": "connect the online website with a centralised database which keeps track of reservations, bookings, hires of clothing and skiing equipment and inventory for each resort."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R4",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá gestionar el inventario de los centros, emitir alertas de existencias bajas y sugerir reposiciones cuya ejecución requiera autorización.",
+          "evidence": [
+            {
+              "position": 3,
+              "quote": "hires of clothing and skiing equipment and inventory for each resort"
+            },
+            {
+              "position": 7,
+              "quote": "low-stock alerts yes - then suggestions of automatic reordering but with a feature so it needs authorisation for the actual order of new stock."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R5",
+          "status": "respaldado",
+          "requirement_es": "El sitio deberá mostrar pronósticos meteorológicos y de condiciones de nieve para los clientes.",
+          "evidence": [
+            {
+              "position": 5,
+              "quote": "Also I want a forecast about the weather and snow conditions on the platform for the customers."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R6",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá permitir reservar clases y alquilar equipo y ropa, registrar depósitos y estado de los artículos, y enviar recordatorios de devolución.",
+          "evidence": [
+            {
+              "position": 3,
+              "quote": "hires of clothing and skiing equipment"
+            },
+            {
+              "position": 5,
+              "quote": "bookings of the rooms, equipment and lessons"
+            },
+            {
+              "position": 7,
+              "quote": "Return reminders would be a great feature for the customers! Tracking of the deposits and the condition of the items would be perfect."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R7",
+          "status": "no_identificado",
+          "requirement_es": "",
+          "evidence": [],
+          "note": "No se solicita pago en línea. El seguimiento de depósitos de alquiler no equivale a procesarlos."
+        },
+        {
+          "id": "R8",
+          "status": "parcial",
+          "requirement_es": "El sistema deberá mostrar los artículos y tallas más alquilados y métricas de interacción, clics y conversiones de campañas.",
+          "evidence": [
+            {
+              "position": 7,
+              "quote": "a feature that shows the most frequent rented items and sizes to get an overview"
+            },
+            {
+              "position": 9,
+              "quote": "User engagement, clicks would be great to track and also how many of the users really end up booking something."
+            }
+          ],
+          "note": "Se piden vistas analíticas específicas, sin definir todos los reportes de reservas, pagos e inventario del catálogo."
+        }
+      ],
+      "additional": [
+        {
+          "requirement_es": "El sitio deberá permitir reseñas de clientes.",
+          "evidence": [
+            {
+              "position": 5,
+              "quote": "Customer reviews would be great."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "requirement_es": "El sistema deberá limitar el acceso según centro y departamento: los gerentes locales accederán a su centro, la asistente del propietario a todos los sistemas y el resto del personal a su departamento, con consulta de existencias del mismo departamento en otros centros.",
+          "evidence": [
+            {
+              "position": 15,
+              "quote": "a local manager and an assistent manager who will need full access to all the systems relevant for their resort."
+            },
+            {
+              "position": 15,
+              "quote": "My assistant will need full access to all the systems."
+            },
+            {
+              "position": 15,
+              "quote": "The other stuff should just get access to their department"
+            },
+            {
+              "position": 15,
+              "quote": "get information about the stock of the specific department of the other locations."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "requirement_es": "El sistema deberá sincronizar en tiempo real los datos de los tres centros.",
+          "evidence": [
+            {
+              "position": 16,
+              "quote": "data to be synchronized across all three resorts"
+            },
+            {
+              "position": 17,
+              "quote": "I would like to have real time synchronization for that."
+            }
+          ],
+          "note": ""
+        }
+      ]
+    },
+    {
+      "case_id": "ESQUI-14",
+      "notes": [
+        "M007 describe pagos actuales semimanuales; no establece que el nuevo sitio deba procesar pagos.",
+        "La promoción en Instagram se desarrolla principalmente como campaña con creadores de contenido, sin precisar una integración técnica con el sitio.",
+        "La cámara en vivo es una opción propuesta por el participante, no una condición firme.",
+        "M045 confirma en contexto las funciones de inventario propuestas en M044."
+      ],
+      "catalog": [
+        {
+          "id": "R1",
+          "status": "respaldado",
+          "requirement_es": "El sitio deberá permitir reservas de hotel y mostrar sus precios y disponibilidad en un calendario.",
+          "evidence": [
+            {
+              "position": 9,
+              "quote": "online hotel reservation"
+            },
+            {
+              "position": 29,
+              "quote": "Prices should be visible"
+            },
+            {
+              "position": 29,
+              "quote": "A calender which shows the available nights for hotel"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R2",
+          "status": "parcial",
+          "requirement_es": "El proyecto deberá permitir promocionar los centros mediante redes sociales, con foco en Instagram.",
+          "evidence": [
+            {
+              "position": 9,
+              "quote": "promotion and advertisement through social media"
+            },
+            {
+              "position": 37,
+              "quote": "The focus should be on Instagram."
+            }
+          ],
+          "note": "La entrevista pide promoción, pero no concreta conexión entre redes y sitio ni automatización; revisar antes de tratarla como función técnica implementable."
+        },
+        {
+          "id": "R3",
+          "status": "parcial",
+          "requirement_es": "El sistema deberá centralizar la información operativa de los tres centros.",
+          "evidence": [
+            {
+              "position": 5,
+              "quote": "I want everything digital and centralized for all three resorts."
+            }
+          ],
+          "note": "No se especifica una base central ni se enumera qué datos deberá contener."
+        },
+        {
+          "id": "R4",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá gestionar inventario en tiempo real y emitir alertas de reposición.",
+          "evidence": [
+            {
+              "position": 9,
+              "quote": "inventory management"
+            },
+            {
+              "position": 44,
+              "quote": "real-time inventory tracking, reporting, restock alerts"
+            },
+            {
+              "position": 45,
+              "quote": "all the things you already noted."
+            }
+          ],
+          "note": "El participante confirma las funciones propuestas; no detalla categorías de artículos."
+        },
+        {
+          "id": "R5",
+          "status": "respaldado",
+          "requirement_es": "El sitio deberá mostrar pronósticos del tiempo y de nieve en tiempo real y un panorama anual de las condiciones habituales para planificar reservas futuras.",
+          "evidence": [
+            {
+              "position": 9,
+              "quote": "query weather and snow condition forecasts"
+            },
+            {
+              "position": 47,
+              "quote": "real-time"
+            },
+            {
+              "position": 49,
+              "quote": "An overview over the whole year would be nice so that customers booking months in advance can see how the weather in their desired month usually is and how the snow condition at that time usually is."
+            }
+          ],
+          "note": "El panorama anual describe condiciones habituales, no un pronóstico exacto de todo el año."
+        },
+        {
+          "id": "R6",
+          "status": "parcial",
+          "requirement_es": "El sitio deberá permitir alquilar equipo y reservar clases, con precios visibles y calendario de disponibilidad.",
+          "evidence": [
+            {
+              "position": 17,
+              "quote": "the online hotel reservations, equipment hire and booking training classes"
+            },
+            {
+              "position": 29,
+              "quote": "the availabilities for training classes or equipment."
+            }
+          ],
+          "note": "No se menciona alquiler de ropa."
+        },
+        {
+          "id": "R7",
+          "status": "no_identificado",
+          "requirement_es": "",
+          "evidence": [],
+          "note": "Los pagos se describen como parte del sistema actual. No se solicita expresamente pago en línea."
+        },
+        {
+          "id": "R8",
+          "status": "parcial",
+          "requirement_es": "El sistema deberá generar reportes de inventario.",
+          "evidence": [
+            {
+              "position": 44,
+              "quote": "real-time inventory tracking, reporting, restock alerts"
+            },
+            {
+              "position": 45,
+              "quote": "all the things you already noted."
+            }
+          ],
+          "note": "No se solicitan reportes financieros o de reservas."
+        }
+      ],
+      "additional": [
+        {
+          "requirement_es": "El sistema deberá permitir comentarios y reseñas de clientes integrados con el sistema de reservas.",
+          "evidence": [
+            {
+              "position": 12,
+              "quote": "customer feedback and reviews on the website"
+            },
+            {
+              "position": 13,
+              "quote": "Yes, I think that might be a good way to increase the clientel, too."
+            },
+            {
+              "position": 50,
+              "quote": "customer feedback and reviews"
+            },
+            {
+              "position": 51,
+              "quote": "integrated with the booking system."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "requirement_es": "El sitio podrá mostrar imágenes de una cámara en vivo.",
+          "evidence": [
+            {
+              "position": 47,
+              "quote": "maybe also a live cam"
+            }
+          ],
+          "note": "Función opcional expresada tentativamente por el participante."
+        },
+        {
+          "requirement_es": "El sitio deberá mostrar fotografías de los centros y sus alrededores.",
+          "evidence": [
+            {
+              "position": 23,
+              "quote": "beautiful pictures of the resorts and the surroundings."
+            }
+          ],
+          "note": ""
+        }
+      ]
+    },
+    {
+      "case_id": "ESQUI-15",
+      "notes": [
+        "La conversación está principalmente en alemán; los requisitos se redactan en español y las citas conservan el original.",
+        "La estrategia de redes sociales se encarga a una agencia y se acompaña de capacitación; no se especifica una conexión funcional entre el sitio y las redes.",
+        "Los hoteles, alquiler de esquís y clases de M005 describen servicios existentes. No se asume que todos sus procesos deban reservarse en línea."
+      ],
+      "catalog": [
+        {
+          "id": "R1",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá permitir reservas en línea.",
+          "evidence": [
+            {
+              "position": 25,
+              "quote": "Ja ich möchte Online Reservierungen und Zahluingen ermöglichen"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R2",
+          "status": "no_identificado",
+          "requirement_es": "",
+          "evidence": [],
+          "note": "Se solicita presencia y capacitación en redes sociales, pero no una función del sitio que las conecte."
+        },
+        {
+          "id": "R3",
+          "status": "parcial",
+          "requirement_es": "El sistema deberá centralizar los datos de reservas y administración en una base de datos.",
+          "evidence": [
+            {
+              "position": 23,
+              "quote": "unser Buchungs-und Verwaltungssystem umstrukturieren möchten. Wir möchten komplette digitalisieren + eine zentrale datenbank"
+            }
+          ],
+          "note": "No se enumeran todos los tipos de datos del catálogo ni se detalla la conexión del sitio."
+        },
+        {
+          "id": "R4",
+          "status": "parcial",
+          "requirement_es": "El sistema deberá permitir la administración digital de todo el inventario.",
+          "evidence": [
+            {
+              "position": 25,
+              "quote": "eine digitale verwaltung über alles inventar"
+            }
+          ],
+          "note": "No se detallan los artículos ni operaciones específicas del inventario."
+        },
+        {
+          "id": "R5",
+          "status": "no_identificado",
+          "requirement_es": "",
+          "evidence": [],
+          "note": "No se solicita información meteorológica o de nieve."
+        },
+        {
+          "id": "R6",
+          "status": "no_identificado",
+          "requirement_es": "",
+          "evidence": [],
+          "note": "Se nombran alquileres y clases como servicios actuales, pero no se pide explícitamente su reserva o alquiler desde el sitio."
+        },
+        {
+          "id": "R7",
+          "status": "parcial",
+          "requirement_es": "El sistema deberá permitir pagos en línea.",
+          "evidence": [
+            {
+              "position": 25,
+              "quote": "Online Reservierungen und Zahluingen ermöglichen"
+            }
+          ],
+          "note": "No se detallan medios de pago ni las categorías de transacciones que cubrirán."
+        },
+        {
+          "id": "R8",
+          "status": "no_identificado",
+          "requirement_es": "",
+          "evidence": [],
+          "note": "La pregunta sobre reportes no recibe una solicitud específica de generación de reportes."
+        }
+      ],
+      "additional": []
+    },
+    {
+      "case_id": "ESQUI-16",
+      "notes": [
+        "M020 introduce en el resumen pagos múltiples y modificaciones de reservas sin una petición específica previa. M021 cierra con aprobación genérica; se señalan como ambiguos y no se incorporan como funciones inequívocamente solicitadas.",
+        "No se infiere una base central a partir de que la cadena tenga tres centros.",
+        "Las alertas de avalanchas son una función deseada inicialmente opcional, después concretada con canal SMS."
+      ],
+      "catalog": [
+        {
+          "id": "R1",
+          "status": "respaldado",
+          "requirement_es": "El sitio deberá permitir reservas de habitaciones, alquileres, clases, alimentación y traslado al centro, mostrando disponibilidad.",
+          "evidence": [
+            {
+              "position": 9,
+              "quote": "Room reservations, rentals, classes, board, transfer to the resort"
+            },
+            {
+              "position": 9,
+              "quote": "availability, rentals, classes, board"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R2",
+          "status": "parcial",
+          "requirement_es": "El proyecto deberá permitir promociones y publicidad en Twitter, Facebook e Instagram.",
+          "evidence": [
+            {
+              "position": 3,
+              "quote": "promotion and advertisement through social media"
+            },
+            {
+              "position": 11,
+              "quote": "Ttwitter, Facebook and Iinstagram"
+            },
+            {
+              "position": 11,
+              "quote": "promotional offers, advertising"
+            }
+          ],
+          "note": "Se identifican plataformas y fines, pero no se describe la conexión técnica entre sitio y redes."
+        },
+        {
+          "id": "R3",
+          "status": "no_identificado",
+          "requirement_es": "",
+          "evidence": [],
+          "note": "No se solicita una base central; solo integración con el sitio existente."
+        },
+        {
+          "id": "R4",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá gestionar inventario de equipo y ropa y registrar disponibilidad de clases, docentes y habitaciones.",
+          "evidence": [
+            {
+              "position": 3,
+              "quote": "automate and digitalize our inventory management"
+            },
+            {
+              "position": 7,
+              "quote": "skiing equipment, clothing, skiing classes, hiring skiing teachers, available rooms"
+            }
+          ],
+          "note": "La entrevista amplía inventario a otros recursos. No se fija actualización de inventario en tiempo real."
+        },
+        {
+          "id": "R5",
+          "status": "respaldado",
+          "requirement_es": "El sitio deberá mostrar gráficas de pronósticos meteorológicos y de nieve a partir de estaciones de montaña, actualizadas cada 30 minutos.",
+          "evidence": [
+            {
+              "position": 15,
+              "quote": "a forecast for the snow and weather conditionsthat the customers can look up during their trips"
+            },
+            {
+              "position": 17,
+              "quote": "using the forecast information from the weather stations on the mountains"
+            },
+            {
+              "position": 17,
+              "quote": "every 30 minuits"
+            },
+            {
+              "position": 19,
+              "quote": "graphs"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R6",
+          "status": "respaldado",
+          "requirement_es": "El sitio deberá permitir reservar clases y alquilar equipo de esquí y ropa.",
+          "evidence": [
+            {
+              "position": 3,
+              "quote": "the online reservation, booking of equipment and classes"
+            },
+            {
+              "position": 7,
+              "quote": "skiing equipment, clothing"
+            },
+            {
+              "position": 9,
+              "quote": "rentals, classes"
+            }
+          ],
+          "note": "La ropa aparece dentro de los artículos que el sistema gestionará."
+        },
+        {
+          "id": "R7",
+          "status": "no_identificado",
+          "requirement_es": "",
+          "evidence": [],
+          "note": "El participante no selecciona las opciones de pago propuestas en M008. El resumen M020 las agrega y recibe solo un cierre genérico; requiere aclaración antes de incluirlas en la referencia."
+        },
+        {
+          "id": "R8",
+          "status": "parcial",
+          "requirement_es": "El sistema deberá ofrecer reportes de utilización de capacidad y ganancias semanales por persona.",
+          "evidence": [
+            {
+              "position": 6,
+              "quote": "Are there any specific reports or metrics you would need from this system?"
+            },
+            {
+              "position": 7,
+              "quote": "use of capacitz,amount of gain per week per person"
+            }
+          ],
+          "note": "No se definen todos los reportes de reservas, pagos e inventario del catálogo ni un sistema central."
+        }
+      ],
+      "additional": [
+        {
+          "requirement_es": "El sitio deberá proporcionar una búsqueda, información de los tres centros y sus alojamientos, reseñas de clientes y una página de preguntas y respuestas.",
+          "evidence": [
+            {
+              "position": 11,
+              "quote": "a search bar, visibility of all three resorts, all the important information about each resort and its accomodations, customer reviews and also a Q&A page"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "requirement_es": "El sistema deberá integrarse con el sitio web existente.",
+          "evidence": [
+            {
+              "position": 12,
+              "quote": "existing infrastructure or platforms that these new systems must integrate with"
+            },
+            {
+              "position": 13,
+              "quote": "existing website"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "requirement_es": "El servicio de atención de reservas deberá estar disponible por llamada o mediante chat en el sitio.",
+          "evidence": [
+            {
+              "position": 13,
+              "quote": "either a call or a chat on the website"
+            }
+          ],
+          "note": "El participante ofrece alternativas; no exige implementar ambos canales."
+        },
+        {
+          "requirement_es": "El sistema deberá avisar por SMS cuando exista alto riesgo de avalanchas, sin configuración de alertas por parte del cliente.",
+          "evidence": [
+            {
+              "position": 17,
+              "quote": "alerts for a high risk of avalanches would be nice to have"
+            },
+            {
+              "position": 18,
+              "quote": "Should users have the capability to customize their alerts"
+            },
+            {
+              "position": 19,
+              "quote": "2. no"
+            },
+            {
+              "position": 19,
+              "quote": "short reminder via sms"
+            }
+          ],
+          "note": "Requisito de preferencia inicial, con canal y ausencia de personalización posteriormente especificados."
+        }
+      ]
+    },
+    {
+      "case_id": "ESQUI-17",
+      "notes": [
+        "La palabra hiring se desarrolla en M010–M011 como contratación laboral, no como alquiler de equipo. No se sustituye por la acepción del catálogo.",
+        "El calendario de eventos se plantea para el futuro y queda separado del alcance inmediato.",
+        "M007 confirma conjuntamente las funciones propuestas en M006."
+      ],
+      "catalog": [
+        {
+          "id": "R1",
+          "status": "respaldado",
+          "requirement_es": "El sitio deberá gestionar reservas mediante un calendario sincronizado y mostrar disponibilidad en tiempo real.",
+          "evidence": [
+            {
+              "position": 5,
+              "quote": "The website should manage new reservations"
+            },
+            {
+              "position": 6,
+              "quote": "booking calendar synchronization"
+            },
+            {
+              "position": 7,
+              "quote": "Yes all of them"
+            },
+            {
+              "position": 15,
+              "quote": "Real-time availability is a must"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R2",
+          "status": "no_identificado",
+          "requirement_es": "",
+          "evidence": [],
+          "note": "No se solicitan redes sociales ni su conexión con el sitio."
+        },
+        {
+          "id": "R3",
+          "status": "parcial",
+          "requirement_es": "El sistema deberá centralizar la gestión de cuentas e impuestos de todos los centros y compartir el calendario necesario para las reservas.",
+          "evidence": [
+            {
+              "position": 11,
+              "quote": "a centrelized database to manage accounts taxes etc in all resorts at one central location"
+            },
+            {
+              "position": 13,
+              "quote": "the calender with opening, thats needed for customers to book a visit."
+            }
+          ],
+          "note": "La base se pide para cuentas e impuestos; no se confirma que incluya inventario y alquileres."
+        },
+        {
+          "id": "R4",
+          "status": "no_identificado",
+          "requirement_es": "",
+          "evidence": [],
+          "note": "No se solicita gestión de inventario."
+        },
+        {
+          "id": "R5",
+          "status": "parcial",
+          "requirement_es": "El sitio deberá mostrar el pronóstico meteorológico de los centros y actualizarlo con cada consulta del cliente.",
+          "evidence": [
+            {
+              "position": 7,
+              "quote": "a weather forecast for the ski resorts"
+            },
+            {
+              "position": 9,
+              "quote": "The weather infomration should be updated with each inquiry from a customer"
+            }
+          ],
+          "note": "No se solicitan pronósticos o condiciones de nieve."
+        },
+        {
+          "id": "R6",
+          "status": "parcial",
+          "requirement_es": "El sitio deberá permitir que los clientes reserven clases de entrenamiento.",
+          "evidence": [
+            {
+              "position": 5,
+              "quote": "the customers should be able to book training classes"
+            }
+          ],
+          "note": "No se solicitan alquileres de ropa o equipo; hiring se refiere a contratación laboral."
+        },
+        {
+          "id": "R7",
+          "status": "parcial",
+          "requirement_es": "El sistema de reservas deberá integrar pasarelas de pago.",
+          "evidence": [
+            {
+              "position": 6,
+              "quote": "payment gateways"
+            },
+            {
+              "position": 7,
+              "quote": "Yes all of them"
+            }
+          ],
+          "note": "No se precisan proveedores ni cobertura de pagos de alquileres."
+        },
+        {
+          "id": "R8",
+          "status": "no_identificado",
+          "requirement_es": "",
+          "evidence": [],
+          "note": "La gestión de cuentas e impuestos no incluye una petición explícita de reportes."
+        }
+      ],
+      "additional": [
+        {
+          "requirement_es": "El sitio deberá publicar vacantes y gestionar postulaciones de empleo.",
+          "evidence": [
+            {
+              "position": 10,
+              "quote": "posting job listings or managing applications"
+            },
+            {
+              "position": 11,
+              "quote": "Yes there should be job listings and management applications"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "requirement_es": "El sistema deberá permitir perfiles de clientes.",
+          "evidence": [
+            {
+              "position": 6,
+              "quote": "customer profiles"
+            },
+            {
+              "position": 7,
+              "quote": "Yes all of them"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "requirement_es": "El sistema deberá restringir la base administrativa al personal interno, permitiendo a clientes consultar el calendario de disponibilidad.",
+          "evidence": [
+            {
+              "position": 13,
+              "quote": "The database is exclusivly for internal use, ecxept for the calender with opening"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "requirement_es": "El calendario podrá incorporar eventos especiales en una fase futura.",
+          "evidence": [
+            {
+              "position": 15,
+              "quote": "special events aren´t planed yet but the funktionality should be possible in the future"
+            }
+          ],
+          "note": "Capacidad futura explícita; no se considera obligatoria para la primera versión."
+        }
+      ]
+    },
+    {
+      "case_id": "ESQUI-18",
+      "notes": [
+        "Las exigencias de simplicidad, costos, código abierto y adaptabilidad son restricciones o preferencias; no se convierten aquí en funciones adicionales.",
+        "La consulta de intereses y búsquedas de clientes no equivale por sí sola a un sistema de generación de reportes.",
+        "Solo se solicita clima actual, sin pronóstico ni nieve."
+      ],
+      "catalog": [
+        {
+          "id": "R1",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá digitalizar las reservas y mostrar habitaciones disponibles con sus precios.",
+          "evidence": [
+            {
+              "position": 7,
+              "quote": "Digitalization of a booking system"
+            },
+            {
+              "position": 19,
+              "quote": "reservations, customer service, payment"
+            },
+            {
+              "position": 27,
+              "quote": "see when which rooms are available and at what costs."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R2",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá planificar y publicar automáticamente contenido en múltiples redes sociales y reutilizar las publicaciones con imágenes en una sección tipo blog del sitio.",
+          "evidence": [
+            {
+              "position": 13,
+              "quote": "connect the social media posts with the website"
+            },
+            {
+              "position": 35,
+              "quote": "the tool should allow planning the posts in advance and automatically create the posts when scheduled on all platforms."
+            },
+            {
+              "position": 37,
+              "quote": "use the social media posts data that was added to the tool as source to build a blog-like experience."
+            },
+            {
+              "position": 39,
+              "quote": "just the posts with images on the site"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R3",
+          "status": "parcial",
+          "requirement_es": "El sistema deberá centralizar la base de datos y compartir procesos digitales de reservas, atención y pagos entre los hoteles.",
+          "evidence": [
+            {
+              "position": 11,
+              "quote": "Centralize the database and share different standardized processes between entities."
+            },
+            {
+              "position": 19,
+              "quote": "reservations, customer service, payment"
+            }
+          ],
+          "note": "No se solicita almacenamiento central de inventario y alquileres."
+        },
+        {
+          "id": "R4",
+          "status": "no_identificado",
+          "requirement_es": "",
+          "evidence": [],
+          "note": "No se solicita inventario."
+        },
+        {
+          "id": "R5",
+          "status": "parcial",
+          "requirement_es": "El sitio deberá mostrar el clima actual mediante una API meteorológica.",
+          "evidence": [
+            {
+              "position": 39,
+              "quote": "showing the current weathe"
+            },
+            {
+              "position": 41,
+              "quote": "using a weather api"
+            }
+          ],
+          "note": "No se solicitan pronósticos ni condiciones de nieve."
+        },
+        {
+          "id": "R6",
+          "status": "no_identificado",
+          "requirement_es": "",
+          "evidence": [],
+          "note": "No se solicitan clases ni alquiler de ropa o equipo."
+        },
+        {
+          "id": "R7",
+          "status": "parcial",
+          "requirement_es": "El sistema deberá integrar un servicio de pagos para los procesos de los hoteles.",
+          "evidence": [
+            {
+              "position": 19,
+              "quote": "payment"
+            },
+            {
+              "position": 21,
+              "quote": "same for payment system, i would check if something like stripe can be used"
+            }
+          ],
+          "note": "Stripe es una alternativa por evaluar; no se fija un proveedor ni se detallan pagos de alquileres."
+        },
+        {
+          "id": "R8",
+          "status": "no_identificado",
+          "requirement_es": "",
+          "evidence": [],
+          "note": "Se solicitan datos de búsquedas e intereses de clientes, pero no generación explícita de reportes."
+        }
+      ],
+      "additional": [
+        {
+          "requirement_es": "El sistema deberá permitir destacar fechas y ofrecer descuentos en períodos de baja demanda.",
+          "evidence": [
+            {
+              "position": 27,
+              "quote": "have the possibility to highlight certain dates and/or provide discounts that are currently not as highly of demand"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "requirement_es": "El sistema deberá permitir consultar qué buscan los clientes potenciales.",
+          "evidence": [
+            {
+              "position": 27,
+              "quote": "see what potential customers are looking/searching for"
+            }
+          ],
+          "note": ""
+        }
+      ]
+    }
+  ]
+}

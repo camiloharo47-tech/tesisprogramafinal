@@ -46,12 +46,37 @@ Entrevista {{ interview.id }}
     <div class="card-body">
 
         <h5>
-            Archivo de audio
+            Audios de la entrevista
         </h5>
 
+        {% if interview.audio_parts %}
+        <p class="text-muted">Estos {{ interview.audio_count }} archivo(s) pertenecen a una sola entrevista.
+            La extracción utilizará el texto completo en el orden indicado.</p>
+        <form method="POST" action="{{ url_for('main.order_interview_audio', interview_id=interview.id) }}">
+            <ul class="list-unstyled mb-3">
+            {% for part in interview.audio_parts %}
+                <li class="d-flex flex-wrap align-items-center gap-2 mb-2">
+                    {% if not audio_order_locked and interview.audio_count > 1 %}
+                    <label for="position-{{ part.id }}">Orden</label>
+                    <input class="form-control" style="width: 5rem" type="number" id="position-{{ part.id }}"
+                           name="position_{{ part.id }}" value="{{ part.position }}" min="1" max="{{ interview.audio_count }}" required>
+                    {% else %}
+                    <span class="badge bg-secondary">Parte {{ part.position }}</span>
+                    {% endif %}
+                    <span class="text-break">{{ part.original_name }}</span>
+                </li>
+            {% endfor %}
+            </ul>
+            {% if not audio_order_locked and interview.audio_count > 1 %}
+            <p class="small text-muted">Asigna 1 al primer fragmento, 2 al segundo, y así sucesivamente, sin repetir números.</p>
+            <button class="btn btn-outline-primary" type="submit">Guardar orden de los fragmentos</button>
+            {% endif %}
+        </form>
+        {% else %}
         <p class="mb-0">
             {{ interview.audio_path }}
         </p>
+        {% endif %}
 
     </div>
 
@@ -166,7 +191,7 @@ Entrevista {{ interview.id }}
         <p class="text-muted">
 
             El Agente 2 analizará la transcripción
-            utilizando Ollama para identificar
+            junto con las demás entrevistas del proyecto utilizando Ollama para identificar
             únicamente requisitos funcionales.
 
         </p>
@@ -174,25 +199,23 @@ Entrevista {{ interview.id }}
 
         <div class="d-flex gap-2">
 
-            {% if not interview.clarifications %}
             <form
                 method="POST"
-                action="{{ url_for('main.analyze_requirements', interview_id=interview.id) }}"
+                action="{{ url_for('main.project_requirements', project_id=project.id) }}"
             >
 
                 <button
                     type="submit"
                     class="btn btn-success"
                 >
-                    Analizar requisitos funcionales
+                    Analizar todas las entrevistas del proyecto
                 </button>
 
             </form>
 
 
-            {% endif %}
             <a
-                href="{{ url_for('main.view_requirements', interview_id=interview.id) }}"
+                href="{{ url_for('main.project_requirements', project_id=project.id) }}"
                 class="btn btn-outline-secondary"
             >
                 Ver requisitos

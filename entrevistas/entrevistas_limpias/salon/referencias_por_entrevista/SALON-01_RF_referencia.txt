@@ -1,0 +1,72 @@
+REFERENCIA POR ENTREVISTA — PENDIENTE DE VALIDACIÓN HUMANA
+
+Extraída de salon/requisitos_funcionales.txt, sin modificar sus enunciados,
+clasificaciones ni citas. Esta referencia fue preparada con ayuda de IA;
+no constituye todavía un documento elaborado o validado manualmente.
+
+RESPALDADO: incluir el alcance confirmado tras revisar la evidencia.
+PARCIAL: considerar solo el enunciado limitado a lo expresado.
+NO IDENTIFICADO: se conserva para trazabilidad; NO es un RF esperado.
+ADICIONALES: revisar y considerar las funciones respaldadas por el diálogo.
+Las citas se mantienen en su idioma original. No se han traducido aquí.
+Las rutas JSON y Excel parten de la carpeta entrevistas del proyecto.
+
+========================================================================
+SALON-01
+========================================================================
+Entrevista limpia: entrevistas/SALON-01.txt
+JSON de origen: interviews_json/1fa79326-df01-46c6-b09a-582a6f7396a9.json
+Excel correspondiente: interviews_categorized_rq3/1fa79326-df01-46c6-b09a-582a6f7396a9.xlsx
+Fuente de las citas: messages[position].message_text del JSON.
+El Excel clasifica preguntas; no se utilizó como catálogo de RF.
+
+SALON-01-R1 | Salon-R1 | RESPALDADO
+  El sistema deberá permitir a los clientes reservar citas.
+    Evidencia M019 (Participante):
+      The booking system should enable clients to book appointments, view availability, choose hairdressers, manage waitlists, and sync with the digital diary for efficient staff scheduling.
+
+SALON-01-R2 | Salon-R2 | RESPALDADO
+  El sistema deberá disponer de una agenda digital para registrar las citas y la demanda de los clientes.
+    Evidencia M019 (Participante):
+      The booking system should enable clients to book appointments, view availability, choose hairdressers, manage waitlists, and sync with the digital diary for efficient staff scheduling.
+
+SALON-01-R3 | Salon-R3 | PARCIAL
+  El sistema deberá generar informes en tiempo real para el contador.
+    Evidencia M027 (Participante):
+      he automated system would replace the manual cashbook by syncing data from bookings and staff schedules, streamlining financial tracking and generating real-time reports for the accountant.
+    Alcance / observación: No se especifica envío por correo electrónico.
+
+SALON-01-R4 | Salon-R4 | RESPALDADO
+  El sistema de reservas deberá recopilar datos para el análisis del negocio y presentarlos en informes.
+    Evidencia M039 (Participante):
+      Efficiency reports should provide insights into appointment trends, staff performance, revenue, and peak times for improved decision-making.
+    Evidencia M041 (Participante):
+      weekly or monthly. The primary users will be Nancy/Jim and the management team
+
+SALON-01-R5 | Salon-R5 | RESPALDADO
+  El sistema deberá controlar las existencias de suministros y notificar cuando se estén agotando.
+    Evidencia M033 (Participante):
+      The supply tracking system should monitor stock levels and provide low-stock alerts
+
+SALON-01-R6 | Salon-R6 | RESPALDADO
+  El sistema deberá gestionar los horarios y turnos del personal mediante una función integrada en la agenda digital.
+    Evidencia M019 (Participante):
+      The booking system should enable clients to book appointments, view availability, choose hairdressers, manage waitlists, and sync with the digital diary for efficient staff scheduling.
+    Evidencia M027 (Participante):
+      he automated system would replace the manual cashbook by syncing data from bookings and staff schedules, streamlining financial tracking and generating real-time reports for the accountant.
+
+SALON-01-R7 | Salon-R7 | PARCIAL
+  El sistema deberá registrar recibos, gastos y salarios.
+    Evidencia M025 (Participante):
+      Automated record management should handle receipts, expenses and wages
+    Alcance / observación: No se menciona GST.
+
+SALON-01-R8 | Salon-R8 | NO IDENTIFICADO
+  No se incluye como requisito esperado de esta entrevista.
+
+FUNCIONES ADICIONALES CON EVIDENCIA
+
+SALON-01-A01 | Adicional al catálogo
+  Permitir consultar disponibilidad, elegir peluquero y gestionar listas de espera.
+    Evidencia M019 (Participante):
+      The booking system should enable clients to book appointments, view availability, choose hairdressers, manage waitlists, and sync with the digital diary for efficient staff scheduling.

@@ -262,7 +262,7 @@ class IntegrationTests(unittest.TestCase):
     def test_compact_ui_retains_controls_and_collapses_review(self):
         self.save_requirement(json.dumps({'schema_version': 1, 'fields': {'inputs': ['título y autor']}}))
         html = self.app.test_client().get(f'/interviews/{self.interview_id}/requirements').get_data(as_text=True)
-        for label in ('Datos de entrada y validaciones', 'Resultado esperado', 'Criterios de aceptación', 'Analizar nuevamente', 'Generar SRS IEEE 830'):
+        for label in ('Datos de entrada y validaciones', 'Resultado esperado', 'Criterios de aceptación', 'Analizar todas las entrevistas del proyecto', 'Generar SRS IEEE 830'):
             self.assertIn(label, html)
         self.assertIn('<details class=', html)
         self.assertNotIn('<details open', html)

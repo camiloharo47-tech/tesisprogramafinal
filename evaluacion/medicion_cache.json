@@ -1,0 +1,25 @@
+{
+  "tipo": "Microprueba de caché, salida deliberadamente limitada: NO son puntuaciones",
+  "modelo": "gemma3:12b",
+  "carpeta_fuente": "C:\\Users\\sebastian\\Desktop\\tesis_srs\\evaluacion\\resultados\\SALON-05_20261129T032035187118Z",
+  "mediciones": [
+    {
+      "metrica": "Completitud",
+      "segundos": 863.7716264999981,
+      "prompt_eval_count": 22571,
+      "eval_count": 8,
+      "prompt_eval_duration": 853347438000,
+      "eval_duration": 5596836000,
+      "load_duration": 28627700
+    },
+    {
+      "metrica": "Coherencia",
+      "segundos": 15.601697699996294,
+      "prompt_eval_count": 22568,
+      "eval_count": 8,
+      "prompt_eval_duration": 9780703000,
+      "eval_duration": 5593882000,
+      "load_duration": 18493300
+    }
+  ]
+}

@@ -128,8 +128,9 @@
 
             <p class="text-muted">
 
-                Sube el audio correspondiente
-                a una entrevista del proyecto.
+                Sube un audio o todos los fragmentos de una misma entrevista.
+                Se transcribirán en orden y se analizarán conjuntamente para obtener sus requisitos.
+                Puedes añadir más entrevistas a este proyecto en cargas posteriores.
 
             </p>
 
@@ -150,7 +151,7 @@
                         class="form-label"
                     >
 
-                        Audio de entrevista
+                        Audio o fragmentos de la entrevista
 
                     </label>
 
@@ -161,10 +162,14 @@
                         name="audio"
                         class="form-control"
                         accept=".mp3,.wav,.m4a,.ogg,.webm,.mp4"
+                        multiple
                         required
                     >
 
                 </div>
+
+                <p class="small text-muted">Después de subirlos podrás revisar y ajustar el orden antes de transcribir.
+                    Límite total por carga: {{ config.MAX_CONTENT_LENGTH // (1024 * 1024) }} MB.</p>
 
 
                 <button
@@ -186,6 +191,23 @@
     <!-- ================================================= -->
     <!-- ENTREVISTAS                                       -->
     <!-- ================================================= -->
+
+    {% if interviews %}
+    <div class="card mb-4"><div class="card-body">
+        <h4>Análisis conjunto del proyecto</h4>
+        <p>Se utilizarán las entrevistas anteriores y las nuevas. Las aclaraciones permanecen en sus respectivos requisitos.</p>
+        {% if analysis_pending %}<p class="text-warning">Hay información pendiente de analizar.</p>{% endif %}
+        <div class="d-flex flex-wrap gap-2">
+            <form method="POST" action="{{ url_for('main.project_requirements', project_id=project.id) }}">
+                <button class="btn btn-primary" type="submit">Analizar todas las entrevistas</button>
+            </form>
+            <a class="btn btn-outline-primary" href="{{ url_for('main.project_requirements', project_id=project.id) }}">Ver requisitos del proyecto</a>
+            <form method="POST" action="{{ url_for('main.process_project_all', project_id=project.id) }}">
+                <button class="btn btn-outline-success" type="submit">Procesar proyecto y generar SRS</button>
+            </form>
+        </div>
+    </div></div>
+    {% endif %}
 
     <h4 class="mb-3">
 
@@ -223,6 +245,8 @@
 
                             </h6>
 
+                            <span class="badge bg-secondary">{{ interview.audio_count }} archivo(s) de audio</span>
+
 
                             {% if interview.transcription %}
 
@@ -256,29 +280,7 @@
                             <!-- ORQUESTADOR                   -->
                             <!-- ============================= -->
 
-                            <form
-                                method="POST"
-                                action="{{ url_for(
-                                    'main.process_interview_all',
-                                    interview_id=interview.id
-                                ) }}"
-                                onsubmit="
-                                    return confirm(
-                                        'Se procesará la entrevista. Si tiene aclaraciones, se conservarán sus RF actualizados y se regenerarán el contexto y el SRS. Puede tardar varios minutos. ¿Deseas continuar?'
-                                    );
-                                "
-                            >
 
-                                <button
-                                    type="submit"
-                                    class="btn btn-primary btn-sm"
-                                >
-
-                                    Procesar entrevista completa
-
-                                </button>
-
-                            </form>
 
 
                             <!-- ============================= -->
@@ -306,13 +308,13 @@
 
                                 <a
                                     href="{{ url_for(
-                                        'main.view_requirements',
-                                        interview_id=interview.id
+                                        'main.project_requirements',
+                                        project_id=project.id
                                     ) }}"
                                     class="btn btn-outline-success btn-sm"
                                 >
 
-                                    Ver requisitos
+                                    Ver requisitos del proyecto
 
                                 </a>
 

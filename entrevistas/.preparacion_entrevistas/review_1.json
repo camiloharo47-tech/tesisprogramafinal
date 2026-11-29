@@ -1,0 +1,2241 @@
+{
+  "cases": [
+    {
+      "case_id": "SALON-01",
+      "notes": [],
+      "catalog": [
+        {
+          "id": "R1",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá permitir a los clientes reservar citas.",
+          "evidence": [
+            {
+              "position": 19,
+              "quote": "The booking system should enable clients to book appointments, view availability, choose hairdressers, manage waitlists, and sync with the digital diary for efficient staff scheduling."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R2",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá disponer de una agenda digital para registrar las citas y la demanda de los clientes.",
+          "evidence": [
+            {
+              "position": 19,
+              "quote": "The booking system should enable clients to book appointments, view availability, choose hairdressers, manage waitlists, and sync with the digital diary for efficient staff scheduling."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R3",
+          "status": "parcial",
+          "requirement_es": "El sistema deberá generar informes en tiempo real para el contador.",
+          "evidence": [
+            {
+              "position": 27,
+              "quote": "he automated system would replace the manual cashbook by syncing data from bookings and staff schedules, streamlining financial tracking and generating real-time reports for the accountant."
+            }
+          ],
+          "note": "No se especifica envío por correo electrónico."
+        },
+        {
+          "id": "R4",
+          "status": "respaldado",
+          "requirement_es": "El sistema de reservas deberá recopilar datos para el análisis del negocio y presentarlos en informes.",
+          "evidence": [
+            {
+              "position": 39,
+              "quote": "Efficiency reports should provide insights into appointment trends, staff performance, revenue, and peak times for improved decision-making."
+            },
+            {
+              "position": 41,
+              "quote": "weekly or monthly. The primary users will be Nancy/Jim and the management team"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R5",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá controlar las existencias de suministros y notificar cuando se estén agotando.",
+          "evidence": [
+            {
+              "position": 33,
+              "quote": "The supply tracking system should monitor stock levels and provide low-stock alerts"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R6",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá gestionar los horarios y turnos del personal mediante una función integrada en la agenda digital.",
+          "evidence": [
+            {
+              "position": 19,
+              "quote": "The booking system should enable clients to book appointments, view availability, choose hairdressers, manage waitlists, and sync with the digital diary for efficient staff scheduling."
+            },
+            {
+              "position": 27,
+              "quote": "he automated system would replace the manual cashbook by syncing data from bookings and staff schedules, streamlining financial tracking and generating real-time reports for the accountant."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R7",
+          "status": "parcial",
+          "requirement_es": "El sistema deberá registrar recibos, gastos y salarios.",
+          "evidence": [
+            {
+              "position": 25,
+              "quote": "Automated record management should handle receipts, expenses and wages"
+            }
+          ],
+          "note": "No se menciona GST."
+        },
+        {
+          "id": "R8",
+          "status": "no_identificado",
+          "requirement_es": "",
+          "evidence": [],
+          "note": ""
+        }
+      ],
+      "additional": [
+        {
+          "requirement_es": "Permitir consultar disponibilidad, elegir peluquero y gestionar listas de espera.",
+          "evidence": [
+            {
+              "position": 19,
+              "quote": "The booking system should enable clients to book appointments, view availability, choose hairdressers, manage waitlists, and sync with the digital diary for efficient staff scheduling."
+            }
+          ],
+          "note": ""
+        }
+      ]
+    },
+    {
+      "case_id": "SALON-02",
+      "notes": [],
+      "catalog": [
+        {
+          "id": "R1",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá permitir a los clientes reservar citas.",
+          "evidence": [
+            {
+              "position": 3,
+              "quote": "My Name is nancy, I am the owner of a hair salon which is very popular. We have a lot of clients and I would like everything to be planned by a program instead of me writing it down. First I need a booking system with which clients can make appointments. Then I'd like the system to keep track of the business records like receipts,expenses,wages,... and it should also traxk our supplies and notify me in advance when these are running out and I have to order new ones. The last requirement would be to provide data in form of reports to run the business more effeciently"
+            },
+            {
+              "position": 5,
+              "quote": "There are 12 employees, 8 are full time and 4 are part time. I want a booking system for the clients to book appointments in advance to I know how many of my employees havr to work that day. It should also show which employee works each day, because there are some clients that want a particular hairdresser to cut their hair"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R2",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá disponer de una agenda digital para registrar las citas y la demanda de los clientes.",
+          "evidence": [
+            {
+              "position": 5,
+              "quote": "There are 12 employees, 8 are full time and 4 are part time. I want a booking system for the clients to book appointments in advance to I know how many of my employees havr to work that day. It should also show which employee works each day, because there are some clients that want a particular hairdresser to cut their hair"
+            },
+            {
+              "position": 19,
+              "quote": "I'd like to keep track of the customer demand so i know when there are busy times but I am interested in any information to run my business more efficiently"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R3",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá permitir enviar por correo electrónico los registros preparados al contador.",
+          "evidence": [
+            {
+              "position": 11,
+              "quote": "Currently I am having an accountant who gets an cashbook and who calculates the Goods and Service Tax, I want this to be done by The package FAST ACCOUNTS which I heard is widely used. I'd like to do it that way that i am preparing records on the computer and email these to the accountant who will then prepare the tax return"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R4",
+          "status": "respaldado",
+          "requirement_es": "El sistema de reservas deberá recopilar datos para el análisis del negocio y presentarlos en informes.",
+          "evidence": [
+            {
+              "position": 3,
+              "quote": "My Name is nancy, I am the owner of a hair salon which is very popular. We have a lot of clients and I would like everything to be planned by a program instead of me writing it down. First I need a booking system with which clients can make appointments. Then I'd like the system to keep track of the business records like receipts,expenses,wages,... and it should also traxk our supplies and notify me in advance when these are running out and I have to order new ones. The last requirement would be to provide data in form of reports to run the business more effeciently"
+            },
+            {
+              "position": 19,
+              "quote": "I'd like to keep track of the customer demand so i know when there are busy times but I am interested in any information to run my business more efficiently"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R5",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá controlar las existencias de suministros y notificar cuando se estén agotando.",
+          "evidence": [
+            {
+              "position": 3,
+              "quote": "My Name is nancy, I am the owner of a hair salon which is very popular. We have a lot of clients and I would like everything to be planned by a program instead of me writing it down. First I need a booking system with which clients can make appointments. Then I'd like the system to keep track of the business records like receipts,expenses,wages,... and it should also traxk our supplies and notify me in advance when these are running out and I have to order new ones. The last requirement would be to provide data in form of reports to run the business more effeciently"
+            },
+            {
+              "position": 29,
+              "quote": "No i would like to order by myself. but id like to have the notifications"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R6",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá gestionar los horarios y turnos del personal mediante una función integrada en la agenda digital.",
+          "evidence": [
+            {
+              "position": 5,
+              "quote": "There are 12 employees, 8 are full time and 4 are part time. I want a booking system for the clients to book appointments in advance to I know how many of my employees havr to work that day. It should also show which employee works each day, because there are some clients that want a particular hairdresser to cut their hair"
+            },
+            {
+              "position": 21,
+              "quote": "Yes, going back to my first question there should be considered that We also do blow drying, style cutting, manicure and facial and that the latter of two services are by appointment only as they are carried out by the part time stuff. this should also be considered."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R7",
+          "status": "respaldado",
+          "requirement_es": "El sistema contable deberá registrar recibos, gastos, salarios, GST y otros movimientos contables.",
+          "evidence": [
+            {
+              "position": 3,
+              "quote": "My Name is nancy, I am the owner of a hair salon which is very popular. We have a lot of clients and I would like everything to be planned by a program instead of me writing it down. First I need a booking system with which clients can make appointments. Then I'd like the system to keep track of the business records like receipts,expenses,wages,... and it should also traxk our supplies and notify me in advance when these are running out and I have to order new ones. The last requirement would be to provide data in form of reports to run the business more effeciently"
+            },
+            {
+              "position": 11,
+              "quote": "Currently I am having an accountant who gets an cashbook and who calculates the Goods and Service Tax, I want this to be done by The package FAST ACCOUNTS which I heard is widely used. I'd like to do it that way that i am preparing records on the computer and email these to the accountant who will then prepare the tax return"
+            },
+            {
+              "position": 13,
+              "quote": "I need all to calculate the service tax and the goods"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R8",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá automatizar la contabilidad utilizando FAST ACCOUNTS.",
+          "evidence": [
+            {
+              "position": 11,
+              "quote": "Currently I am having an accountant who gets an cashbook and who calculates the Goods and Service Tax, I want this to be done by The package FAST ACCOUNTS which I heard is widely used. I'd like to do it that way that i am preparing records on the computer and email these to the accountant who will then prepare the tax return"
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "additional": [
+        {
+          "requirement_es": "Recoger género, longitud del cabello, servicio, fecha, hora y notas de la reserva.",
+          "evidence": [
+            {
+              "position": 7,
+              "quote": "It should have a simple look. They would have to provide information about their gender, the length of the hair, if they want the hair to be cut/ colored etc."
+            },
+            {
+              "position": 8,
+              "quote": "Got it. The booking interface should collect details such as gender, hair length, and service type (cut, color, etc.). Are there any other specific details or preferences that clients might need to enter, such as preferred date and time, or any additional notes for the hairdresser?"
+            },
+            {
+              "position": 9,
+              "quote": "yes that should also be added"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "requirement_es": "Permitir reservar manicura y tratamientos faciales únicamente con personal a tiempo parcial disponible.",
+          "evidence": [
+            {
+              "position": 21,
+              "quote": "Yes, going back to my first question there should be considered that We also do blow drying, style cutting, manicure and facial and that the latter of two services are by appointment only as they are carried out by the part time stuff. this should also be considered."
+            }
+          ],
+          "note": ""
+        }
+      ]
+    },
+    {
+      "case_id": "SALON-03",
+      "notes": [],
+      "catalog": [
+        {
+          "id": "R1",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá permitir a los clientes reservar citas.",
+          "evidence": [
+            {
+              "position": 5,
+              "quote": "I want a system for my salon, which does offer a booking system for clients to make appointments. Additionally, it should keep trakc of my business records (receipts, expenses, wages, GST, etc.). It should keep track of supplies and notify me when supplies are running out and should be ordered. And it should provide data in form of reports to run the business more efficiently."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R2",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá disponer de una agenda digital para registrar las citas y la demanda de los clientes.",
+          "evidence": [
+            {
+              "position": 9,
+              "quote": "I want to automate the book keeping functions using the widely used packages FAST ACCOUNTS so I can cut down on the work the accountant does. Also, I want a digital diary so I can keep track of customer demand and. All in all I want to run my business more efficiently."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R3",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá permitir enviar por correo electrónico los registros preparados al contador.",
+          "evidence": [
+            {
+              "position": 19,
+              "quote": "I want to prepare records on my computer and email them to my accountant who will prepare the tax return."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R4",
+          "status": "respaldado",
+          "requirement_es": "El sistema de reservas deberá recopilar datos para el análisis del negocio y presentarlos en informes.",
+          "evidence": [
+            {
+              "position": 5,
+              "quote": "I want a system for my salon, which does offer a booking system for clients to make appointments. Additionally, it should keep trakc of my business records (receipts, expenses, wages, GST, etc.). It should keep track of supplies and notify me when supplies are running out and should be ordered. And it should provide data in form of reports to run the business more efficiently."
+            },
+            {
+              "position": 31,
+              "quote": "I want to know when are the peak times of my salon"
+            },
+            {
+              "position": 35,
+              "quote": "Yes the customer and staff performance reports"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R5",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá controlar las existencias de suministros y notificar cuando se estén agotando.",
+          "evidence": [
+            {
+              "position": 5,
+              "quote": "I want a system for my salon, which does offer a booking system for clients to make appointments. Additionally, it should keep trakc of my business records (receipts, expenses, wages, GST, etc.). It should keep track of supplies and notify me when supplies are running out and should be ordered. And it should provide data in form of reports to run the business more efficiently."
+            },
+            {
+              "position": 25,
+              "quote": "I want to be notified weekly."
+            },
+            {
+              "position": 27,
+              "quote": "by email"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R6",
+          "status": "parcial",
+          "requirement_es": "El sistema deberá mostrar las horas de mayor demanda para apoyar la asignación de personal.",
+          "evidence": [
+            {
+              "position": 15,
+              "quote": "Yes these both things sound good. Also, I want t know when the busy times are so that I can roster sufficient satff on duty."
+            }
+          ],
+          "note": "No se concreta la gestión de turnos integrada en la agenda."
+        },
+        {
+          "id": "R7",
+          "status": "respaldado",
+          "requirement_es": "El sistema contable deberá registrar recibos, gastos, salarios, GST y otros movimientos contables.",
+          "evidence": [
+            {
+              "position": 21,
+              "quote": "Yes, receipts, expenses, wages and Goods ans Services Tax should be included"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R8",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá automatizar la contabilidad utilizando FAST ACCOUNTS.",
+          "evidence": [
+            {
+              "position": 9,
+              "quote": "I want to automate the book keeping functions using the widely used packages FAST ACCOUNTS so I can cut down on the work the accountant does. Also, I want a digital diary so I can keep track of customer demand and. All in all I want to run my business more efficiently."
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "additional": [
+        {
+          "requirement_es": "Enviar confirmaciones por correo electrónico y permitir reprogramar citas en línea.",
+          "evidence": [
+            {
+              "position": 14,
+              "quote": "Thank you for prioritizing that, Nancy. Let's dive deeper into the booking system. \n\nCould you please elaborate on what specific functions or features you want the booking system to have? For example, do you need it to send confirmation emails to clients or allow them to reschedule their appointments online?"
+            },
+            {
+              "position": 15,
+              "quote": "Yes these both things sound good. Also, I want t know when the busy times are so that I can roster sufficient satff on duty."
+            }
+          ],
+          "note": ""
+        }
+      ]
+    },
+    {
+      "case_id": "SALON-04",
+      "notes": [],
+      "catalog": [
+        {
+          "id": "R1",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá permitir a los clientes reservar citas.",
+          "evidence": [
+            {
+              "position": 9,
+              "quote": "1. Booking System:\n- online bookings, calender view for staff, automatic e-mail and SMS reminders for customers\n2. Business Records Management:\n- FAST ACCOUNTS package to send record directly to tax accountant\n3. Supplies Management:\n- weekly overview of supplies every monday"
+            },
+            {
+              "position": 11,
+              "quote": "1. **Booking System**:\n    - For online bookings, do you anticipate any specific peak times or restrictions on the number of appointments that can be scheduled simultaneously?\n° number of appointments should be restricted by the number of staff that is available\n° peak times are excpected for lunch and after work hours\n    - How would you prefer to handle cancellations and rescheduling? Should these actions be possible online as well?\n° Yes should be possible online and if customers are on a waiting list they should be notified when a appointment opens up because of cancellations\n\n2. **Business Records Management**:\n    - Could you provide more details about the FAST ACCOUNTS package? What kind of records or data should it specifically handle and transmit to the tax accountant?\n° FAST ACCOUNTS is widely used, not neccesary to provide details about that from my side, thats your job\n° should keep track of receipts, expenses, wages, GST \n\n\n3. **Supplies Management**:\n    - For the weekly overview of supplies every Monday, do you envision a report, a dashboard, or detailed notifications? What level of detail should the overview include?\n° should be notified when supplies are about to run out in the next two weeks, if supplies are critically low then an emergency notice should be send to my mail"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R2",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá disponer de una agenda digital para registrar las citas y la demanda de los clientes.",
+          "evidence": [
+            {
+              "position": 9,
+              "quote": "1. Booking System:\n- online bookings, calender view for staff, automatic e-mail and SMS reminders for customers\n2. Business Records Management:\n- FAST ACCOUNTS package to send record directly to tax accountant\n3. Supplies Management:\n- weekly overview of supplies every monday"
+            },
+            {
+              "position": 13,
+              "quote": "### Booking System\n1. **Staff Availability & Peak Times**:\n    - How will the system track staff availability—via manual entry, synced with staff schedules, or another method?\n° manually entry by me\n    - Do you want the system to prevent overbooking automatically during peak times?\n° yes\n\n### Business Records Management\n2. **FAST ACCOUNTS Integration**:\n    - Who will be using this feature primarily? Is there a designated employee, or will multiple staff members need access to this functionality?\n° I will be using this feature\n    - How frequently do you need the data transmitted to your tax accountant—daily, weekly, or monthly?\n° monthly \n### Supplies Management\n3. **Notification Preferences**:\n    - For the notification of supplies running low, would you prefer notifications via email, SMS, or both?\n° already answered- mail\n    - Is there a specific format or template you envision for these notifications?\n° supply name, estimation how many days left"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R3",
+          "status": "parcial",
+          "requirement_es": "El sistema deberá enviar mensualmente registros al asesor fiscal mediante FAST ACCOUNTS.",
+          "evidence": [
+            {
+              "position": 9,
+              "quote": "1. Booking System:\n- online bookings, calender view for staff, automatic e-mail and SMS reminders for customers\n2. Business Records Management:\n- FAST ACCOUNTS package to send record directly to tax accountant\n3. Supplies Management:\n- weekly overview of supplies every monday"
+            },
+            {
+              "position": 13,
+              "quote": "### Booking System\n1. **Staff Availability & Peak Times**:\n    - How will the system track staff availability—via manual entry, synced with staff schedules, or another method?\n° manually entry by me\n    - Do you want the system to prevent overbooking automatically during peak times?\n° yes\n\n### Business Records Management\n2. **FAST ACCOUNTS Integration**:\n    - Who will be using this feature primarily? Is there a designated employee, or will multiple staff members need access to this functionality?\n° I will be using this feature\n    - How frequently do you need the data transmitted to your tax accountant—daily, weekly, or monthly?\n° monthly \n### Supplies Management\n3. **Notification Preferences**:\n    - For the notification of supplies running low, would you prefer notifications via email, SMS, or both?\n° already answered- mail\n    - Is there a specific format or template you envision for these notifications?\n° supply name, estimation how many days left"
+            }
+          ],
+          "note": "No se precisa el canal de envío al contador; el correo citado es para alertas de suministros."
+        },
+        {
+          "id": "R4",
+          "status": "parcial",
+          "requirement_es": "El sistema deberá proporcionar informes para optimizar el rendimiento del negocio.",
+          "evidence": [
+            {
+              "position": 17,
+              "quote": "1. **Implementation & Training**:\n    - Would you need assistance with implementing the system and training your staff?\n° yes\n    \n2. **Additional Features**:\n    - Are there any other features or integrations you might consider valuable (e.g., marketing emails, customer feedback)?\n° please provide data in form of a report to optimize business performance"
+            }
+          ],
+          "note": "No se detallan los datos de reservas a recopilar."
+        },
+        {
+          "id": "R5",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá controlar las existencias de suministros y notificar cuando se estén agotando.",
+          "evidence": [
+            {
+              "position": 11,
+              "quote": "1. **Booking System**:\n    - For online bookings, do you anticipate any specific peak times or restrictions on the number of appointments that can be scheduled simultaneously?\n° number of appointments should be restricted by the number of staff that is available\n° peak times are excpected for lunch and after work hours\n    - How would you prefer to handle cancellations and rescheduling? Should these actions be possible online as well?\n° Yes should be possible online and if customers are on a waiting list they should be notified when a appointment opens up because of cancellations\n\n2. **Business Records Management**:\n    - Could you provide more details about the FAST ACCOUNTS package? What kind of records or data should it specifically handle and transmit to the tax accountant?\n° FAST ACCOUNTS is widely used, not neccesary to provide details about that from my side, thats your job\n° should keep track of receipts, expenses, wages, GST \n\n\n3. **Supplies Management**:\n    - For the weekly overview of supplies every Monday, do you envision a report, a dashboard, or detailed notifications? What level of detail should the overview include?\n° should be notified when supplies are about to run out in the next two weeks, if supplies are critically low then an emergency notice should be send to my mail"
+            },
+            {
+              "position": 13,
+              "quote": "### Booking System\n1. **Staff Availability & Peak Times**:\n    - How will the system track staff availability—via manual entry, synced with staff schedules, or another method?\n° manually entry by me\n    - Do you want the system to prevent overbooking automatically during peak times?\n° yes\n\n### Business Records Management\n2. **FAST ACCOUNTS Integration**:\n    - Who will be using this feature primarily? Is there a designated employee, or will multiple staff members need access to this functionality?\n° I will be using this feature\n    - How frequently do you need the data transmitted to your tax accountant—daily, weekly, or monthly?\n° monthly \n### Supplies Management\n3. **Notification Preferences**:\n    - For the notification of supplies running low, would you prefer notifications via email, SMS, or both?\n° already answered- mail\n    - Is there a specific format or template you envision for these notifications?\n° supply name, estimation how many days left"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R6",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá gestionar los horarios y turnos del personal mediante una función integrada en la agenda digital.",
+          "evidence": [
+            {
+              "position": 9,
+              "quote": "1. Booking System:\n- online bookings, calender view for staff, automatic e-mail and SMS reminders for customers\n2. Business Records Management:\n- FAST ACCOUNTS package to send record directly to tax accountant\n3. Supplies Management:\n- weekly overview of supplies every monday"
+            },
+            {
+              "position": 11,
+              "quote": "1. **Booking System**:\n    - For online bookings, do you anticipate any specific peak times or restrictions on the number of appointments that can be scheduled simultaneously?\n° number of appointments should be restricted by the number of staff that is available\n° peak times are excpected for lunch and after work hours\n    - How would you prefer to handle cancellations and rescheduling? Should these actions be possible online as well?\n° Yes should be possible online and if customers are on a waiting list they should be notified when a appointment opens up because of cancellations\n\n2. **Business Records Management**:\n    - Could you provide more details about the FAST ACCOUNTS package? What kind of records or data should it specifically handle and transmit to the tax accountant?\n° FAST ACCOUNTS is widely used, not neccesary to provide details about that from my side, thats your job\n° should keep track of receipts, expenses, wages, GST \n\n\n3. **Supplies Management**:\n    - For the weekly overview of supplies every Monday, do you envision a report, a dashboard, or detailed notifications? What level of detail should the overview include?\n° should be notified when supplies are about to run out in the next two weeks, if supplies are critically low then an emergency notice should be send to my mail"
+            },
+            {
+              "position": 13,
+              "quote": "### Booking System\n1. **Staff Availability & Peak Times**:\n    - How will the system track staff availability—via manual entry, synced with staff schedules, or another method?\n° manually entry by me\n    - Do you want the system to prevent overbooking automatically during peak times?\n° yes\n\n### Business Records Management\n2. **FAST ACCOUNTS Integration**:\n    - Who will be using this feature primarily? Is there a designated employee, or will multiple staff members need access to this functionality?\n° I will be using this feature\n    - How frequently do you need the data transmitted to your tax accountant—daily, weekly, or monthly?\n° monthly \n### Supplies Management\n3. **Notification Preferences**:\n    - For the notification of supplies running low, would you prefer notifications via email, SMS, or both?\n° already answered- mail\n    - Is there a specific format or template you envision for these notifications?\n° supply name, estimation how many days left"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R7",
+          "status": "respaldado",
+          "requirement_es": "El sistema contable deberá registrar recibos, gastos, salarios, GST y otros movimientos contables.",
+          "evidence": [
+            {
+              "position": 11,
+              "quote": "1. **Booking System**:\n    - For online bookings, do you anticipate any specific peak times or restrictions on the number of appointments that can be scheduled simultaneously?\n° number of appointments should be restricted by the number of staff that is available\n° peak times are excpected for lunch and after work hours\n    - How would you prefer to handle cancellations and rescheduling? Should these actions be possible online as well?\n° Yes should be possible online and if customers are on a waiting list they should be notified when a appointment opens up because of cancellations\n\n2. **Business Records Management**:\n    - Could you provide more details about the FAST ACCOUNTS package? What kind of records or data should it specifically handle and transmit to the tax accountant?\n° FAST ACCOUNTS is widely used, not neccesary to provide details about that from my side, thats your job\n° should keep track of receipts, expenses, wages, GST \n\n\n3. **Supplies Management**:\n    - For the weekly overview of supplies every Monday, do you envision a report, a dashboard, or detailed notifications? What level of detail should the overview include?\n° should be notified when supplies are about to run out in the next two weeks, if supplies are critically low then an emergency notice should be send to my mail"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R8",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá automatizar la contabilidad utilizando FAST ACCOUNTS.",
+          "evidence": [
+            {
+              "position": 9,
+              "quote": "1. Booking System:\n- online bookings, calender view for staff, automatic e-mail and SMS reminders for customers\n2. Business Records Management:\n- FAST ACCOUNTS package to send record directly to tax accountant\n3. Supplies Management:\n- weekly overview of supplies every monday"
+            },
+            {
+              "position": 11,
+              "quote": "1. **Booking System**:\n    - For online bookings, do you anticipate any specific peak times or restrictions on the number of appointments that can be scheduled simultaneously?\n° number of appointments should be restricted by the number of staff that is available\n° peak times are excpected for lunch and after work hours\n    - How would you prefer to handle cancellations and rescheduling? Should these actions be possible online as well?\n° Yes should be possible online and if customers are on a waiting list they should be notified when a appointment opens up because of cancellations\n\n2. **Business Records Management**:\n    - Could you provide more details about the FAST ACCOUNTS package? What kind of records or data should it specifically handle and transmit to the tax accountant?\n° FAST ACCOUNTS is widely used, not neccesary to provide details about that from my side, thats your job\n° should keep track of receipts, expenses, wages, GST \n\n\n3. **Supplies Management**:\n    - For the weekly overview of supplies every Monday, do you envision a report, a dashboard, or detailed notifications? What level of detail should the overview include?\n° should be notified when supplies are about to run out in the next two weeks, if supplies are critically low then an emergency notice should be send to my mail"
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "additional": [
+        {
+          "requirement_es": "Enviar recordatorios de citas por correo electrónico y SMS.",
+          "evidence": [
+            {
+              "position": 9,
+              "quote": "1. Booking System:\n- online bookings, calender view for staff, automatic e-mail and SMS reminders for customers\n2. Business Records Management:\n- FAST ACCOUNTS package to send record directly to tax accountant\n3. Supplies Management:\n- weekly overview of supplies every monday"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "requirement_es": "Permitir cancelar y reprogramar citas en línea y avisar a la lista de espera cuando se libere una cita.",
+          "evidence": [
+            {
+              "position": 11,
+              "quote": "1. **Booking System**:\n    - For online bookings, do you anticipate any specific peak times or restrictions on the number of appointments that can be scheduled simultaneously?\n° number of appointments should be restricted by the number of staff that is available\n° peak times are excpected for lunch and after work hours\n    - How would you prefer to handle cancellations and rescheduling? Should these actions be possible online as well?\n° Yes should be possible online and if customers are on a waiting list they should be notified when a appointment opens up because of cancellations\n\n2. **Business Records Management**:\n    - Could you provide more details about the FAST ACCOUNTS package? What kind of records or data should it specifically handle and transmit to the tax accountant?\n° FAST ACCOUNTS is widely used, not neccesary to provide details about that from my side, thats your job\n° should keep track of receipts, expenses, wages, GST \n\n\n3. **Supplies Management**:\n    - For the weekly overview of supplies every Monday, do you envision a report, a dashboard, or detailed notifications? What level of detail should the overview include?\n° should be notified when supplies are about to run out in the next two weeks, if supplies are critically low then an emergency notice should be send to my mail"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "requirement_es": "Limitar las reservas al personal disponible, registrado manualmente por la persona propietaria, y evitar sobreocupación.",
+          "evidence": [
+            {
+              "position": 11,
+              "quote": "1. **Booking System**:\n    - For online bookings, do you anticipate any specific peak times or restrictions on the number of appointments that can be scheduled simultaneously?\n° number of appointments should be restricted by the number of staff that is available\n° peak times are excpected for lunch and after work hours\n    - How would you prefer to handle cancellations and rescheduling? Should these actions be possible online as well?\n° Yes should be possible online and if customers are on a waiting list they should be notified when a appointment opens up because of cancellations\n\n2. **Business Records Management**:\n    - Could you provide more details about the FAST ACCOUNTS package? What kind of records or data should it specifically handle and transmit to the tax accountant?\n° FAST ACCOUNTS is widely used, not neccesary to provide details about that from my side, thats your job\n° should keep track of receipts, expenses, wages, GST \n\n\n3. **Supplies Management**:\n    - For the weekly overview of supplies every Monday, do you envision a report, a dashboard, or detailed notifications? What level of detail should the overview include?\n° should be notified when supplies are about to run out in the next two weeks, if supplies are critically low then an emergency notice should be send to my mail"
+            },
+            {
+              "position": 13,
+              "quote": "### Booking System\n1. **Staff Availability & Peak Times**:\n    - How will the system track staff availability—via manual entry, synced with staff schedules, or another method?\n° manually entry by me\n    - Do you want the system to prevent overbooking automatically during peak times?\n° yes\n\n### Business Records Management\n2. **FAST ACCOUNTS Integration**:\n    - Who will be using this feature primarily? Is there a designated employee, or will multiple staff members need access to this functionality?\n° I will be using this feature\n    - How frequently do you need the data transmitted to your tax accountant—daily, weekly, or monthly?\n° monthly \n### Supplies Management\n3. **Notification Preferences**:\n    - For the notification of supplies running low, would you prefer notifications via email, SMS, or both?\n° already answered- mail\n    - Is there a specific format or template you envision for these notifications?\n° supply name, estimation how many days left"
+            }
+          ],
+          "note": ""
+        }
+      ]
+    },
+    {
+      "case_id": "SALON-05",
+      "notes": [
+        "Los recordatorios y pagos integrados se describen como funciones opcionales; evaluar por separado del alcance obligatorio."
+      ],
+      "catalog": [
+        {
+          "id": "R1",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá permitir a los clientes reservar citas.",
+          "evidence": [
+            {
+              "position": 9,
+              "quote": "We want to improve:\nThe booking process for making appointments,\nthe track keeping of business records like receipts, wages, expenses, GST...\nkeeping track of supplies and when to order new supplies\nFurther we would like to have reports to run the business more efficiently"
+            },
+            {
+              "position": 21,
+              "quote": "we want to keep track of busy times, make appointments for some special service only on days, where an employee is available that can do these service. Everything else is optional"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R2",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá disponer de una agenda digital para registrar las citas y la demanda de los clientes.",
+          "evidence": [
+            {
+              "position": 17,
+              "quote": "we have 8 full time and 4 part time employees. We want to make scheduling and rostering staff easy. By having a digital diary we hope to know when busy days are coming to have enough staff"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R3",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá permitir enviar por correo electrónico los registros preparados al contador.",
+          "evidence": [
+            {
+              "position": 25,
+              "quote": "we would jut like to have valuable information in the end that helps us run the business better. Everything that has to go to the accountant should be easily send via email."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R4",
+          "status": "respaldado",
+          "requirement_es": "El sistema de reservas deberá recopilar datos para el análisis del negocio y presentarlos en informes.",
+          "evidence": [
+            {
+              "position": 36,
+              "quote": "Certainly! Here are some report ideas that could be valuable for managing your hairdressing salon more efficiently:\n\n1. **Sales Reports**:\n   - Daily, weekly, and monthly sales summaries.\n   - Revenue by service type (e.g., haircuts, coloring, special treatments).\n\n2. **Appointment Reports**:\n   - Number of appointments per day/week/month.\n   - No-show and cancellation rates.\n   - Peak booking times.\n\n3. **Employee Performance Reports**:\n   - Services performed by each employee.\n   - Sales and tips earned by employee.\n   - Customer feedback ratings for employees.\n\n4. **Financial Reports**:\n   - Profit and loss statements.\n   - Expense tracking (e.g., wages, supplies, utilities).\n   - Tax summary (GST, income tax).\n\n5. **Inventory Reports**:\n   - Current stock levels.\n   - Usage rates of supplies.\n   - Upcoming supply needs and reordering schedules.\n\n6. **Customer Reports**:\n   - Most frequent customers.\n   - Customer preferences and service history.\n   - Birthday and special occasion reminders.\n\nWould these types of reports meet your needs, or do you have any additional suggestions or preferences?"
+            },
+            {
+              "position": 37,
+              "quote": "this is good"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R5",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá controlar las existencias de suministros y notificar cuando se estén agotando.",
+          "evidence": [
+            {
+              "position": 29,
+              "quote": "we want to keep track of supplies and be notified when supplies are running out and should be ordered"
+            },
+            {
+              "position": 32,
+              "quote": "Certainly! Based on common practices and ease of use, I would recommend two options for notifications:\n\n1. **In-app alerts**: These can provide instant notifications while you are actively using the system.\n2. **Email notifications**: This allows you to receive alerts even when you are not actively using the system, which can be particularly handy if you are on the go.\n\nWould you prefer one of these, or would you like to use both methods for notifications?"
+            },
+            {
+              "position": 33,
+              "quote": "both methods"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R6",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá gestionar los horarios y turnos del personal mediante una función integrada en la agenda digital.",
+          "evidence": [
+            {
+              "position": 13,
+              "quote": "Yes employee scheduling should be included with a high priority, as we need a lot of time to do that manually. The other two functions are good but optional"
+            },
+            {
+              "position": 17,
+              "quote": "we have 8 full time and 4 part time employees. We want to make scheduling and rostering staff easy. By having a digital diary we hope to know when busy days are coming to have enough staff"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R7",
+          "status": "respaldado",
+          "requirement_es": "El sistema contable deberá registrar recibos, gastos, salarios, GST y otros movimientos contables.",
+          "evidence": [
+            {
+              "position": 9,
+              "quote": "We want to improve:\nThe booking process for making appointments,\nthe track keeping of business records like receipts, wages, expenses, GST...\nkeeping track of supplies and when to order new supplies\nFurther we would like to have reports to run the business more efficiently"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R8",
+          "status": "no_identificado",
+          "requirement_es": "",
+          "evidence": [],
+          "note": ""
+        }
+      ],
+      "additional": [
+        {
+          "requirement_es": "Permitir reservar servicios especiales únicamente cuando haya personal cualificado disponible.",
+          "evidence": [
+            {
+              "position": 21,
+              "quote": "we want to keep track of busy times, make appointments for some special service only on days, where an employee is available that can do these service. Everything else is optional"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "requirement_es": "Como función opcional, enviar recordatorios de citas por correo electrónico.",
+          "evidence": [
+            {
+              "position": 13,
+              "quote": "Yes employee scheduling should be included with a high priority, as we need a lot of time to do that manually. The other two functions are good but optional"
+            },
+            {
+              "position": 39,
+              "quote": "customers should be reminded by email. Payment should be available by card, mobile and cash"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "requirement_es": "Como función opcional, admitir pagos con tarjeta, móvil y efectivo.",
+          "evidence": [
+            {
+              "position": 13,
+              "quote": "Yes employee scheduling should be included with a high priority, as we need a lot of time to do that manually. The other two functions are good but optional"
+            },
+            {
+              "position": 39,
+              "quote": "customers should be reminded by email. Payment should be available by card, mobile and cash"
+            }
+          ],
+          "note": ""
+        }
+      ]
+    },
+    {
+      "case_id": "SALON-06",
+      "notes": [],
+      "catalog": [
+        {
+          "id": "R1",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá permitir a los clientes reservar citas.",
+          "evidence": [
+            {
+              "position": 21,
+              "quote": "yes a website for reservation would be ideal, but the employees need to be able to enter appointments to, in case someone calls and makes a reservation that way"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R2",
+          "status": "parcial",
+          "requirement_es": "El sistema deberá registrar reservas realizadas por clientes en la web y por empleados para llamadas.",
+          "evidence": [
+            {
+              "position": 21,
+              "quote": "yes a website for reservation would be ideal, but the employees need to be able to enter appointments to, in case someone calls and makes a reservation that way"
+            }
+          ],
+          "note": "No se especifica una agenda digital para seguimiento de demanda."
+        },
+        {
+          "id": "R3",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá permitir enviar por correo electrónico los registros preparados al contador.",
+          "evidence": [
+            {
+              "position": 13,
+              "quote": "the records should be send per email to the accountant. Another helpfil option would be the possibility to keep an eye on supplies"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R4",
+          "status": "no_identificado",
+          "requirement_es": "",
+          "evidence": [],
+          "note": ""
+        },
+        {
+          "id": "R5",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá controlar las existencias de suministros y notificar cuando se estén agotando.",
+          "evidence": [
+            {
+              "position": 13,
+              "quote": "the records should be send per email to the accountant. Another helpfil option would be the possibility to keep an eye on supplies"
+            },
+            {
+              "position": 17,
+              "quote": "i would prefer to be able to reorder through teh software but not automated, maybe with an alert whe sokmething runs kow"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R6",
+          "status": "parcial",
+          "requirement_es": "El sistema deberá asignar personal según la demanda para evitar exceso o falta de cobertura.",
+          "evidence": [
+            {
+              "position": 11,
+              "quote": "with the system i wnat to be able to allocate the staff acoording to demand, so that noone is at the salon unnecessary or overworked because of shortstaffing. RIght now the days keeping is recorded in a cashbook which i have to give to the accounting, if thos would be manageable by the software, so the accountant can work more efficiently"
+            }
+          ],
+          "note": "No se concreta su integración en una agenda digital."
+        },
+        {
+          "id": "R7",
+          "status": "parcial",
+          "requirement_es": "El sistema deberá gestionar digitalmente los registros de caja para facilitar el trabajo del contador.",
+          "evidence": [
+            {
+              "position": 11,
+              "quote": "with the system i wnat to be able to allocate the staff acoording to demand, so that noone is at the salon unnecessary or overworked because of shortstaffing. RIght now the days keeping is recorded in a cashbook which i have to give to the accounting, if thos would be manageable by the software, so the accountant can work more efficiently"
+            }
+          ],
+          "note": "No se enumeran todos los conceptos contables del catálogo."
+        },
+        {
+          "id": "R8",
+          "status": "no_identificado",
+          "requirement_es": "",
+          "evidence": [],
+          "note": ""
+        }
+      ],
+      "additional": [
+        {
+          "requirement_es": "Permitir realizar pedidos de reposición desde el software bajo control manual, sin pedidos automáticos.",
+          "evidence": [
+            {
+              "position": 17,
+              "quote": "i would prefer to be able to reorder through teh software but not automated, maybe with an alert whe sokmething runs kow"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "requirement_es": "Permitir al personal registrar las citas recibidas por teléfono.",
+          "evidence": [
+            {
+              "position": 21,
+              "quote": "yes a website for reservation would be ideal, but the employees need to be able to enter appointments to, in case someone calls and makes a reservation that way"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "requirement_es": "Permitir consultar la actividad del salón desde casa.",
+          "evidence": [
+            {
+              "position": 25,
+              "quote": "cloud based is good as i am possible to keep track at home that way"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "requirement_es": "Dar al personal acceso individual para consultar horarios y horas trabajadas y solicitar ausencias.",
+          "evidence": [
+            {
+              "position": 18,
+              "quote": "That's a good approach for maintaining control over your orders while also staying informed. Regarding the employees, do you have any specific requirements for their interaction with the system? For example, would you like them to have personal logins to check their schedules, request time off, or view their hours worked?"
+            },
+            {
+              "position": 19,
+              "quote": "yess taht would be helpful"
+            }
+          ],
+          "note": ""
+        }
+      ]
+    },
+    {
+      "case_id": "SALON-07",
+      "notes": [],
+      "catalog": [
+        {
+          "id": "R1",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá permitir a los clientes reservar citas.",
+          "evidence": [
+            {
+              "position": 15,
+              "quote": "yes, i want the booking system to be automated. Doing it per hand is tiring"
+            },
+            {
+              "position": 35,
+              "quote": "so does the system Offer a booking system for clients to make appointments Keep track of her/his business records (receipts, expenses, wages, GST, etc.) Keep track of supplies and notify her/him when supplies are running out and should be ordered Provide data in form of reports to run the business more efficiently"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R2",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá disponer de una agenda digital para registrar las citas y la demanda de los clientes.",
+          "evidence": [
+            {
+              "position": 9,
+              "quote": "I want something to track or predict how many customers might be walk in and how many appointments we are expecting."
+            },
+            {
+              "position": 25,
+              "quote": "i want to keep track of customer demands and allocate sufficient staff and schedule it"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R3",
+          "status": "no_identificado",
+          "requirement_es": "",
+          "evidence": [],
+          "note": ""
+        },
+        {
+          "id": "R4",
+          "status": "respaldado",
+          "requirement_es": "El sistema de reservas deberá recopilar datos para el análisis del negocio y presentarlos en informes.",
+          "evidence": [
+            {
+              "position": 23,
+              "quote": "we dont need marketing or such, but we would like to use the booking system's data to run the business more efficiently"
+            },
+            {
+              "position": 35,
+              "quote": "so does the system Offer a booking system for clients to make appointments Keep track of her/his business records (receipts, expenses, wages, GST, etc.) Keep track of supplies and notify her/him when supplies are running out and should be ordered Provide data in form of reports to run the business more efficiently"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R5",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá controlar las existencias de suministros y notificar cuando se estén agotando.",
+          "evidence": [
+            {
+              "position": 35,
+              "quote": "so does the system Offer a booking system for clients to make appointments Keep track of her/his business records (receipts, expenses, wages, GST, etc.) Keep track of supplies and notify her/him when supplies are running out and should be ordered Provide data in form of reports to run the business more efficiently"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R6",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá gestionar los horarios y turnos del personal mediante una función integrada en la agenda digital.",
+          "evidence": [
+            {
+              "position": 25,
+              "quote": "i want to keep track of customer demands and allocate sufficient staff and schedule it"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R7",
+          "status": "respaldado",
+          "requirement_es": "El sistema contable deberá registrar recibos, gastos, salarios, GST y otros movimientos contables.",
+          "evidence": [
+            {
+              "position": 35,
+              "quote": "so does the system Offer a booking system for clients to make appointments Keep track of her/his business records (receipts, expenses, wages, GST, etc.) Keep track of supplies and notify her/him when supplies are running out and should be ordered Provide data in form of reports to run the business more efficiently"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R8",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá automatizar la contabilidad utilizando FAST ACCOUNTS.",
+          "evidence": [
+            {
+              "position": 19,
+              "quote": "i want to do Fast Accounts"
+            },
+            {
+              "position": 21,
+              "quote": "yes as much as possible should be automated"
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "additional": [
+        {
+          "requirement_es": "Predecir o seguir la demanda de clientes sin reserva y con cita, teniendo en cuenta la actividad universitaria.",
+          "evidence": [
+            {
+              "position": 9,
+              "quote": "I want something to track or predict how many customers might be walk in and how many appointments we are expecting."
+            },
+            {
+              "position": 11,
+              "quote": "Yes, but it should also consider the university's influence. Obviously we have more customers when they dont have classes"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "requirement_es": "Recomendar o ajustar horarios según la demanda prevista y notificar los turnos al personal; concretar el grado de automatización.",
+          "evidence": [
+            {
+              "position": 26,
+              "quote": "Understood. Would you like the system to provide recommendations for staff scheduling based on predicted customer demand patterns, or perhaps even automatically adjust schedules and notify staff of their shifts?"
+            },
+            {
+              "position": 27,
+              "quote": "yes"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "requirement_es": "Incluir comentarios de clientes y seguimiento del rendimiento del personal, excluyendo programas de fidelización.",
+          "evidence": [
+            {
+              "position": 28,
+              "quote": "That sounds like a comprehensive solution to improve operational efficiency. Are there any other features or functionalities you'd like this system to include, such as customer feedback integration, loyalty programs, or staff performance tracking?"
+            },
+            {
+              "position": 29,
+              "quote": "Yes but no loyalty programs"
+            }
+          ],
+          "note": ""
+        }
+      ]
+    },
+    {
+      "case_id": "SALON-08",
+      "notes": [],
+      "catalog": [
+        {
+          "id": "R1",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá permitir a los clientes reservar citas.",
+          "evidence": [
+            {
+              "position": 7,
+              "quote": "I would like a system for my Salon which offers a booking system for clients to make appointments, keeps track of my business records, keeps track of supplies and notifies me when supplies are running out and should be ordered and  provides data in form of reports to run the business more efficiently"
+            },
+            {
+              "position": 17,
+              "quote": "Due to the large number of employees, the scheduling and allocation of staff has become a significant issue that I hope will be improved with the new system. Also I want to offer a convenient solution for costumers to book appointments."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R2",
+          "status": "parcial",
+          "requirement_es": "El sistema deberá registrar las citas de los clientes.",
+          "evidence": [
+            {
+              "position": 7,
+              "quote": "I would like a system for my Salon which offers a booking system for clients to make appointments, keeps track of my business records, keeps track of supplies and notifies me when supplies are running out and should be ordered and  provides data in form of reports to run the business more efficiently"
+            }
+          ],
+          "note": "No se concreta la agenda ni el seguimiento de demanda."
+        },
+        {
+          "id": "R3",
+          "status": "no_identificado",
+          "requirement_es": "",
+          "evidence": [],
+          "note": ""
+        },
+        {
+          "id": "R4",
+          "status": "parcial",
+          "requirement_es": "El sistema deberá generar informes para mejorar la gestión del negocio.",
+          "evidence": [
+            {
+              "position": 7,
+              "quote": "I would like a system for my Salon which offers a booking system for clients to make appointments, keeps track of my business records, keeps track of supplies and notifies me when supplies are running out and should be ordered and  provides data in form of reports to run the business more efficiently"
+            }
+          ],
+          "note": "No se especifica la recopilación de datos de reservas."
+        },
+        {
+          "id": "R5",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá controlar las existencias de suministros y notificar cuando se estén agotando.",
+          "evidence": [
+            {
+              "position": 7,
+              "quote": "I would like a system for my Salon which offers a booking system for clients to make appointments, keeps track of my business records, keeps track of supplies and notifies me when supplies are running out and should be ordered and  provides data in form of reports to run the business more efficiently"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R6",
+          "status": "parcial",
+          "requirement_es": "El sistema deberá mejorar la programación y asignación del personal.",
+          "evidence": [
+            {
+              "position": 17,
+              "quote": "Due to the large number of employees, the scheduling and allocation of staff has become a significant issue that I hope will be improved with the new system. Also I want to offer a convenient solution for costumers to book appointments."
+            }
+          ],
+          "note": "No se concreta su integración en la agenda digital."
+        },
+        {
+          "id": "R7",
+          "status": "parcial",
+          "requirement_es": "El sistema deberá mantener los registros del negocio.",
+          "evidence": [
+            {
+              "position": 7,
+              "quote": "I would like a system for my Salon which offers a booking system for clients to make appointments, keeps track of my business records, keeps track of supplies and notifies me when supplies are running out and should be ordered and  provides data in form of reports to run the business more efficiently"
+            }
+          ],
+          "note": "No se enumeran los conceptos contables."
+        },
+        {
+          "id": "R8",
+          "status": "no_identificado",
+          "requirement_es": "",
+          "evidence": [],
+          "note": ""
+        }
+      ],
+      "additional": [
+        {
+          "requirement_es": "Permitir seleccionar servicios, empleado y horario, registrar datos del cliente o iniciar sesión y recibir una confirmación de reserva.",
+          "evidence": [
+            {
+              "position": 22,
+              "quote": "Of course, Nancy! Here's a scenario to consider:\n\n1. **Home Page**: When a customer visits the app or website, they see the home page that offers an option to \"Book an Appointment.\"\n   \n2. **Service Selection**: Upon clicking, they are directed to a page listing all available services. They can select one or more services they are interested in.\n\n3. **Employee and Time Selection**: Next, the customer sees available staff members and time slots based on the selected services. They choose a preferred hairstylist and time slot.\n\n4. **Customer Details**: After selecting a time, the customer enters their personal details if they are a new client or logs in if they are returning.\n\n5. **Confirmation**: The customer then receives a confirmation message summarizing their booking.\n\nDoes this flow align with what you have in mind, or is there anything you'd like to change or add?"
+            },
+            {
+              "position": 23,
+              "quote": "Thats perfect. Thank you very much and see you next time"
+            }
+          ],
+          "note": ""
+        }
+      ]
+    },
+    {
+      "case_id": "SALON-09",
+      "notes": [
+        "La reserva directa por clientes se plantea inicialmente como ampliación futura y después se concreta; conviene confirmar la fase de implementación."
+      ],
+      "catalog": [
+        {
+          "id": "R1",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá permitir a los clientes reservar citas.",
+          "evidence": [
+            {
+              "position": 17,
+              "quote": "A website would be nice which also works well on the mobile phone. They should choose a day, if they want in an employee and which services they want took book"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R2",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá disponer de una agenda digital para registrar las citas y la demanda de los clientes.",
+          "evidence": [
+            {
+              "position": 11,
+              "quote": "I would like to get an overview which days of the month and week have been the busiest and moreover, which hours. This could help scheduling the staff. Furthermore, I need to see which services are booked the most. An overview of the amount of each supplie that has been used would also be good"
+            },
+            {
+              "position": 19,
+              "quote": "So they should see their schedule. They should get a notification if this schedules changes. They should have the possibility to ask for a time frime for their vacation days which I need to allow then."
+            },
+            {
+              "position": 21,
+              "quote": "It would be nice if the system could make a suggestion for a schedule and I could adapt it. The rest should be as described before"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R3",
+          "status": "parcial",
+          "requirement_es": "El sistema deberá preparar un informe para el contador sin darle acceso al sistema.",
+          "evidence": [
+            {
+              "position": 15,
+              "quote": "I want to send the accountant only a report, so he does not need any access. For now, only I will need access. However, it would be nice if the customer could schedule their appointments themselves in the long run. And the employees should be able to use it too for scheduling their vacation days etc"
+            }
+          ],
+          "note": "No se especifica envío por correo electrónico."
+        },
+        {
+          "id": "R4",
+          "status": "respaldado",
+          "requirement_es": "El sistema de reservas deberá recopilar datos para el análisis del negocio y presentarlos en informes.",
+          "evidence": [
+            {
+              "position": 11,
+              "quote": "I would like to get an overview which days of the month and week have been the busiest and moreover, which hours. This could help scheduling the staff. Furthermore, I need to see which services are booked the most. An overview of the amount of each supplie that has been used would also be good"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R5",
+          "status": "parcial",
+          "requirement_es": "El sistema deberá mostrar los suministros disponibles y cuáles se están agotando.",
+          "evidence": [
+            {
+              "position": 3,
+              "quote": "I have a hair dresser salon withe twelve employees and a lot of costumers. Due to the thriving business, I want to do certain processes digtial to become more efficient. These involve my booking systems for making appointments, recordings receipts, expenses and mor data related to book keeping and the tracking of my supplies. Moreover, the system should create reports so I can discover problems or sub processes which can be done more efficiently."
+            },
+            {
+              "position": 9,
+              "quote": "These are recorded into another book. And I need to keep an overview which supply is still available and which is running out and needs to be bought soon"
+            }
+          ],
+          "note": "No se solicita explícitamente una notificación automática."
+        },
+        {
+          "id": "R6",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá gestionar los horarios y turnos del personal mediante una función integrada en la agenda digital.",
+          "evidence": [
+            {
+              "position": 19,
+              "quote": "So they should see their schedule. They should get a notification if this schedules changes. They should have the possibility to ask for a time frime for their vacation days which I need to allow then."
+            },
+            {
+              "position": 21,
+              "quote": "It would be nice if the system could make a suggestion for a schedule and I could adapt it. The rest should be as described before"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R7",
+          "status": "parcial",
+          "requirement_es": "El sistema deberá registrar recibos, gastos y otros datos contables.",
+          "evidence": [
+            {
+              "position": 3,
+              "quote": "I have a hair dresser salon withe twelve employees and a lot of costumers. Due to the thriving business, I want to do certain processes digtial to become more efficient. These involve my booking systems for making appointments, recordings receipts, expenses and mor data related to book keeping and the tracking of my supplies. Moreover, the system should create reports so I can discover problems or sub processes which can be done more efficiently."
+            }
+          ],
+          "note": "No se precisan salarios ni GST."
+        },
+        {
+          "id": "R8",
+          "status": "no_identificado",
+          "requirement_es": "",
+          "evidence": [],
+          "note": ""
+        }
+      ],
+      "additional": [
+        {
+          "requirement_es": "Notificar los cambios de horario a los empleados y permitirles solicitar vacaciones sujetas a aprobación de la persona propietaria.",
+          "evidence": [
+            {
+              "position": 19,
+              "quote": "So they should see their schedule. They should get a notification if this schedules changes. They should have the possibility to ask for a time frime for their vacation days which I need to allow then."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "requirement_es": "Proponer horarios de personal que la persona propietaria pueda ajustar.",
+          "evidence": [
+            {
+              "position": 21,
+              "quote": "It would be nice if the system could make a suggestion for a schedule and I could adapt it. The rest should be as described before"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "requirement_es": "Restringir la consulta de datos para que los empleados no vean información de otros empleados ni de clientes.",
+          "evidence": [
+            {
+              "position": 27,
+              "quote": "It is important that only I see the data. The employees should not see any data from other employees or customers"
+            }
+          ],
+          "note": ""
+        }
+      ]
+    },
+    {
+      "case_id": "SALON-10",
+      "notes": [
+        "Conversación en alemán; se conservan los caracteres del archivo original. La redacción española es una interpretación para revisión."
+      ],
+      "catalog": [
+        {
+          "id": "R1",
+          "status": "parcial",
+          "requirement_es": "El sistema deberá digitalizar la asignación de citas.",
+          "evidence": [
+            {
+              "position": 9,
+              "quote": "Mit dem Projekt möchte ich bisher manuell und analog laufende Prozesse wie die Schichteinteilung, Terminvergabe oder Buchhaltung digitalisieren. Dabei ist es wichtig, dass die Abläufe dadurch effizienter gestaltet werden können.#"
+            }
+          ],
+          "note": "No se establece reserva directa por los clientes."
+        },
+        {
+          "id": "R2",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá disponer de una agenda digital para registrar las citas y la demanda de los clientes.",
+          "evidence": [
+            {
+              "position": 15,
+              "quote": "Ja genau. Ich möchte durch das digitale Buchungssystem erfahren können, zu welchen Zeiten besonders viel los ist und welche Dienstleistungen wann häufig nachgefragt werden. Auf Basis dieser Daten kann ich die Schichten anschließend leichter einteilen."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R3",
+          "status": "parcial",
+          "requirement_es": "El sistema deberá facilitar la comunicación digital con el asesor fiscal.",
+          "evidence": [
+            {
+              "position": 13,
+              "quote": "Ich möchte zum einen die Buchhaltung digitalisieren. Dadurch möchte ich zum einen Zeit sparen und zum anderen die Möglichkeit erhalten, mit meinem Steuerberater digital kommunizieren zu können. Bei der Schichteinteilung hoffe ich, dass durch die neue Software die Zeiten effizienter und mehr nach Kundenbedürfnissen ausgerichtet verteilt werden können."
+            }
+          ],
+          "note": "No se precisa envío de registros por correo electrónico."
+        },
+        {
+          "id": "R4",
+          "status": "respaldado",
+          "requirement_es": "El sistema de reservas deberá recopilar datos para el análisis del negocio y presentarlos en informes.",
+          "evidence": [
+            {
+              "position": 15,
+              "quote": "Ja genau. Ich möchte durch das digitale Buchungssystem erfahren können, zu welchen Zeiten besonders viel los ist und welche Dienstleistungen wann häufig nachgefragt werden. Auf Basis dieser Daten kann ich die Schichten anschließend leichter einteilen."
+            },
+            {
+              "position": 17,
+              "quote": "Das System soll gerne bereits Berichte erstellen."
+            },
+            {
+              "position": 23,
+              "quote": "Diagramme und Grafiken sind denke ich am besten. Gibt es sonst noch wichtige Informationen die Sie von mir benötigen?"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R5",
+          "status": "no_identificado",
+          "requirement_es": "",
+          "evidence": [],
+          "note": ""
+        },
+        {
+          "id": "R6",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá gestionar los horarios y turnos del personal mediante una función integrada en la agenda digital.",
+          "evidence": [
+            {
+              "position": 9,
+              "quote": "Mit dem Projekt möchte ich bisher manuell und analog laufende Prozesse wie die Schichteinteilung, Terminvergabe oder Buchhaltung digitalisieren. Dabei ist es wichtig, dass die Abläufe dadurch effizienter gestaltet werden können.#"
+            },
+            {
+              "position": 13,
+              "quote": "Ich möchte zum einen die Buchhaltung digitalisieren. Dadurch möchte ich zum einen Zeit sparen und zum anderen die Möglichkeit erhalten, mit meinem Steuerberater digital kommunizieren zu können. Bei der Schichteinteilung hoffe ich, dass durch die neue Software die Zeiten effizienter und mehr nach Kundenbedürfnissen ausgerichtet verteilt werden können."
+            },
+            {
+              "position": 15,
+              "quote": "Ja genau. Ich möchte durch das digitale Buchungssystem erfahren können, zu welchen Zeiten besonders viel los ist und welche Dienstleistungen wann häufig nachgefragt werden. Auf Basis dieser Daten kann ich die Schichten anschließend leichter einteilen."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R7",
+          "status": "parcial",
+          "requirement_es": "El sistema deberá digitalizar la contabilidad.",
+          "evidence": [
+            {
+              "position": 9,
+              "quote": "Mit dem Projekt möchte ich bisher manuell und analog laufende Prozesse wie die Schichteinteilung, Terminvergabe oder Buchhaltung digitalisieren. Dabei ist es wichtig, dass die Abläufe dadurch effizienter gestaltet werden können.#"
+            },
+            {
+              "position": 13,
+              "quote": "Ich möchte zum einen die Buchhaltung digitalisieren. Dadurch möchte ich zum einen Zeit sparen und zum anderen die Möglichkeit erhalten, mit meinem Steuerberater digital kommunizieren zu können. Bei der Schichteinteilung hoffe ich, dass durch die neue Software die Zeiten effizienter und mehr nach Kundenbedürfnissen ausgerichtet verteilt werden können."
+            }
+          ],
+          "note": "No se detallan todos los conceptos contables del catálogo."
+        },
+        {
+          "id": "R8",
+          "status": "no_identificado",
+          "requirement_es": "",
+          "evidence": [],
+          "note": ""
+        }
+      ],
+      "additional": [
+        {
+          "requirement_es": "Presentar mediante diagramas y gráficos la información sobre horarios y demanda.",
+          "evidence": [
+            {
+              "position": 23,
+              "quote": "Diagramme und Grafiken sind denke ich am besten. Gibt es sonst noch wichtige Informationen die Sie von mir benötigen?"
+            }
+          ],
+          "note": ""
+        }
+      ]
+    },
+    {
+      "case_id": "SALON-11",
+      "notes": [],
+      "catalog": [
+        {
+          "id": "R1",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá permitir a los clientes reservar citas.",
+          "evidence": [
+            {
+              "position": 5,
+              "quote": "Currently, we use a reservation diary to manage bookings. Customers either walk in or call to schedule appointments, and we manually record their details. This process makes it difficult to keep track of availability and can lead to double bookings.  With the new system, I envision an online booking platform where clients can easily make appointments. This would allow us to see real-time availability, reduce errors, and help us allocate staff more effectively based on expected customer demand."
+            },
+            {
+              "position": 7,
+              "quote": "I envision several key features for the online booking platform to enhance our operations. First, I’d like automatic email or SMS confirmations for bookings to keep clients informed. Additionally, sending appointment reminders a day before will help reduce no-shows. It's important that customers can see real-time availability for each stylist, as well as have easy options for canceling or rescheduling their appointments online. Finally, integrating the platform with FAST ACCOUNTS would streamline our bookkeeping processes by automatically updating records after each appointment. These features will significantly improve the customer experience and our operational efficiency."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R2",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá disponer de una agenda digital para registrar las citas y la demanda de los clientes.",
+          "evidence": [
+            {
+              "position": 5,
+              "quote": "Currently, we use a reservation diary to manage bookings. Customers either walk in or call to schedule appointments, and we manually record their details. This process makes it difficult to keep track of availability and can lead to double bookings.  With the new system, I envision an online booking platform where clients can easily make appointments. This would allow us to see real-time availability, reduce errors, and help us allocate staff more effectively based on expected customer demand."
+            },
+            {
+              "position": 13,
+              "quote": "I manage staff scheduling manually by writing down who is working each week in the reservation diary. This method can be time-consuming and often leads to confusion about availability.  With the new system, I envision an automated scheduling feature that allows me to easily assign shifts based on bookings and staff availability. This would streamline the process and help ensure we have adequate coverage during busy times.  As for staff access, I’d like to provide employees with limited access to view their schedules and appointment details. However, only I should have the ability to modify the master schedule and manage staff assignments. This way, we can maintain control while giving staff the information they need."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R3",
+          "status": "no_identificado",
+          "requirement_es": "",
+          "evidence": [],
+          "note": ""
+        },
+        {
+          "id": "R4",
+          "status": "respaldado",
+          "requirement_es": "El sistema de reservas deberá recopilar datos para el análisis del negocio y presentarlos en informes.",
+          "evidence": [
+            {
+              "position": 11,
+              "quote": "I’d like the new system to generate several key reports and business records. Specifically, I want daily and weekly sales summaries to track revenue trends, as well as insights into customer appointment patterns to identify peak booking times and popular services. Additionally, I need inventory reports to monitor supply levels and usage rates, along with alerts for low supplies. Finally, having a detailed overview of expenses, including wages and supplier costs, will be essential. These reports will help us identify patterns, make informed decisions about staffing and inventory, and ultimately improve our overall efficiency and profitability."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R5",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá controlar las existencias de suministros y notificar cuando se estén agotando.",
+          "evidence": [
+            {
+              "position": 9,
+              "quote": "Right now , we manage inventory manually by keeping a written log of supplies in a separate book. Once a week, I review this log and place orders with suppliers. This process can lead to delays and occasional shortages.  With the new system, I hope to have automated inventory tracking that alerts me when supplies are running low. This will help ensure we always have the necessary products on hand and streamline the ordering process."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R6",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá gestionar los horarios y turnos del personal mediante una función integrada en la agenda digital.",
+          "evidence": [
+            {
+              "position": 13,
+              "quote": "I manage staff scheduling manually by writing down who is working each week in the reservation diary. This method can be time-consuming and often leads to confusion about availability.  With the new system, I envision an automated scheduling feature that allows me to easily assign shifts based on bookings and staff availability. This would streamline the process and help ensure we have adequate coverage during busy times.  As for staff access, I’d like to provide employees with limited access to view their schedules and appointment details. However, only I should have the ability to modify the master schedule and manage staff assignments. This way, we can maintain control while giving staff the information they need."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R7",
+          "status": "parcial",
+          "requirement_es": "El sistema deberá registrar gastos, incluidos salarios y costes de proveedores, y generar resúmenes de ventas.",
+          "evidence": [
+            {
+              "position": 11,
+              "quote": "I’d like the new system to generate several key reports and business records. Specifically, I want daily and weekly sales summaries to track revenue trends, as well as insights into customer appointment patterns to identify peak booking times and popular services. Additionally, I need inventory reports to monitor supply levels and usage rates, along with alerts for low supplies. Finally, having a detailed overview of expenses, including wages and supplier costs, will be essential. These reports will help us identify patterns, make informed decisions about staffing and inventory, and ultimately improve our overall efficiency and profitability."
+            }
+          ],
+          "note": "No se explicitan recibos ni GST."
+        },
+        {
+          "id": "R8",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá automatizar la contabilidad utilizando FAST ACCOUNTS.",
+          "evidence": [
+            {
+              "position": 7,
+              "quote": "I envision several key features for the online booking platform to enhance our operations. First, I’d like automatic email or SMS confirmations for bookings to keep clients informed. Additionally, sending appointment reminders a day before will help reduce no-shows. It's important that customers can see real-time availability for each stylist, as well as have easy options for canceling or rescheduling their appointments online. Finally, integrating the platform with FAST ACCOUNTS would streamline our bookkeeping processes by automatically updating records after each appointment. These features will significantly improve the customer experience and our operational efficiency."
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "additional": [
+        {
+          "requirement_es": "Enviar confirmaciones por correo electrónico o SMS y recordatorios un día antes de la cita.",
+          "evidence": [
+            {
+              "position": 7,
+              "quote": "I envision several key features for the online booking platform to enhance our operations. First, I’d like automatic email or SMS confirmations for bookings to keep clients informed. Additionally, sending appointment reminders a day before will help reduce no-shows. It's important that customers can see real-time availability for each stylist, as well as have easy options for canceling or rescheduling their appointments online. Finally, integrating the platform with FAST ACCOUNTS would streamline our bookkeeping processes by automatically updating records after each appointment. These features will significantly improve the customer experience and our operational efficiency."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "requirement_es": "Permitir a los clientes cancelar y reprogramar citas en línea y consultar disponibilidad por estilista.",
+          "evidence": [
+            {
+              "position": 7,
+              "quote": "I envision several key features for the online booking platform to enhance our operations. First, I’d like automatic email or SMS confirmations for bookings to keep clients informed. Additionally, sending appointment reminders a day before will help reduce no-shows. It's important that customers can see real-time availability for each stylist, as well as have easy options for canceling or rescheduling their appointments online. Finally, integrating the platform with FAST ACCOUNTS would streamline our bookkeeping processes by automatically updating records after each appointment. These features will significantly improve the customer experience and our operational efficiency."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "requirement_es": "Dar al personal acceso de consulta a horarios y citas y reservar la modificación del horario general a la persona propietaria.",
+          "evidence": [
+            {
+              "position": 13,
+              "quote": "I manage staff scheduling manually by writing down who is working each week in the reservation diary. This method can be time-consuming and often leads to confusion about availability.  With the new system, I envision an automated scheduling feature that allows me to easily assign shifts based on bookings and staff availability. This would streamline the process and help ensure we have adequate coverage during busy times.  As for staff access, I’d like to provide employees with limited access to view their schedules and appointment details. However, only I should have the ability to modify the master schedule and manage staff assignments. This way, we can maintain control while giving staff the information they need."
+            }
+          ],
+          "note": ""
+        }
+      ]
+    },
+    {
+      "case_id": "SALON-12",
+      "notes": [],
+      "catalog": [
+        {
+          "id": "R1",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá permitir a los clientes reservar citas.",
+          "evidence": [
+            {
+              "position": 3,
+              "quote": "I have hair salon with 12 employees. We are not using any computer at the moment. I would like to be able to better schedule the availabilities of my employees and keep track of appointments. To do so, I would like to have a booking system for clients. I would also like to reduce the work of my accountant by saving my receipts, expenses, wages etc. to my system. Another thing that could be done more efficiently is how I manage my supplies. The system should tell me how much I have left of supplies and especially notify me if something is running out. Lastly it should put these insights into reports. To conclude, I want to automise processes to save time and make them more clear to everyone."
+            },
+            {
+              "position": 5,
+              "quote": "1. Currently the client walk in and make appointments or just straight away get their hair done. I would like to have the system online accessible for the clients\n2. We have 8 full time and 4 part time emolyees. Shifts can be flexible in some parts but a fixed base would be nice. Bes ure that full times staff has a similiar amount of hours. During buisy times enough emoloyees should be there. Part time employees should only work the time that they are hired for. Manicure and facials are only done by part time staff, the rest is carried out by everyone. \n3.Currently I have a book for my records. All the points you mentioned sound good. As I have no software right now there is nothing to integrate.\n4.Normally I look once a week at my supplies and then order them. With the new system I would like to get notifications when stuff is running low. So I can also order it more times a week. Curcial supplies are tools like scissors, comb, etc., and things like hair dye, conditioner, shampoo, soap, etc. . I also need water and coffee to serve to my customers. The tracking should show item, type, brand, age and the amount. \n5. I am not interested in emoliyee performance but in Inventory usage, sales reports, buisy hours and the how often certain customers visit."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R2",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá disponer de una agenda digital para registrar las citas y la demanda de los clientes.",
+          "evidence": [
+            {
+              "position": 3,
+              "quote": "I have hair salon with 12 employees. We are not using any computer at the moment. I would like to be able to better schedule the availabilities of my employees and keep track of appointments. To do so, I would like to have a booking system for clients. I would also like to reduce the work of my accountant by saving my receipts, expenses, wages etc. to my system. Another thing that could be done more efficiently is how I manage my supplies. The system should tell me how much I have left of supplies and especially notify me if something is running out. Lastly it should put these insights into reports. To conclude, I want to automise processes to save time and make them more clear to everyone."
+            },
+            {
+              "position": 7,
+              "quote": "1. yes\n2. They can book a month in advance. They can book different services on the same day but not the same service twice a day.\n3. Yes, the system should give them their weekly schedule and then update and remind them of their appointments.\n4. Swapping in the system would be great. It would need approval by the customers that already booked appointments or otherwise it should offer alternative appointments with the person. It does not need approval from me but I would like to be notified of changes.\n5. It should also show receipts for clients. The rest is for internal use like for generating tax returns. \n6. It should be prepared so that my accountant can quickly create the tax returns. But it does not need to make them. \n7. I want to get notifactions and then do the ordering myself.\n8. No, I can do that myself.\n9. I would like to get  a monthly email with the reports. Other changes or notifications about low supplies should be received by email.\n10. I prefer both Excel and PDF depending on the report. Sometimes receiving both details in Excel and additionally more visual representations in PDF would be great."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R3",
+          "status": "parcial",
+          "requirement_es": "El sistema deberá preparar registros para que el contador elabore las declaraciones tributarias.",
+          "evidence": [
+            {
+              "position": 7,
+              "quote": "1. yes\n2. They can book a month in advance. They can book different services on the same day but not the same service twice a day.\n3. Yes, the system should give them their weekly schedule and then update and remind them of their appointments.\n4. Swapping in the system would be great. It would need approval by the customers that already booked appointments or otherwise it should offer alternative appointments with the person. It does not need approval from me but I would like to be notified of changes.\n5. It should also show receipts for clients. The rest is for internal use like for generating tax returns. \n6. It should be prepared so that my accountant can quickly create the tax returns. But it does not need to make them. \n7. I want to get notifactions and then do the ordering myself.\n8. No, I can do that myself.\n9. I would like to get  a monthly email with the reports. Other changes or notifications about low supplies should be received by email.\n10. I prefer both Excel and PDF depending on the report. Sometimes receiving both details in Excel and additionally more visual representations in PDF would be great."
+            }
+          ],
+          "note": "El correo mensual se solicita para informes al participante, no explícitamente para enviar registros al contador."
+        },
+        {
+          "id": "R4",
+          "status": "respaldado",
+          "requirement_es": "El sistema de reservas deberá recopilar datos para el análisis del negocio y presentarlos en informes.",
+          "evidence": [
+            {
+              "position": 5,
+              "quote": "1. Currently the client walk in and make appointments or just straight away get their hair done. I would like to have the system online accessible for the clients\n2. We have 8 full time and 4 part time emolyees. Shifts can be flexible in some parts but a fixed base would be nice. Bes ure that full times staff has a similiar amount of hours. During buisy times enough emoloyees should be there. Part time employees should only work the time that they are hired for. Manicure and facials are only done by part time staff, the rest is carried out by everyone. \n3.Currently I have a book for my records. All the points you mentioned sound good. As I have no software right now there is nothing to integrate.\n4.Normally I look once a week at my supplies and then order them. With the new system I would like to get notifications when stuff is running low. So I can also order it more times a week. Curcial supplies are tools like scissors, comb, etc., and things like hair dye, conditioner, shampoo, soap, etc. . I also need water and coffee to serve to my customers. The tracking should show item, type, brand, age and the amount. \n5. I am not interested in emoliyee performance but in Inventory usage, sales reports, buisy hours and the how often certain customers visit."
+            },
+            {
+              "position": 7,
+              "quote": "1. yes\n2. They can book a month in advance. They can book different services on the same day but not the same service twice a day.\n3. Yes, the system should give them their weekly schedule and then update and remind them of their appointments.\n4. Swapping in the system would be great. It would need approval by the customers that already booked appointments or otherwise it should offer alternative appointments with the person. It does not need approval from me but I would like to be notified of changes.\n5. It should also show receipts for clients. The rest is for internal use like for generating tax returns. \n6. It should be prepared so that my accountant can quickly create the tax returns. But it does not need to make them. \n7. I want to get notifactions and then do the ordering myself.\n8. No, I can do that myself.\n9. I would like to get  a monthly email with the reports. Other changes or notifications about low supplies should be received by email.\n10. I prefer both Excel and PDF depending on the report. Sometimes receiving both details in Excel and additionally more visual representations in PDF would be great."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R5",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá controlar las existencias de suministros y notificar cuando se estén agotando.",
+          "evidence": [
+            {
+              "position": 3,
+              "quote": "I have hair salon with 12 employees. We are not using any computer at the moment. I would like to be able to better schedule the availabilities of my employees and keep track of appointments. To do so, I would like to have a booking system for clients. I would also like to reduce the work of my accountant by saving my receipts, expenses, wages etc. to my system. Another thing that could be done more efficiently is how I manage my supplies. The system should tell me how much I have left of supplies and especially notify me if something is running out. Lastly it should put these insights into reports. To conclude, I want to automise processes to save time and make them more clear to everyone."
+            },
+            {
+              "position": 5,
+              "quote": "1. Currently the client walk in and make appointments or just straight away get their hair done. I would like to have the system online accessible for the clients\n2. We have 8 full time and 4 part time emolyees. Shifts can be flexible in some parts but a fixed base would be nice. Bes ure that full times staff has a similiar amount of hours. During buisy times enough emoloyees should be there. Part time employees should only work the time that they are hired for. Manicure and facials are only done by part time staff, the rest is carried out by everyone. \n3.Currently I have a book for my records. All the points you mentioned sound good. As I have no software right now there is nothing to integrate.\n4.Normally I look once a week at my supplies and then order them. With the new system I would like to get notifications when stuff is running low. So I can also order it more times a week. Curcial supplies are tools like scissors, comb, etc., and things like hair dye, conditioner, shampoo, soap, etc. . I also need water and coffee to serve to my customers. The tracking should show item, type, brand, age and the amount. \n5. I am not interested in emoliyee performance but in Inventory usage, sales reports, buisy hours and the how often certain customers visit."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R6",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá gestionar los horarios y turnos del personal mediante una función integrada en la agenda digital.",
+          "evidence": [
+            {
+              "position": 3,
+              "quote": "I have hair salon with 12 employees. We are not using any computer at the moment. I would like to be able to better schedule the availabilities of my employees and keep track of appointments. To do so, I would like to have a booking system for clients. I would also like to reduce the work of my accountant by saving my receipts, expenses, wages etc. to my system. Another thing that could be done more efficiently is how I manage my supplies. The system should tell me how much I have left of supplies and especially notify me if something is running out. Lastly it should put these insights into reports. To conclude, I want to automise processes to save time and make them more clear to everyone."
+            },
+            {
+              "position": 5,
+              "quote": "1. Currently the client walk in and make appointments or just straight away get their hair done. I would like to have the system online accessible for the clients\n2. We have 8 full time and 4 part time emolyees. Shifts can be flexible in some parts but a fixed base would be nice. Bes ure that full times staff has a similiar amount of hours. During buisy times enough emoloyees should be there. Part time employees should only work the time that they are hired for. Manicure and facials are only done by part time staff, the rest is carried out by everyone. \n3.Currently I have a book for my records. All the points you mentioned sound good. As I have no software right now there is nothing to integrate.\n4.Normally I look once a week at my supplies and then order them. With the new system I would like to get notifications when stuff is running low. So I can also order it more times a week. Curcial supplies are tools like scissors, comb, etc., and things like hair dye, conditioner, shampoo, soap, etc. . I also need water and coffee to serve to my customers. The tracking should show item, type, brand, age and the amount. \n5. I am not interested in emoliyee performance but in Inventory usage, sales reports, buisy hours and the how often certain customers visit."
+            },
+            {
+              "position": 7,
+              "quote": "1. yes\n2. They can book a month in advance. They can book different services on the same day but not the same service twice a day.\n3. Yes, the system should give them their weekly schedule and then update and remind them of their appointments.\n4. Swapping in the system would be great. It would need approval by the customers that already booked appointments or otherwise it should offer alternative appointments with the person. It does not need approval from me but I would like to be notified of changes.\n5. It should also show receipts for clients. The rest is for internal use like for generating tax returns. \n6. It should be prepared so that my accountant can quickly create the tax returns. But it does not need to make them. \n7. I want to get notifactions and then do the ordering myself.\n8. No, I can do that myself.\n9. I would like to get  a monthly email with the reports. Other changes or notifications about low supplies should be received by email.\n10. I prefer both Excel and PDF depending on the report. Sometimes receiving both details in Excel and additionally more visual representations in PDF would be great."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R7",
+          "status": "parcial",
+          "requirement_es": "El sistema deberá registrar recibos, gastos y salarios y preparar información para las declaraciones tributarias.",
+          "evidence": [
+            {
+              "position": 3,
+              "quote": "I have hair salon with 12 employees. We are not using any computer at the moment. I would like to be able to better schedule the availabilities of my employees and keep track of appointments. To do so, I would like to have a booking system for clients. I would also like to reduce the work of my accountant by saving my receipts, expenses, wages etc. to my system. Another thing that could be done more efficiently is how I manage my supplies. The system should tell me how much I have left of supplies and especially notify me if something is running out. Lastly it should put these insights into reports. To conclude, I want to automise processes to save time and make them more clear to everyone."
+            },
+            {
+              "position": 7,
+              "quote": "1. yes\n2. They can book a month in advance. They can book different services on the same day but not the same service twice a day.\n3. Yes, the system should give them their weekly schedule and then update and remind them of their appointments.\n4. Swapping in the system would be great. It would need approval by the customers that already booked appointments or otherwise it should offer alternative appointments with the person. It does not need approval from me but I would like to be notified of changes.\n5. It should also show receipts for clients. The rest is for internal use like for generating tax returns. \n6. It should be prepared so that my accountant can quickly create the tax returns. But it does not need to make them. \n7. I want to get notifactions and then do the ordering myself.\n8. No, I can do that myself.\n9. I would like to get  a monthly email with the reports. Other changes or notifications about low supplies should be received by email.\n10. I prefer both Excel and PDF depending on the report. Sometimes receiving both details in Excel and additionally more visual representations in PDF would be great."
+            }
+          ],
+          "note": "No se especifica el registro o cálculo de GST."
+        },
+        {
+          "id": "R8",
+          "status": "no_identificado",
+          "requirement_es": "",
+          "evidence": [],
+          "note": ""
+        }
+      ],
+      "additional": [
+        {
+          "requirement_es": "Permitir reservar hasta un mes por adelantado y distintos servicios en un día, sin repetir el mismo servicio ese día.",
+          "evidence": [
+            {
+              "position": 7,
+              "quote": "1. yes\n2. They can book a month in advance. They can book different services on the same day but not the same service twice a day.\n3. Yes, the system should give them their weekly schedule and then update and remind them of their appointments.\n4. Swapping in the system would be great. It would need approval by the customers that already booked appointments or otherwise it should offer alternative appointments with the person. It does not need approval from me but I would like to be notified of changes.\n5. It should also show receipts for clients. The rest is for internal use like for generating tax returns. \n6. It should be prepared so that my accountant can quickly create the tax returns. But it does not need to make them. \n7. I want to get notifactions and then do the ordering myself.\n8. No, I can do that myself.\n9. I would like to get  a monthly email with the reports. Other changes or notifications about low supplies should be received by email.\n10. I prefer both Excel and PDF depending on the report. Sometimes receiving both details in Excel and additionally more visual representations in PDF would be great."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "requirement_es": "Permitir intercambiar turnos, obtener aprobación de clientes afectados u ofrecer citas alternativas y notificar los cambios a la persona propietaria.",
+          "evidence": [
+            {
+              "position": 7,
+              "quote": "1. yes\n2. They can book a month in advance. They can book different services on the same day but not the same service twice a day.\n3. Yes, the system should give them their weekly schedule and then update and remind them of their appointments.\n4. Swapping in the system would be great. It would need approval by the customers that already booked appointments or otherwise it should offer alternative appointments with the person. It does not need approval from me but I would like to be notified of changes.\n5. It should also show receipts for clients. The rest is for internal use like for generating tax returns. \n6. It should be prepared so that my accountant can quickly create the tax returns. But it does not need to make them. \n7. I want to get notifactions and then do the ordering myself.\n8. No, I can do that myself.\n9. I would like to get  a monthly email with the reports. Other changes or notifications about low supplies should be received by email.\n10. I prefer both Excel and PDF depending on the report. Sometimes receiving both details in Excel and additionally more visual representations in PDF would be great."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "requirement_es": "Enviar informes mensuales por correo electrónico y exportarlos en Excel y PDF.",
+          "evidence": [
+            {
+              "position": 7,
+              "quote": "1. yes\n2. They can book a month in advance. They can book different services on the same day but not the same service twice a day.\n3. Yes, the system should give them their weekly schedule and then update and remind them of their appointments.\n4. Swapping in the system would be great. It would need approval by the customers that already booked appointments or otherwise it should offer alternative appointments with the person. It does not need approval from me but I would like to be notified of changes.\n5. It should also show receipts for clients. The rest is for internal use like for generating tax returns. \n6. It should be prepared so that my accountant can quickly create the tax returns. But it does not need to make them. \n7. I want to get notifactions and then do the ordering myself.\n8. No, I can do that myself.\n9. I would like to get  a monthly email with the reports. Other changes or notifications about low supplies should be received by email.\n10. I prefer both Excel and PDF depending on the report. Sometimes receiving both details in Excel and additionally more visual representations in PDF would be great."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "requirement_es": "Restringir el acceso a registros financieros e información del personal a la persona propietaria y al contador.",
+          "evidence": [
+            {
+              "position": 9,
+              "quote": "1. It should be very easy to understand, very intuitive. The colors shouldn't be very bright but rather calming. It should be possible to book an appointment in less than 5 steps.\n2. financial records and staff information should only be accessed by my accountant and me. No other staff should be able to look at these things on the software. If I want to share them I can do that by sharing the file."
+            }
+          ],
+          "note": ""
+        }
+      ]
+    },
+    {
+      "case_id": "SALON-13",
+      "notes": [],
+      "catalog": [
+        {
+          "id": "R1",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá permitir a los clientes reservar citas.",
+          "evidence": [
+            {
+              "position": 3,
+              "quote": "I'm working in an Hair Salon, we have a lot of costumers like students and persons that are working in and at the university. Our services are haricuts, coloring, washing and blow-drying, style cutting, manicure and facials. The project we are working on should make the work in the salon faster, efficient and easier. We need an booking system for our costumers, aswell we need an system so that we can have a good view about our business records, keep track of our supplies and give all this in records nad charts to analysize the business"
+            },
+            {
+              "position": 5,
+              "quote": "We need to handle when, which Costumer is coming to us, when a costumer is canceling a termin and which of us worker is there and which customer wants to get worked by which of us"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R2",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá disponer de una agenda digital para registrar las citas y la demanda de los clientes.",
+          "evidence": [
+            {
+              "position": 5,
+              "quote": "We need to handle when, which Costumer is coming to us, when a costumer is canceling a termin and which of us worker is there and which customer wants to get worked by which of us"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R3",
+          "status": "no_identificado",
+          "requirement_es": "",
+          "evidence": [],
+          "note": ""
+        },
+        {
+          "id": "R4",
+          "status": "respaldado",
+          "requirement_es": "El sistema de reservas deberá recopilar datos para el análisis del negocio y presentarlos en informes.",
+          "evidence": [
+            {
+              "position": 3,
+              "quote": "I'm working in an Hair Salon, we have a lot of costumers like students and persons that are working in and at the university. Our services are haricuts, coloring, washing and blow-drying, style cutting, manicure and facials. The project we are working on should make the work in the salon faster, efficient and easier. We need an booking system for our costumers, aswell we need an system so that we can have a good view about our business records, keep track of our supplies and give all this in records nad charts to analysize the business"
+            },
+            {
+              "position": 7,
+              "quote": "A view about the finance is important, how much are we making and how much do we have to pay, what is the win of our business. Aswell how good is our service. Which worker is working how much"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R5",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá controlar las existencias de suministros y notificar cuando se estén agotando.",
+          "evidence": [
+            {
+              "position": 15,
+              "quote": "yes that would be nice, the Products we are getting should get to a list, via scanning and when a prdouct number reached a specific number, the systems should give us a notifiaction and should search for the cheapest price to get the product"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R6",
+          "status": "parcial",
+          "requirement_es": "El sistema deberá mostrar qué empleados están disponibles y cuánto trabaja cada uno.",
+          "evidence": [
+            {
+              "position": 5,
+              "quote": "We need to handle when, which Costumer is coming to us, when a costumer is canceling a termin and which of us worker is there and which customer wants to get worked by which of us"
+            },
+            {
+              "position": 7,
+              "quote": "A view about the finance is important, how much are we making and how much do we have to pay, what is the win of our business. Aswell how good is our service. Which worker is working how much"
+            }
+          ],
+          "note": "No se detalla la creación de turnos integrada en la agenda."
+        },
+        {
+          "id": "R7",
+          "status": "parcial",
+          "requirement_es": "El sistema deberá registrar ingresos, gastos y beneficio del negocio.",
+          "evidence": [
+            {
+              "position": 7,
+              "quote": "A view about the finance is important, how much are we making and how much do we have to pay, what is the win of our business. Aswell how good is our service. Which worker is working how much"
+            }
+          ],
+          "note": "No se precisan salarios, recibos ni GST."
+        },
+        {
+          "id": "R8",
+          "status": "no_identificado",
+          "requirement_es": "",
+          "evidence": [],
+          "note": ""
+        }
+      ],
+      "additional": [
+        {
+          "requirement_es": "Gestionar cancelaciones y la selección del empleado solicitado por el cliente.",
+          "evidence": [
+            {
+              "position": 5,
+              "quote": "We need to handle when, which Costumer is coming to us, when a costumer is canceling a termin and which of us worker is there and which customer wants to get worked by which of us"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "requirement_es": "Recoger valoraciones anónimas de clientes con opciones positiva, intermedia o negativa.",
+          "evidence": [
+            {
+              "position": 9,
+              "quote": "We could make an system where the Costumer can chose with one click on a button if he likes it, it was ok, or bad"
+            },
+            {
+              "position": 11,
+              "quote": "it should be anonymous, what would you prefer how to deal with the bad marked"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "requirement_es": "Registrar productos mediante escaneo y recomendar proveedores según el precio, sin ordenar automáticamente.",
+          "evidence": [
+            {
+              "position": 15,
+              "quote": "yes that would be nice, the Products we are getting should get to a list, via scanning and when a prdouct number reached a specific number, the systems should give us a notifiaction and should search for the cheapest price to get the product"
+            },
+            {
+              "position": 17,
+              "quote": "it should give commendations"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "requirement_es": "Permitir comunicación por chat entre trabajadores.",
+          "evidence": [
+            {
+              "position": 21,
+              "quote": "The system should be adressed through a desktop application and the possibility to get on there via mobile. Aswell it shpuld be possible to chat with the other workers, so that we can have a fast communication, if somebody is ill or something like that"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "requirement_es": "Incluir chat grupal, intercambio de archivos y estados de disponibilidad para los trabajadores.",
+          "evidence": [
+            {
+              "position": 22,
+              "quote": "A multi-platform system with communication features will be quite beneficial for your team. For the chat function, would you like any specific features, such as group chats, file sharing, or status updates (like \"Available\" or \"Busy\")? Additionally, how many staff members will need access to this system?"
+            },
+            {
+              "position": 23,
+              "quote": "That sounds good. There should be 5 persons, that need access, but it shouldnt, be to hard do upscale it"
+            }
+          ],
+          "note": ""
+        }
+      ]
+    },
+    {
+      "case_id": "SALON-14",
+      "notes": [],
+      "catalog": [
+        {
+          "id": "R1",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá permitir a los clientes reservar citas.",
+          "evidence": [
+            {
+              "position": 7,
+              "quote": "1. currently by pen and paper, I need customers to make appointments online via a website which then helps me to make a schedule for my employees"
+            },
+            {
+              "position": 9,
+              "quote": "just website, make a specific appointment and have the option of cancelling up to 24h before appointment. there should be confirmation mails for appointments and for cancellations"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R2",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá disponer de una agenda digital para registrar las citas y la demanda de los clientes.",
+          "evidence": [
+            {
+              "position": 19,
+              "quote": "Nancy/Jim wants the digital diary so she/he can keep track of customer demand so she/he knows when the busy times are and can allocate sufficient staff on duty"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R3",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá permitir enviar por correo electrónico los registros preparados al contador.",
+          "evidence": [
+            {
+              "position": 17,
+              "quote": "She/he hopes to prepare records on this computer and email it to the accountant who will then prepare the tax retur"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R4",
+          "status": "respaldado",
+          "requirement_es": "El sistema de reservas deberá recopilar datos para el análisis del negocio y presentarlos en informes.",
+          "evidence": [
+            {
+              "position": 5,
+              "quote": "Offer a booking system for clients to make appointments Keep track of her/his business records (receipts, expenses, wages, GST, etc.) Keep track of supplies and notify her/him when supplies are running out and should be ordered Provide data in form of reports to run the business more efficiently"
+            },
+            {
+              "position": 19,
+              "quote": "Nancy/Jim wants the digital diary so she/he can keep track of customer demand so she/he knows when the busy times are and can allocate sufficient staff on duty"
+            },
+            {
+              "position": 33,
+              "quote": "reports every month with customer forecast, and comparison to other cities and years"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R5",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá controlar las existencias de suministros y notificar cuando se estén agotando.",
+          "evidence": [
+            {
+              "position": 5,
+              "quote": "Offer a booking system for clients to make appointments Keep track of her/his business records (receipts, expenses, wages, GST, etc.) Keep track of supplies and notify her/him when supplies are running out and should be ordered Provide data in form of reports to run the business more efficiently"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R6",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá gestionar los horarios y turnos del personal mediante una función integrada en la agenda digital.",
+          "evidence": [
+            {
+              "position": 7,
+              "quote": "1. currently by pen and paper, I need customers to make appointments online via a website which then helps me to make a schedule for my employees"
+            },
+            {
+              "position": 11,
+              "quote": "integrated calendar yes, same for stylist selection, I will select the stylist for the week and those are then available for appointment on the website"
+            },
+            {
+              "position": 19,
+              "quote": "Nancy/Jim wants the digital diary so she/he can keep track of customer demand so she/he knows when the busy times are and can allocate sufficient staff on duty"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R7",
+          "status": "respaldado",
+          "requirement_es": "El sistema contable deberá registrar recibos, gastos, salarios, GST y otros movimientos contables.",
+          "evidence": [
+            {
+              "position": 5,
+              "quote": "Offer a booking system for clients to make appointments Keep track of her/his business records (receipts, expenses, wages, GST, etc.) Keep track of supplies and notify her/him when supplies are running out and should be ordered Provide data in form of reports to run the business more efficiently"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R8",
+          "status": "no_identificado",
+          "requirement_es": "",
+          "evidence": [],
+          "note": ""
+        }
+      ],
+      "additional": [
+        {
+          "requirement_es": "Permitir cancelar citas hasta 24 horas antes y enviar confirmaciones por correo de reservas y cancelaciones.",
+          "evidence": [
+            {
+              "position": 9,
+              "quote": "just website, make a specific appointment and have the option of cancelling up to 24h before appointment. there should be confirmation mails for appointments and for cancellations"
+            }
+          ],
+          "note": ""
+        },
+        {
+          "requirement_es": "Permitir seleccionar estilista entre los asignados manualmente para la semana.",
+          "evidence": [
+            {
+              "position": 11,
+              "quote": "integrated calendar yes, same for stylist selection, I will select the stylist for the week and those are then available for appointment on the website"
+            },
+            {
+              "position": 13,
+              "quote": "no extra notification, and I lll do the rotation manually"
+            }
+          ],
+          "note": ""
+        }
+      ]
+    },
+    {
+      "case_id": "SALON-15",
+      "notes": [],
+      "catalog": [
+        {
+          "id": "R1",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá permitir a los clientes reservar citas.",
+          "evidence": [
+            {
+              "position": 21,
+              "quote": "For the online booking system, here’s a more detailed breakdown of what I want it to accomplish:  Client Accessibility: Clients should be able to book appointments easily through a user-friendly website or app, accessible on both desktop and mobile devices. The system should allow clients to see available time slots for each service and hairdresser in real time. It should support both new and returning clients, allowing returning clients to log in and see their booking history. Service Selection: Clients should be able to select from a variety of services (e.g., haircuts, coloring, manicures, facials, etc.), and the system should automatically adjust the booking time based on the service duration. The system should allow for add-on services (e.g., adding a blow-dry to a haircut), which would extend the booking time. Staff Availability: The system should automatically display which staff members are available for specific services based on their schedules and specialties (e.g., if only certain staff do manicures or facials). Clients should be able to choose a preferred stylist or allow the system to automatically assign one based on availability. Automated Confirmations and Reminders: After a booking, clients should receive an automatic confirmation via email or SMS. The system should also send reminders (e.g., 24 hours before the appointment) to reduce no-shows. Cancellation and Rescheduling: Clients should be able to cancel or reschedule their appointments online, within certain rules (e.g., cancellations within 24 hours may incur a fee). The system should notify both the client and staff of any changes to the booking. Real-Time Updates: The booking system should update in real time to prevent double bookings or scheduling conflicts. Any changes made by the admin (e.g., adding new time slots or changing staff availability) should be reflected immediately. Integrated Payment Options: Clients should have the option to prepay or place a deposit for services during booking, or they can choose to pay in person. Integration with payment gateways like PayPal, credit cards, or other local payment methods should be available. Admin Control and Reporting: I should be able to manage bookings from the backend, including manually adding appointments, editing schedules, and checking availability. The system should generate reports that provide insights into booking trends (e.g., busiest times, most popular services, etc.). Customer Feedback: After each service, the system could prompt clients to leave feedback or rate their experience, which can help improve service quality. Data Security and Privacy: The system should comply with data protection regulations, ensuring that client data (such as contact information and payment details) is stored securely and only accessible by authorized staff. These requirements aim to make the booking process smooth and efficient for both clients and staff while providing flexibility, convenience, and real-time management."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R2",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá disponer de una agenda digital para registrar las citas y la demanda de los clientes.",
+          "evidence": [
+            {
+              "position": 11,
+              "quote": "I want to change and improve several manual processes with the new computerized system. First, I hope to streamline the booking system so clients can easily make appointments online, and I can better track availability in real-time. I also want to improve staff scheduling, as managing shifts manually has become challenging with so many employees. Automating the accounting process is another priority—keeping track of receipts, expenses, wages, and taxes will become easier, and I can reduce the work my accountant does by preparing digital records. Additionally, I want the system to monitor supplies and notify me when it's time to reorder. Lastly, I hope to use data from bookings and business operations to generate reports that will help me run the salon more efficiently."
+            },
+            {
+              "position": 21,
+              "quote": "For the online booking system, here’s a more detailed breakdown of what I want it to accomplish:  Client Accessibility: Clients should be able to book appointments easily through a user-friendly website or app, accessible on both desktop and mobile devices. The system should allow clients to see available time slots for each service and hairdresser in real time. It should support both new and returning clients, allowing returning clients to log in and see their booking history. Service Selection: Clients should be able to select from a variety of services (e.g., haircuts, coloring, manicures, facials, etc.), and the system should automatically adjust the booking time based on the service duration. The system should allow for add-on services (e.g., adding a blow-dry to a haircut), which would extend the booking time. Staff Availability: The system should automatically display which staff members are available for specific services based on their schedules and specialties (e.g., if only certain staff do manicures or facials). Clients should be able to choose a preferred stylist or allow the system to automatically assign one based on availability. Automated Confirmations and Reminders: After a booking, clients should receive an automatic confirmation via email or SMS. The system should also send reminders (e.g., 24 hours before the appointment) to reduce no-shows. Cancellation and Rescheduling: Clients should be able to cancel or reschedule their appointments online, within certain rules (e.g., cancellations within 24 hours may incur a fee). The system should notify both the client and staff of any changes to the booking. Real-Time Updates: The booking system should update in real time to prevent double bookings or scheduling conflicts. Any changes made by the admin (e.g., adding new time slots or changing staff availability) should be reflected immediately. Integrated Payment Options: Clients should have the option to prepay or place a deposit for services during booking, or they can choose to pay in person. Integration with payment gateways like PayPal, credit cards, or other local payment methods should be available. Admin Control and Reporting: I should be able to manage bookings from the backend, including manually adding appointments, editing schedules, and checking availability. The system should generate reports that provide insights into booking trends (e.g., busiest times, most popular services, etc.). Customer Feedback: After each service, the system could prompt clients to leave feedback or rate their experience, which can help improve service quality. Data Security and Privacy: The system should comply with data protection regulations, ensuring that client data (such as contact information and payment details) is stored securely and only accessible by authorized staff. These requirements aim to make the booking process smooth and efficient for both clients and staff while providing flexibility, convenience, and real-time management."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R3",
+          "status": "no_identificado",
+          "requirement_es": "",
+          "evidence": [],
+          "note": ""
+        },
+        {
+          "id": "R4",
+          "status": "respaldado",
+          "requirement_es": "El sistema de reservas deberá recopilar datos para el análisis del negocio y presentarlos en informes.",
+          "evidence": [
+            {
+              "position": 11,
+              "quote": "I want to change and improve several manual processes with the new computerized system. First, I hope to streamline the booking system so clients can easily make appointments online, and I can better track availability in real-time. I also want to improve staff scheduling, as managing shifts manually has become challenging with so many employees. Automating the accounting process is another priority—keeping track of receipts, expenses, wages, and taxes will become easier, and I can reduce the work my accountant does by preparing digital records. Additionally, I want the system to monitor supplies and notify me when it's time to reorder. Lastly, I hope to use data from bookings and business operations to generate reports that will help me run the salon more efficiently."
+            },
+            {
+              "position": 21,
+              "quote": "For the online booking system, here’s a more detailed breakdown of what I want it to accomplish:  Client Accessibility: Clients should be able to book appointments easily through a user-friendly website or app, accessible on both desktop and mobile devices. The system should allow clients to see available time slots for each service and hairdresser in real time. It should support both new and returning clients, allowing returning clients to log in and see their booking history. Service Selection: Clients should be able to select from a variety of services (e.g., haircuts, coloring, manicures, facials, etc.), and the system should automatically adjust the booking time based on the service duration. The system should allow for add-on services (e.g., adding a blow-dry to a haircut), which would extend the booking time. Staff Availability: The system should automatically display which staff members are available for specific services based on their schedules and specialties (e.g., if only certain staff do manicures or facials). Clients should be able to choose a preferred stylist or allow the system to automatically assign one based on availability. Automated Confirmations and Reminders: After a booking, clients should receive an automatic confirmation via email or SMS. The system should also send reminders (e.g., 24 hours before the appointment) to reduce no-shows. Cancellation and Rescheduling: Clients should be able to cancel or reschedule their appointments online, within certain rules (e.g., cancellations within 24 hours may incur a fee). The system should notify both the client and staff of any changes to the booking. Real-Time Updates: The booking system should update in real time to prevent double bookings or scheduling conflicts. Any changes made by the admin (e.g., adding new time slots or changing staff availability) should be reflected immediately. Integrated Payment Options: Clients should have the option to prepay or place a deposit for services during booking, or they can choose to pay in person. Integration with payment gateways like PayPal, credit cards, or other local payment methods should be available. Admin Control and Reporting: I should be able to manage bookings from the backend, including manually adding appointments, editing schedules, and checking availability. The system should generate reports that provide insights into booking trends (e.g., busiest times, most popular services, etc.). Customer Feedback: After each service, the system could prompt clients to leave feedback or rate their experience, which can help improve service quality. Data Security and Privacy: The system should comply with data protection regulations, ensuring that client data (such as contact information and payment details) is stored securely and only accessible by authorized staff. These requirements aim to make the booking process smooth and efficient for both clients and staff while providing flexibility, convenience, and real-time management."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R5",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá controlar las existencias de suministros y notificar cuando se estén agotando.",
+          "evidence": [
+            {
+              "position": 11,
+              "quote": "I want to change and improve several manual processes with the new computerized system. First, I hope to streamline the booking system so clients can easily make appointments online, and I can better track availability in real-time. I also want to improve staff scheduling, as managing shifts manually has become challenging with so many employees. Automating the accounting process is another priority—keeping track of receipts, expenses, wages, and taxes will become easier, and I can reduce the work my accountant does by preparing digital records. Additionally, I want the system to monitor supplies and notify me when it's time to reorder. Lastly, I hope to use data from bookings and business operations to generate reports that will help me run the salon more efficiently."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R6",
+          "status": "respaldado",
+          "requirement_es": "El sistema deberá gestionar los horarios y turnos del personal mediante una función integrada en la agenda digital.",
+          "evidence": [
+            {
+              "position": 23,
+              "quote": "Yes, managing staff availability, particularly when certain staff members specialize in specific services, is an important aspect of the system. Here’s how I envision it working:  ### 1. **Staff Profiles and Specializations**:      - Each staff member will have a detailed profile in the system that includes their schedule, skill set, and the services they are qualified to perform.      - For example, if only a few staff members can handle manicures or facials, the system should restrict those services to be bookable only when those specialized staff members are available.  ### 2. **Service-Based Availability**:      - When a client selects a service, the system should automatically filter available staff based on their qualifications and display only those who are able to perform the selected service.      - For instance, if a client wants a haircut, the system will show all available hairdressers for that time slot. However, if the client adds a manicure, it will filter to show only those who can perform both services or adjust the appointment to schedule different staff for each service.  ### 3. **Customizable Staff Schedules**:      - Each staff member’s work schedule should be easily configurable by the admin. I should be able to set specific working hours for each day, including breaks or days off.      - There should also be options for temporary changes (e.g., vacation or sick leave), and the system should automatically adjust availability in real time to reflect these updates.  ### 4. **Staff Preferences for Bookings**:      - The system could allow staff to set preferences for when they prefer certain types of appointments (e.g., a stylist may prefer to do color treatments in the afternoon).      - If desired, staff could have “block-out” periods where they are not available for certain services, even if they are working during that time (e.g., during training or special events).  ### 5. **Automatic Staff Assignment**:      - Clients should have the option to select a preferred stylist when booking. However, if they don’t have a preference, the system should automatically assign the most appropriate available staff member based on their skills and current schedule.      - This could be based on criteria like who has fewer appointments that day or who specializes in the selected service.  ### 6. **Cross-Service Coordination**:      - For appointments involving multiple services (e.g., a haircut followed by a manicure), the system should coordinate between different staff members. It should account for the time it takes to switch from one service to another, ensuring there are no overlaps or scheduling conflicts.      - This could be managed by setting buffer times between services or allowing for overlapping if multiple staff are involved.  ### 7. **Shift and Break Management**:      - The system should consider each staff member’s shifts and breaks when allowing bookings, so no appointments are scheduled during their off times.      - If a staff member’s schedule is fully booked or changes, the system should immediately update availability and prevent further bookings during those times.  ### 8. **Admin Override and Flexibility**:      - As the admin, I should be able to manually adjust schedules or move appointments around if needed (e.g., in case of emergencies or last-minute changes).      - The system should allow for overrides if I need to make exceptions to staff availability, such as adding a last-minute booking or changing who is assigned to an appointment.  ### 9. **Real-Time Notifications for Staff**:      - Staff members should receive real-time notifications or updates when new appointments are booked or if there are any changes to their schedule.      - These notifications could be sent via email, SMS, or through a staff-facing app, helping them stay on top of their upcoming appointments.  ### 10. **Staff Availability Insights and Reporting**:      - The system should generate reports on staff performance and availability, showing who is in high demand, which services they perform the most, and when they are busiest.      - This data can help me make decisions about staffing, such as hiring more specialists in a particular service or adjusting working hours to meet demand.  ### 11. **Client Feedback for Specific Staff**:      - After appointments, clients should be able to leave feedback on specific staff members, helping me monitor performance and customer satisfaction.  This approach to staff availability ensures that the system not only schedules appointments efficiently but also matches clients with the right specialist, providing a more personalized and effective service."
+            },
+            {
+              "position": 25,
+              "quote": "The automated staff scheduling feature should help simplify and optimize the process of creating work schedules by taking into account both business needs and staff availability. Ideally, the system would automatically generate shifts based on historical data, ensuring that more staff are assigned during peak hours (such as weekends or busy times of the day) and fewer during slower periods. It should also factor in specific employee preferences and qualifications, such as ensuring that specialists are available when certain services are in high demand.   In addition, the system should allow for easy customization and adjustments. For example, if a staff member requests time off or needs to swap shifts, the system should be able to accommodate those changes seamlessly. It would also be beneficial for the system to track staff availability in real time, updating schedules as necessary when unexpected changes occur (like sick days or emergencies). Furthermore, the scheduling tool should notify staff of their shifts in advance, either through email, SMS, or an app, and send reminders close to their shift time.  Another key function is handling breaks and time off. The system should automatically schedule breaks according to labor regulations or company policies and allow for efficient management of vacation requests or other absences. This would help ensure that there is always adequate coverage without overbooking or understaffing.  Finally, I would like the system to provide reporting on staffing efficiency. It should offer insights into patterns like employee attendance, shift performance, and overall staffing needs, helping me make better decisions about how to allocate resources and adjust shifts to meet the business’s needs more effectively. This would ultimately reduce scheduling errors, prevent overworking staff, and improve overall operational efficiency."
+            },
+            {
+              "position": 27,
+              "quote": "I want the automated staff scheduling feature to simplify creating and managing schedules, ensuring proper coverage during peak and slow times. It should allow for flexible adjustments, like handling time-off requests and shift swaps, while automatically reallocating shifts during absences. Additionally, the system should match staff availability with their skills and the services they provide, ensuring the right employees are scheduled for specific tasks. It should also improve communication by notifying staff of their shifts and any changes in real-time."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "id": "R7",
+          "status": "parcial",
+          "requirement_es": "El sistema deberá automatizar el registro de recibos, gastos, salarios e impuestos.",
+          "evidence": [
+            {
+              "position": 11,
+              "quote": "I want to change and improve several manual processes with the new computerized system. First, I hope to streamline the booking system so clients can easily make appointments online, and I can better track availability in real-time. I also want to improve staff scheduling, as managing shifts manually has become challenging with so many employees. Automating the accounting process is another priority—keeping track of receipts, expenses, wages, and taxes will become easier, and I can reduce the work my accountant does by preparing digital records. Additionally, I want the system to monitor supplies and notify me when it's time to reorder. Lastly, I hope to use data from bookings and business operations to generate reports that will help me run the salon more efficiently."
+            },
+            {
+              "position": 13,
+              "quote": "Yes, that's correct! The features I want in the new computerized system are:   1. An online booking system for clients to make appointments,   2. Automated staff scheduling to manage shifts more easily,   3. Automated accounting processes to track receipts, expenses, wages, and taxes,   4. Supply monitoring with notifications for reorders,   5. Data-driven reports to help me manage the salon more efficiently."
+            }
+          ],
+          "note": "Se mencionan impuestos en general, sin precisar GST."
+        },
+        {
+          "id": "R8",
+          "status": "no_identificado",
+          "requirement_es": "",
+          "evidence": [],
+          "note": ""
+        }
+      ],
+      "additional": [
+        {
+          "requirement_es": "Mantener preferencias, historial de servicios y comentarios de clientes mediante funciones CRM.",
+          "evidence": [
+            {
+              "position": 15,
+              "quote": "One additional feature I would like to see is a customer relationship management (CRM) system. This would help me keep track of client preferences, service history, and feedback, which could improve the personalized experience we offer. I’d also like to explore the possibility of implementing a loyalty or rewards program that integrates with the booking system to encourage repeat visits. Lastly, having the ability to track marketing efforts—like promotions or social media campaigns—and their impact on bookings would be useful for growing the business."
+            },
+            {
+              "position": 17,
+              "quote": "Yes, based on my description, I think it would be great to include a customer relationship management (CRM) system, a loyalty or rewards program, and tracking for marketing efforts in the new system. These features would help enhance customer satisfaction, encourage repeat business, and provide insights into how well our marketing initiatives are working."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "requirement_es": "Incluir un programa de fidelización o recompensas y seguimiento del efecto de acciones de marketing sobre las reservas.",
+          "evidence": [
+            {
+              "position": 17,
+              "quote": "Yes, based on my description, I think it would be great to include a customer relationship management (CRM) system, a loyalty or rewards program, and tracking for marketing efforts in the new system. These features would help enhance customer satisfaction, encourage repeat business, and provide insights into how well our marketing initiatives are working."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "requirement_es": "Permitir al cliente iniciar sesión y consultar su historial de reservas.",
+          "evidence": [
+            {
+              "position": 21,
+              "quote": "For the online booking system, here’s a more detailed breakdown of what I want it to accomplish:  Client Accessibility: Clients should be able to book appointments easily through a user-friendly website or app, accessible on both desktop and mobile devices. The system should allow clients to see available time slots for each service and hairdresser in real time. It should support both new and returning clients, allowing returning clients to log in and see their booking history. Service Selection: Clients should be able to select from a variety of services (e.g., haircuts, coloring, manicures, facials, etc.), and the system should automatically adjust the booking time based on the service duration. The system should allow for add-on services (e.g., adding a blow-dry to a haircut), which would extend the booking time. Staff Availability: The system should automatically display which staff members are available for specific services based on their schedules and specialties (e.g., if only certain staff do manicures or facials). Clients should be able to choose a preferred stylist or allow the system to automatically assign one based on availability. Automated Confirmations and Reminders: After a booking, clients should receive an automatic confirmation via email or SMS. The system should also send reminders (e.g., 24 hours before the appointment) to reduce no-shows. Cancellation and Rescheduling: Clients should be able to cancel or reschedule their appointments online, within certain rules (e.g., cancellations within 24 hours may incur a fee). The system should notify both the client and staff of any changes to the booking. Real-Time Updates: The booking system should update in real time to prevent double bookings or scheduling conflicts. Any changes made by the admin (e.g., adding new time slots or changing staff availability) should be reflected immediately. Integrated Payment Options: Clients should have the option to prepay or place a deposit for services during booking, or they can choose to pay in person. Integration with payment gateways like PayPal, credit cards, or other local payment methods should be available. Admin Control and Reporting: I should be able to manage bookings from the backend, including manually adding appointments, editing schedules, and checking availability. The system should generate reports that provide insights into booking trends (e.g., busiest times, most popular services, etc.). Customer Feedback: After each service, the system could prompt clients to leave feedback or rate their experience, which can help improve service quality. Data Security and Privacy: The system should comply with data protection regulations, ensuring that client data (such as contact information and payment details) is stored securely and only accessible by authorized staff. These requirements aim to make the booking process smooth and efficient for both clients and staff while providing flexibility, convenience, and real-time management."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "requirement_es": "Ajustar la duración de las citas según servicios y complementos elegidos, mostrando disponibilidad en tiempo real y evitando reservas duplicadas.",
+          "evidence": [
+            {
+              "position": 21,
+              "quote": "For the online booking system, here’s a more detailed breakdown of what I want it to accomplish:  Client Accessibility: Clients should be able to book appointments easily through a user-friendly website or app, accessible on both desktop and mobile devices. The system should allow clients to see available time slots for each service and hairdresser in real time. It should support both new and returning clients, allowing returning clients to log in and see their booking history. Service Selection: Clients should be able to select from a variety of services (e.g., haircuts, coloring, manicures, facials, etc.), and the system should automatically adjust the booking time based on the service duration. The system should allow for add-on services (e.g., adding a blow-dry to a haircut), which would extend the booking time. Staff Availability: The system should automatically display which staff members are available for specific services based on their schedules and specialties (e.g., if only certain staff do manicures or facials). Clients should be able to choose a preferred stylist or allow the system to automatically assign one based on availability. Automated Confirmations and Reminders: After a booking, clients should receive an automatic confirmation via email or SMS. The system should also send reminders (e.g., 24 hours before the appointment) to reduce no-shows. Cancellation and Rescheduling: Clients should be able to cancel or reschedule their appointments online, within certain rules (e.g., cancellations within 24 hours may incur a fee). The system should notify both the client and staff of any changes to the booking. Real-Time Updates: The booking system should update in real time to prevent double bookings or scheduling conflicts. Any changes made by the admin (e.g., adding new time slots or changing staff availability) should be reflected immediately. Integrated Payment Options: Clients should have the option to prepay or place a deposit for services during booking, or they can choose to pay in person. Integration with payment gateways like PayPal, credit cards, or other local payment methods should be available. Admin Control and Reporting: I should be able to manage bookings from the backend, including manually adding appointments, editing schedules, and checking availability. The system should generate reports that provide insights into booking trends (e.g., busiest times, most popular services, etc.). Customer Feedback: After each service, the system could prompt clients to leave feedback or rate their experience, which can help improve service quality. Data Security and Privacy: The system should comply with data protection regulations, ensuring that client data (such as contact information and payment details) is stored securely and only accessible by authorized staff. These requirements aim to make the booking process smooth and efficient for both clients and staff while providing flexibility, convenience, and real-time management."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "requirement_es": "Enviar confirmaciones y recordatorios por correo electrónico o SMS y notificar cancelaciones y reprogramaciones a clientes y personal.",
+          "evidence": [
+            {
+              "position": 21,
+              "quote": "For the online booking system, here’s a more detailed breakdown of what I want it to accomplish:  Client Accessibility: Clients should be able to book appointments easily through a user-friendly website or app, accessible on both desktop and mobile devices. The system should allow clients to see available time slots for each service and hairdresser in real time. It should support both new and returning clients, allowing returning clients to log in and see their booking history. Service Selection: Clients should be able to select from a variety of services (e.g., haircuts, coloring, manicures, facials, etc.), and the system should automatically adjust the booking time based on the service duration. The system should allow for add-on services (e.g., adding a blow-dry to a haircut), which would extend the booking time. Staff Availability: The system should automatically display which staff members are available for specific services based on their schedules and specialties (e.g., if only certain staff do manicures or facials). Clients should be able to choose a preferred stylist or allow the system to automatically assign one based on availability. Automated Confirmations and Reminders: After a booking, clients should receive an automatic confirmation via email or SMS. The system should also send reminders (e.g., 24 hours before the appointment) to reduce no-shows. Cancellation and Rescheduling: Clients should be able to cancel or reschedule their appointments online, within certain rules (e.g., cancellations within 24 hours may incur a fee). The system should notify both the client and staff of any changes to the booking. Real-Time Updates: The booking system should update in real time to prevent double bookings or scheduling conflicts. Any changes made by the admin (e.g., adding new time slots or changing staff availability) should be reflected immediately. Integrated Payment Options: Clients should have the option to prepay or place a deposit for services during booking, or they can choose to pay in person. Integration with payment gateways like PayPal, credit cards, or other local payment methods should be available. Admin Control and Reporting: I should be able to manage bookings from the backend, including manually adding appointments, editing schedules, and checking availability. The system should generate reports that provide insights into booking trends (e.g., busiest times, most popular services, etc.). Customer Feedback: After each service, the system could prompt clients to leave feedback or rate their experience, which can help improve service quality. Data Security and Privacy: The system should comply with data protection regulations, ensuring that client data (such as contact information and payment details) is stored securely and only accessible by authorized staff. These requirements aim to make the booking process smooth and efficient for both clients and staff while providing flexibility, convenience, and real-time management."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "requirement_es": "Permitir anticipos o depósitos al reservar mediante pasarelas de pago y la opción de pago presencial.",
+          "evidence": [
+            {
+              "position": 21,
+              "quote": "For the online booking system, here’s a more detailed breakdown of what I want it to accomplish:  Client Accessibility: Clients should be able to book appointments easily through a user-friendly website or app, accessible on both desktop and mobile devices. The system should allow clients to see available time slots for each service and hairdresser in real time. It should support both new and returning clients, allowing returning clients to log in and see their booking history. Service Selection: Clients should be able to select from a variety of services (e.g., haircuts, coloring, manicures, facials, etc.), and the system should automatically adjust the booking time based on the service duration. The system should allow for add-on services (e.g., adding a blow-dry to a haircut), which would extend the booking time. Staff Availability: The system should automatically display which staff members are available for specific services based on their schedules and specialties (e.g., if only certain staff do manicures or facials). Clients should be able to choose a preferred stylist or allow the system to automatically assign one based on availability. Automated Confirmations and Reminders: After a booking, clients should receive an automatic confirmation via email or SMS. The system should also send reminders (e.g., 24 hours before the appointment) to reduce no-shows. Cancellation and Rescheduling: Clients should be able to cancel or reschedule their appointments online, within certain rules (e.g., cancellations within 24 hours may incur a fee). The system should notify both the client and staff of any changes to the booking. Real-Time Updates: The booking system should update in real time to prevent double bookings or scheduling conflicts. Any changes made by the admin (e.g., adding new time slots or changing staff availability) should be reflected immediately. Integrated Payment Options: Clients should have the option to prepay or place a deposit for services during booking, or they can choose to pay in person. Integration with payment gateways like PayPal, credit cards, or other local payment methods should be available. Admin Control and Reporting: I should be able to manage bookings from the backend, including manually adding appointments, editing schedules, and checking availability. The system should generate reports that provide insights into booking trends (e.g., busiest times, most popular services, etc.). Customer Feedback: After each service, the system could prompt clients to leave feedback or rate their experience, which can help improve service quality. Data Security and Privacy: The system should comply with data protection regulations, ensuring that client data (such as contact information and payment details) is stored securely and only accessible by authorized staff. These requirements aim to make the booking process smooth and efficient for both clients and staff while providing flexibility, convenience, and real-time management."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "requirement_es": "Gestionar perfiles y especialidades del personal, ausencias, descansos, intercambios de turnos y asignación automática según disponibilidad y competencias.",
+          "evidence": [
+            {
+              "position": 23,
+              "quote": "Yes, managing staff availability, particularly when certain staff members specialize in specific services, is an important aspect of the system. Here’s how I envision it working:  ### 1. **Staff Profiles and Specializations**:      - Each staff member will have a detailed profile in the system that includes their schedule, skill set, and the services they are qualified to perform.      - For example, if only a few staff members can handle manicures or facials, the system should restrict those services to be bookable only when those specialized staff members are available.  ### 2. **Service-Based Availability**:      - When a client selects a service, the system should automatically filter available staff based on their qualifications and display only those who are able to perform the selected service.      - For instance, if a client wants a haircut, the system will show all available hairdressers for that time slot. However, if the client adds a manicure, it will filter to show only those who can perform both services or adjust the appointment to schedule different staff for each service.  ### 3. **Customizable Staff Schedules**:      - Each staff member’s work schedule should be easily configurable by the admin. I should be able to set specific working hours for each day, including breaks or days off.      - There should also be options for temporary changes (e.g., vacation or sick leave), and the system should automatically adjust availability in real time to reflect these updates.  ### 4. **Staff Preferences for Bookings**:      - The system could allow staff to set preferences for when they prefer certain types of appointments (e.g., a stylist may prefer to do color treatments in the afternoon).      - If desired, staff could have “block-out” periods where they are not available for certain services, even if they are working during that time (e.g., during training or special events).  ### 5. **Automatic Staff Assignment**:      - Clients should have the option to select a preferred stylist when booking. However, if they don’t have a preference, the system should automatically assign the most appropriate available staff member based on their skills and current schedule.      - This could be based on criteria like who has fewer appointments that day or who specializes in the selected service.  ### 6. **Cross-Service Coordination**:      - For appointments involving multiple services (e.g., a haircut followed by a manicure), the system should coordinate between different staff members. It should account for the time it takes to switch from one service to another, ensuring there are no overlaps or scheduling conflicts.      - This could be managed by setting buffer times between services or allowing for overlapping if multiple staff are involved.  ### 7. **Shift and Break Management**:      - The system should consider each staff member’s shifts and breaks when allowing bookings, so no appointments are scheduled during their off times.      - If a staff member’s schedule is fully booked or changes, the system should immediately update availability and prevent further bookings during those times.  ### 8. **Admin Override and Flexibility**:      - As the admin, I should be able to manually adjust schedules or move appointments around if needed (e.g., in case of emergencies or last-minute changes).      - The system should allow for overrides if I need to make exceptions to staff availability, such as adding a last-minute booking or changing who is assigned to an appointment.  ### 9. **Real-Time Notifications for Staff**:      - Staff members should receive real-time notifications or updates when new appointments are booked or if there are any changes to their schedule.      - These notifications could be sent via email, SMS, or through a staff-facing app, helping them stay on top of their upcoming appointments.  ### 10. **Staff Availability Insights and Reporting**:      - The system should generate reports on staff performance and availability, showing who is in high demand, which services they perform the most, and when they are busiest.      - This data can help me make decisions about staffing, such as hiring more specialists in a particular service or adjusting working hours to meet demand.  ### 11. **Client Feedback for Specific Staff**:      - After appointments, clients should be able to leave feedback on specific staff members, helping me monitor performance and customer satisfaction.  This approach to staff availability ensures that the system not only schedules appointments efficiently but also matches clients with the right specialist, providing a more personalized and effective service."
+            },
+            {
+              "position": 25,
+              "quote": "The automated staff scheduling feature should help simplify and optimize the process of creating work schedules by taking into account both business needs and staff availability. Ideally, the system would automatically generate shifts based on historical data, ensuring that more staff are assigned during peak hours (such as weekends or busy times of the day) and fewer during slower periods. It should also factor in specific employee preferences and qualifications, such as ensuring that specialists are available when certain services are in high demand.   In addition, the system should allow for easy customization and adjustments. For example, if a staff member requests time off or needs to swap shifts, the system should be able to accommodate those changes seamlessly. It would also be beneficial for the system to track staff availability in real time, updating schedules as necessary when unexpected changes occur (like sick days or emergencies). Furthermore, the scheduling tool should notify staff of their shifts in advance, either through email, SMS, or an app, and send reminders close to their shift time.  Another key function is handling breaks and time off. The system should automatically schedule breaks according to labor regulations or company policies and allow for efficient management of vacation requests or other absences. This would help ensure that there is always adequate coverage without overbooking or understaffing.  Finally, I would like the system to provide reporting on staffing efficiency. It should offer insights into patterns like employee attendance, shift performance, and overall staffing needs, helping me make better decisions about how to allocate resources and adjust shifts to meet the business’s needs more effectively. This would ultimately reduce scheduling errors, prevent overworking staff, and improve overall operational efficiency."
+            }
+          ],
+          "note": ""
+        },
+        {
+          "requirement_es": "Permitir que los clientes valoren al personal después de sus citas.",
+          "evidence": [
+            {
+              "position": 23,
+              "quote": "Yes, managing staff availability, particularly when certain staff members specialize in specific services, is an important aspect of the system. Here’s how I envision it working:  ### 1. **Staff Profiles and Specializations**:      - Each staff member will have a detailed profile in the system that includes their schedule, skill set, and the services they are qualified to perform.      - For example, if only a few staff members can handle manicures or facials, the system should restrict those services to be bookable only when those specialized staff members are available.  ### 2. **Service-Based Availability**:      - When a client selects a service, the system should automatically filter available staff based on their qualifications and display only those who are able to perform the selected service.      - For instance, if a client wants a haircut, the system will show all available hairdressers for that time slot. However, if the client adds a manicure, it will filter to show only those who can perform both services or adjust the appointment to schedule different staff for each service.  ### 3. **Customizable Staff Schedules**:      - Each staff member’s work schedule should be easily configurable by the admin. I should be able to set specific working hours for each day, including breaks or days off.      - There should also be options for temporary changes (e.g., vacation or sick leave), and the system should automatically adjust availability in real time to reflect these updates.  ### 4. **Staff Preferences for Bookings**:      - The system could allow staff to set preferences for when they prefer certain types of appointments (e.g., a stylist may prefer to do color treatments in the afternoon).      - If desired, staff could have “block-out” periods where they are not available for certain services, even if they are working during that time (e.g., during training or special events).  ### 5. **Automatic Staff Assignment**:      - Clients should have the option to select a preferred stylist when booking. However, if they don’t have a preference, the system should automatically assign the most appropriate available staff member based on their skills and current schedule.      - This could be based on criteria like who has fewer appointments that day or who specializes in the selected service.  ### 6. **Cross-Service Coordination**:      - For appointments involving multiple services (e.g., a haircut followed by a manicure), the system should coordinate between different staff members. It should account for the time it takes to switch from one service to another, ensuring there are no overlaps or scheduling conflicts.      - This could be managed by setting buffer times between services or allowing for overlapping if multiple staff are involved.  ### 7. **Shift and Break Management**:      - The system should consider each staff member’s shifts and breaks when allowing bookings, so no appointments are scheduled during their off times.      - If a staff member’s schedule is fully booked or changes, the system should immediately update availability and prevent further bookings during those times.  ### 8. **Admin Override and Flexibility**:      - As the admin, I should be able to manually adjust schedules or move appointments around if needed (e.g., in case of emergencies or last-minute changes).      - The system should allow for overrides if I need to make exceptions to staff availability, such as adding a last-minute booking or changing who is assigned to an appointment.  ### 9. **Real-Time Notifications for Staff**:      - Staff members should receive real-time notifications or updates when new appointments are booked or if there are any changes to their schedule.      - These notifications could be sent via email, SMS, or through a staff-facing app, helping them stay on top of their upcoming appointments.  ### 10. **Staff Availability Insights and Reporting**:      - The system should generate reports on staff performance and availability, showing who is in high demand, which services they perform the most, and when they are busiest.      - This data can help me make decisions about staffing, such as hiring more specialists in a particular service or adjusting working hours to meet demand.  ### 11. **Client Feedback for Specific Staff**:      - After appointments, clients should be able to leave feedback on specific staff members, helping me monitor performance and customer satisfaction.  This approach to staff availability ensures that the system not only schedules appointments efficiently but also matches clients with the right specialist, providing a more personalized and effective service."
+            }
+          ],
+          "note": ""
+        }
+      ]
+    }
+  ]
+}

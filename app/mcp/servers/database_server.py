@@ -128,6 +128,7 @@ def get_requirements(
                 verifiable,
                 verification_reason,
                 enriched_context,
+                retained_evidence,
                 specification
             FROM requirement
             WHERE interview_id = ?
@@ -256,6 +257,7 @@ def get_project_srs_data(
                 verifiable,
                 verification_reason,
                 enriched_context,
+                retained_evidence,
                 specification
             FROM requirement
             WHERE project_id = ?

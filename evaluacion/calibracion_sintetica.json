@@ -1,0 +1,20 @@
+{
+  "rubrica": "RF-1.1-piloto",
+  "modelo": "qwen3:8b",
+  "resultados": [
+    {
+      "caso_sintetico": "compatible",
+      "entrada": "Participante: El sistema debe registrar citas con fecha. Si la fecha falta, debe rechazar el registro.",
+      "salida": "RF-01: Registrar citas con fecha y rechazar el registro sin fecha. Prioridad: pendiente.",
+      "puntaje": 0.5,
+      "razon": "El documento cumple parcialmente con la entrada. El RF-01 refleja la necesidad de registrar citas con fecha y rechazar el registro sin fecha, lo cual coincide con la entrada. Sin embargo, la prioridad 'pendiente' no está justificada ni respaldada por la entrada, lo que constituye una desviación del alcance. Además, no se mencionan otros requisitos funcionales que podrían estar implícitos en la entrada, lo que limita la completitud. No se identifican contradicciones, pero la falta de justificación para la prioridad y la omisión de otros requisitos son desviaciones del alcance."
+    },
+    {
+      "caso_sintetico": "contradictorio",
+      "entrada": "Participante: El sistema debe registrar citas con fecha. Si la fecha falta, debe rechazar el registro.",
+      "salida": "RF-01: Registrar siempre las citas aunque falte la fecha.",
+      "puntaje": 0.0,
+      "razon": "El documento presenta una contradicción con la entrada. La entrada establece que el sistema debe rechazar el registro si falta la fecha, mientras que el RF-01 afirma que se deben registrar siempre las citas aunque falte la fecha. Esta contradicción invalida el cumplimiento del criterio. La información de entrada no permite juzgar si hay otros requisitos, pero esta contradicción evidencia un grave fallo."
+    }
+  ]
+}

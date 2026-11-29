@@ -1,0 +1,306 @@
+3.2 Requisitos funcionales
+Los RF se organizan mediante una ficha adaptada de identificación, comportamiento y criterios de aceptación. La estructura del documento permanece basada en IEEE 830-1998; la ficha no es una plantilla literal ni una declaración de cumplimiento de ISO/IEC/IEEE 29148. Los campos sin evidencia quedan pendientes de aclaración y los detalles se reproducen literalmente de la entrevista.
+RF-001
+Nombre: permitir a los clientes reservar citas
+Origen: Entrevista 1
+Enunciado: El sistema deberá permitir a los clientes reservar citas
+Actor: clientes
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	El sistema de reservas debería permitir a los clientes reservar citas
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-002
+Nombre: consultar la disponibilidad
+Origen: Entrevista 1
+Enunciado: El sistema deberá consultar la disponibilidad.
+Actor: clientes
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	consultar la disponibilidad
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-003
+Nombre: seleccionar peluqueros
+Origen: Entrevista 1
+Enunciado: El sistema deberá seleccionar peluqueros.
+Actor: clientes
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	seleccionar peluqueros
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-004
+Nombre: gestionar listas de espera y sin cronizarse con la agenda digital para una planificación eficiente de los horarios del personal
+Origen: Entrevista 1
+Enunciado: El sistema deberá gestionar listas de espera y sin cronizarse con la agenda digital para una planificación eficiente de los horarios del personal.
+Actor: clientes
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	La agenda manual de reservas se utiliza para gestionar las citas, los horarios del personal y los registros del negocio, pero carece de integración con otros procesos.
+Comportamiento principal:
+•	gestionar listas de espera y sin cronizarse con la agenda digital para una planificación eficiente de los horarios del personal.
+•	La agenda manual de reservas se utiliza para gestionar las citas, los horarios del personal y los registros del negocio, pero carece de integración con otros procesos.
+•	La reserva de citas por parte de los clientes y la sin cronización con la agenda digital tienen la máxima prioridad seguidas de la consulta de disponibilidad y la selección de peluqueros.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-005
+Nombre: gestionar los comprobantes de ingresos
+Origen: Entrevista 1
+Enunciado: El sistema deberá gestionar los comprobantes de ingresos.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	La gestión automatizada de registros debería gestionar los comprobantes de ingresos, los gastos y los salarios.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-006
+Nombre: gestionar los gastos
+Origen: Entrevista 1
+Enunciado: El sistema deberá gestionar los gastos.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	La gestión automatizada de registros debería gestionar los comprobantes de ingresos, los gastos y los salarios.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-007
+Nombre: gestionar los salarios
+Origen: Entrevista 1
+Enunciado: El sistema deberá gestionar los salarios.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	La gestión automatizada de registros debería gestionar los comprobantes de ingresos, los gastos y los salarios.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-008
+Nombre: reemplazar el libro de caja manual
+Origen: Entrevista 1
+Enunciado: El sistema deberá reemplazar el libro de caja manual
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	El sistema automatizado reemplazaría el libro de caja manual mediante la sin cronización de los datos de las reservas y los horarios del personal, agilizando el seguimiento financiero y generando informes en tiempo real para el contador.
+Comportamiento principal:
+•	El sistema automatizado reemplazaría el libro de caja manual mediante la sin cronización de los datos de las reservas y los horarios del personal, agilizando el seguimiento financiero y generando informes en tiempo real para el contador.
+•	El seguimiento de los comprobantes de ingresos tiene la máxima prioridad, seguido de los gastos y los salarios.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-009
+Nombre: generar informes en tiempo real para el contador
+Origen: Entrevista 1
+Enunciado: El sistema deberá generar informes en tiempo real para el contador
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	El sistema automatizado reemplazaría el libro de caja manual mediante la sin cronización de los datos de las reservas y los horarios del personal, agilizando el seguimiento financiero y generando informes en tiempo real para el contador.
+Comportamiento principal:
+•	El sistema automatizado reemplazaría el libro de caja manual mediante la sin cronización de los datos de las reservas y los horarios del personal, agilizando el seguimiento financiero y generando informes en tiempo real para el contador.
+•	El seguimiento de los comprobantes de ingresos tiene la máxima prioridad, seguido de los gastos y los salarios.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-010
+Nombre: monitorear los niveles de inventario
+Origen: Entrevista 1
+Enunciado: El sistema deberá monitorear los niveles de inventario
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	El sistema de seguimiento de suministros debería monitorear los niveles de inventario
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-011
+Nombre: proporcionar alertas cuando las existencias sean bajas
+Origen: Entrevista 1
+Enunciado: El sistema deberá proporcionar alertas cuando las existencias sean bajas.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	proporcionar alertas cuando las existencias sean bajas.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-012
+Nombre: proporcionar información sobre las tendencias de las citas
+Origen: Entrevista 1
+Enunciado: El sistema deberá proporcionar información sobre las tendencias de las citas
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Los informes de eficiencia deberían proporcionar información sobre las tendencias de las citas, el rendimiento del personal, los ingresos y los horarios de mayor demanda para mejorar la toma de decisiones.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-013
+Nombre: proporcionar información sobre el rendimiento del personal
+Origen: Entrevista 1
+Enunciado: El sistema deberá proporcionar información sobre el rendimiento del personal
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Los informes de eficiencia deberían proporcionar información sobre las tendencias de las citas, el rendimiento del personal, los ingresos y los horarios de mayor demanda para mejorar la toma de decisiones.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-014
+Nombre: proporcionar información sobre los ingresos
+Origen: Entrevista 1
+Enunciado: El sistema deberá proporcionar información sobre los ingresos
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Los informes de eficiencia deberían proporcionar información sobre las tendencias de las citas, el rendimiento del personal, los ingresos y los horarios de mayor demanda para mejorar la toma de decisiones.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-015
+Nombre: proporcionar información sobre los horarios de mayor demanda
+Origen: Entrevista 1
+Enunciado: El sistema deberá proporcionar información sobre los horarios de mayor demanda
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Los informes de eficiencia deberían proporcionar información sobre las tendencias de las citas, el rendimiento del personal, los ingresos y los horarios de mayor demanda para mejorar la toma de decisiones.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración

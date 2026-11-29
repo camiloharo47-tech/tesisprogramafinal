@@ -20,6 +20,20 @@ from app.agents.srs_agent import (
 
 class Orchestrator:
 
+    def process_project(self, project_id):
+        from app.services.project_analysis import analyze_project
+        requirements = analyze_project(project_id, extractor=self.requirements_agent)
+        self.enrichment_agent.process_project(project_id)
+        result = self.srs_agent.process(project_id)
+        if isinstance(result, dict):
+            document_id = result.get('document_id') or result.get('id')
+        else:
+            document_id = getattr(result, 'id', None)
+        if not document_id:
+            raise ValueError('No se obtuvo el documento SRS del proyecto.')
+        return {'success': True, 'project_id': project_id,
+                'requirements_count': len(requirements), 'document_id': document_id}
+
     def __init__(self):
 
         # Load Whisper only when an audio actually needs transcription.

@@ -1,0 +1,55 @@
+Hola.
+
+¡Hola! Gracias por acompañarme hoy. ¿Podrías comenzar contándome un poco sobre tu negocio y el proyecto en el que estás trabajando actualmente?
+
+Tengo un salón de belleza. Ofrecemos diferentes servicios, algunos de los cuales únicamente están disponibles mediante una cita previa. Actualmente, no utilizamos ningún software para llevar un seguimiento de los horarios de trabajo de los empleados ni de las citas reservadas.
+
+Gracias por compartir esa información. ¿Podrías contarme más sobre los servicios que ofreces en tu salón de belleza y cuáles requieren específicamente una cita previa? Esto nos ayudará a comprender mejor tus necesidades.
+
+La manicura y los tratamientos faciales requieren una cita previa. Para los cortes de cabello, la coloración, el peinado, el lavado, el secado y los cortes de estilo, no es necesario reservar una cita, aunque existe la posibilidad de hacerlo.
+
+Excelente, eso aclara los servicios. ¿Cómo gestionas actualmente los horarios de los empleados y las citas? ¿Existe algún desafío específico con el método actual que te gustaría resolver mediante el software?
+
+Actualmente, utilizo una agenda de reservas en la que también están registrados los horarios de trabajo. Elaboro los horarios manualmente cada semana. Si alguien desea reservar una cita, se verifica la disponibilidad en la agenda y, si es posible, se registra la cita.
+
+Parece que requiere mucho trabajo manual. ¿Existe algún problema o ineficiencia particular con este método, como reservas duplicadas o conflictos de horarios? Además, ¿cómo comunicas actualmente los horarios a tus empleados?
+
+Actualmente, tengo ocho empleados a tiempo completo y cuatro empleados a tiempo parcial. Garantizar que todos tengan suficientes horas de trabajo, sin que trabajen demasiadas horas, es complicado y requiere mucho tiempo.
+
+Comprendo, equilibrar las horas de trabajo de los empleados puede ser un desafío. En cuanto a la gestión de citas y horarios de trabajo, ¿existen funcionalidades o capacidades específicas que te gustaría incluir en el nuevo software? Por ejemplo, la planificación automática de horarios, el seguimiento de la disponibilidad de los empleados o las notificaciones para los clientes.
+
+Con el sistema quiero poder asignar al personal de acuerdo con la demanda, de modo que nadie esté en el salón innecesariamente ni tenga una carga de trabajo excesiva debido a la falta de personal. Actualmente, los ingresos diarios se registran en un libro de caja que tengo que entregar al contador. Si esto pudiera gestionarse mediante el software, el contador podría trabajar de manera más eficiente.
+
+Gracias por describir esas necesidades. Solo para aclarar, ¿te gustaría que el software se integrara directamente con tu sistema contable o preferirías que generara informes que posteriormente pudieran ser utilizados por tu contador? Además, ¿existen otros procesos del negocio en los que te gustaría que el software te ayudara, aparte de la planificación de horarios y la contabilidad?
+
+Los registros deberían enviarse por correo electrónico al contador. Otra opción útil sería la posibilidad de realizar un seguimiento de los suministros.
+
+Entendido. Respecto a la gestión de suministros, ¿deseas que el software realice un seguimiento de los niveles de inventario, te alerte cuando las existencias sean bajas o incluso gestione los pedidos a los proveedores? ¿Cómo gestionas actualmente los niveles de suministros?
+
+Actualmente, tengo un libro que actualizo una vez por semana y después realizo los pedidos a los proveedores.
+
+Entendido. ¿Te interesaría una funcionalidad automatizada de seguimiento de inventario que se actualice en tiempo real y que posiblemente permita realizar nuevos pedidos de suministros directamente mediante el software? Además, ¿cómo determinas actualmente el momento adecuado para realizar nuevos pedidos? ¿Te gustaría contar con funcionalidades de análisis o predicción que te ayuden en este aspecto?
+
+Preferiría poder realizar nuevos pedidos a través del software, pero no de manera automática, quizás con una alerta cuando algún suministro esté por agotarse.
+
+Ese es un buen enfoque para mantener el control sobre tus pedidos y, al mismo tiempo, mantenerte informado. En cuanto a los empleados, ¿tienes algún requisito específico sobre su interacción con el sistema? Por ejemplo, ¿te gustaría que tuvieran credenciales de acceso individuales para consultar sus horarios, solicitar permisos o visualizar las horas trabajadas?
+
+Sí, eso sería útil.
+
+Excelente. Proporcionar credenciales de acceso individuales a los empleados puede mejorar la accesibilidad y la comunicación. Por último, ¿tienes alguna preferencia sobre cómo deberían interactuar los clientes con el sistema de reservas de citas? Por ejemplo, ¿te gustaría contar con una aplicación o un portal web para clientes donde puedan reservar, modificar o cancelar citas?
+
+Sí, un sitio web para realizar reservas sería ideal, pero los empleados también necesitan poder registrar citas, en caso de que alguien llame y realice una reserva de esa manera.
+
+Eso tiene sentido para gestionar tanto las reservas en línea como las reservas realizadas por teléfono. En cuanto a la interacción con los clientes, ¿te gustaría incluir alguna funcionalidad adicional, como recordatorios de citas, programas de fidelización o recopilación de opiniones de los clientes?
+
+No, gracias.
+
+Entendido. ¿Tienes alguna restricción presupuestaria particular o has considerado si prefieres una solución basada en la nube o una instalada localmente?
+
+Un sistema basado en la nube está bien, ya que de esa manera puedo realizar un seguimiento desde casa.
+
+Una solución basada en la nube parece ofrecer la flexibilidad que necesitas. Para ayudarnos a adaptar mejor la solución, ¿existe algún otro requisito específico o inquietud que todavía no hayamos abordado?
+
+No, se me está acabando el tiempo y tengo que irme.
+
+Gracias por tu tiempo y por compartir tus necesidades conmigo. Si tienes más preguntas o requisitos adicionales en el futuro, no dudes en ponerte en contacto. ¡Que tengas un excelente día!

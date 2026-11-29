@@ -3,11 +3,16 @@
 <div class="rf-workspace">
     <a class="rf-back" href="{{ url_for('main.project_detail', project_id=project.id) }}">← Volver al proyecto</a>
     <h1 class="mt-3">Requisitos funcionales</h1>
-    <p class="text-muted">Proyecto: <strong>{{ project.name }}</strong> · Entrevista {{ interview.id }}</p>
+    <p class="text-muted">Proyecto: <strong>{{ project.name }}</strong> · {% if project_wide %}Todas las entrevistas{% else %}Entrevista {{ interview.id }}{% endif %}</p>
+    {% if project_wide and analysis_pending %}<p class="alert alert-info">Hay entrevistas o cambios pendientes de incorporar. Ejecuta el análisis conjunto para actualizar los requisitos.</p>{% endif %}
     <div class="rf-toolbar d-flex flex-wrap gap-2 mb-4">
-        {% if not interview.clarifications %}
+        {% if project_wide %}
+        <form action="{{ url_for('main.project_requirements', project_id=project.id) }}" method="POST">
+            <button type="submit" class="btn btn-outline-primary">Analizar todas las entrevistas</button>
+        </form>
+        {% elif not interview.clarifications %}
         <form action="{{ url_for('main.analyze_requirements', interview_id=interview.id) }}" method="POST">
-            <button type="submit" class="btn btn-outline-primary">Analizar nuevamente</button>
+            <button type="submit" class="btn btn-outline-primary">Analizar todas las entrevistas del proyecto</button>
         </form>
         {% else %}
         <span class="text-muted">Esta entrevista se actualiza mediante las aclaraciones de cada RF.</span>
@@ -18,10 +23,10 @@
             <button type="submit" class="btn btn-success">Generar SRS IEEE 830</button>
         </form>
         {% endif %}
-        <a href="{{ url_for('main.interview_detail', interview_id=interview.id) }}" class="rf-toolbar-link">Ver entrevista</a>
+        {% if not project_wide %}<a href="{{ url_for('main.interview_detail', interview_id=interview.id) }}" class="rf-toolbar-link">Ver entrevista</a>{% endif %}
     </div>
     {% if not requirements %}
-    <div class="alert alert-info">Todavía no existen requisitos funcionales identificados para esta entrevista.</div>
+    <div class="alert alert-info">Todavía no existen requisitos funcionales identificados para {{ 'este proyecto' if project_wide else 'esta entrevista' }}.</div>
     {% else %}
     <p class="text-muted small">Ficha de especificación para desarrollo y pruebas. El contenido procede de la entrevista; los apartados pendientes deben aclararse antes de implementar la funcionalidad.</p>
     {% endif %}

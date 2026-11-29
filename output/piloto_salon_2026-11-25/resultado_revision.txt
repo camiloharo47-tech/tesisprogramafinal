@@ -1,0 +1,65 @@
+PILOTO SALON-01: AJUSTE DEL EXTRACTOR
+Fecha: 25 de noviembre de 2026
+Entrada: transcripción ya almacenada de la entrevista 4, proyecto SALON1.
+No se transcribió nuevamente el audio ni se corrigió el texto durante esta prueba.
+Antes: 18 RF. Después del ajuste: 15 candidatos. El conteo no mide precisión.
+Modelo de extracción: llama3.2:3b (sin cambios).
+Base original: entrevista y 18 RF comprobados sin cambios.
+Pruebas automáticas: 98 aprobadas. git diff --check: sin errores.
+
+Cambios:
+- Preguntas reconocidas aun cuando Whisper reemplaza interrogaciones por puntos.
+- Propuestas en preguntas: se conserva evidencia pregunta-respuesta ante un sí inmediato sin condiciones; las respuestas explícitas se analizan por separado.
+- Se excluyen propuestas futuras condicionadas, comentarios sobre la entrevista y beneficios generales como agilizar el seguimiento.
+- Se reconocen solicitudes con debería/deberían y no se descarta consultar disponibilidad como si fuera una propiedad de disponibilidad técnica.
+
+Comprobación del piloto:
+- No aparecen preguntas como enunciados, ni marketing o correos de reposición inventados.
+- Se recuperan reserva de citas, consulta de disponibilidad y selección de peluqueros.
+
+Limitaciones / revisión pendiente:
+- El audio produjo "sin cronizarse". El extractor conserva esa evidencia; no se corrigió automáticamente.
+- Listas de espera y sincronización quedaron agrupadas. Revisar granularidad y cobertura frente a la referencia validada.
+- "Reemplazar el libro de caja manual" sigue siendo una formulación general que requiere revisión.
+- Los informes de eficiencia se desglosaron por tipo de información; no comparar solo el número de RF.
+- No es evaluación final ni resultado de DeepEval/juicio de expertos. SALON-01 es un caso de desarrollo.
+- Se reutilizaron respuestas locales a prompts y esquemas idénticos para verificar los filtros finales. No usar los tiempos de esta repetición como rendimiento.
+
+RESULTADO ANTERIOR:
+RF-001: Existe alguna otra funcionalidad que te gustaría incluir en este proyecto, quizás alguna que no haya sido considerada como una prioridad hasta el momento.
+RF-002: Según tu descripción, consideras que también deberían incluirse funcionalidades como la recopilación de opiniones de los clientes o la integración con herramientas de marketing o estas no son una prioridad por el momento.
+RF-003: El sistema deberá gestionar los comprobantes de ingresos.
+RF-004: El sistema deberá gestionar los gastos.
+RF-005: El sistema deberá gestionar los salarios.
+RF-006: El sistema deberá registrar un nuevo registro financiero
+RF-007: El sistema deberá mostrar un reporte de suministros actualizados en el salón.
+RF-008: El sistema deberá enviar un correo electrónico a la persona responsable de la compra cuando se realice un retraso en el suministro.
+RF-009: El sistema deberá monitorear los niveles de inventario.
+RF-010: El sistema deberá generar alertas por existencias bajas.
+RF-011: La generación de alertas por existencias debe tener la máxima prioridad ya que garantiza una reposición oportuna.
+RF-012: El sistema deberá monitorear los niveles de inventario
+RF-013: El sistema deberá proporcionar información sobre las tendencias de las citas
+RF-014: El sistema deberá proporcionar información sobre el rendimiento del personal
+RF-015: El sistema deberá proporcionar información sobre los ingresos
+RF-016: El sistema deberá proporcionar información sobre los horarios de mayor demanda
+RF-017: El sistema deberá proporcionar información valiosa al personal que trabaja a tiempo parcial y los clientes.
+RF-018: Comprender sus perspectivas definitivamente ayudará a crear una solución integral.
+
+RESULTADO EN BASE AISLADA:
+RF-001: El sistema deberá permitir a los clientes reservar citas
+RF-002: El sistema deberá consultar la disponibilidad.
+RF-003: El sistema deberá seleccionar peluqueros.
+RF-004: El sistema deberá gestionar listas de espera y sin cronizarse con la agenda digital para una planificación eficiente de los horarios del personal.
+RF-005: El sistema deberá gestionar los comprobantes de ingresos.
+RF-006: El sistema deberá gestionar los gastos.
+RF-007: El sistema deberá gestionar los salarios.
+RF-008: El sistema deberá reemplazar el libro de caja manual
+RF-009: El sistema deberá generar informes en tiempo real para el contador
+RF-010: El sistema deberá monitorear los niveles de inventario
+RF-011: El sistema deberá proporcionar alertas cuando las existencias sean bajas.
+RF-012: El sistema deberá proporcionar información sobre las tendencias de las citas
+RF-013: El sistema deberá proporcionar información sobre el rendimiento del personal
+RF-014: El sistema deberá proporcionar información sobre los ingresos
+RF-015: El sistema deberá proporcionar información sobre los horarios de mayor demanda
+
+Para actualizar la vista del proyecto original: reiniciar Flask si no recarga cambios y pulsar "Analizar requisitos funcionales". Esta acción sustituye los RF de esa entrevista; el respaldo antes.json conserva el resultado previo. Los SRS anteriores no se regeneraron en este piloto.

@@ -1,0 +1,91 @@
+REFERENCIA POR ENTREVISTA — PENDIENTE DE VALIDACIÓN HUMANA
+
+Extraída de salon/requisitos_funcionales.txt, sin modificar sus enunciados,
+clasificaciones ni citas. Esta referencia fue preparada con ayuda de IA;
+no constituye todavía un documento elaborado o validado manualmente.
+
+RESPALDADO: incluir el alcance confirmado tras revisar la evidencia.
+PARCIAL: considerar solo el enunciado limitado a lo expresado.
+NO IDENTIFICADO: se conserva para trazabilidad; NO es un RF esperado.
+ADICIONALES: revisar y considerar las funciones respaldadas por el diálogo.
+Las citas se mantienen en su idioma original. No se han traducido aquí.
+Las rutas JSON y Excel parten de la carpeta entrevistas del proyecto.
+
+========================================================================
+SALON-02
+========================================================================
+Entrevista limpia: entrevistas/SALON-02.txt
+JSON de origen: interviews_json/23c85728-ca9f-47fb-992b-c5ab668d7a78.json
+Excel correspondiente: interviews_categorized_rq3/23c85728-ca9f-47fb-992b-c5ab668d7a78.xlsx
+Fuente de las citas: messages[position].message_text del JSON.
+El Excel clasifica preguntas; no se utilizó como catálogo de RF.
+
+SALON-02-R1 | Salon-R1 | RESPALDADO
+  El sistema deberá permitir a los clientes reservar citas.
+    Evidencia M003 (Participante):
+      My Name is nancy, I am the owner of a hair salon which is very popular. We have a lot of clients and I would like everything to be planned by a program instead of me writing it down. First I need a booking system with which clients can make appointments. Then I'd like the system to keep track of the business records like receipts,expenses,wages,... and it should also traxk our supplies and notify me in advance when these are running out and I have to order new ones. The last requirement would be to provide data in form of reports to run the business more effeciently
+    Evidencia M005 (Participante):
+      There are 12 employees, 8 are full time and 4 are part time. I want a booking system for the clients to book appointments in advance to I know how many of my employees havr to work that day. It should also show which employee works each day, because there are some clients that want a particular hairdresser to cut their hair
+
+SALON-02-R2 | Salon-R2 | RESPALDADO
+  El sistema deberá disponer de una agenda digital para registrar las citas y la demanda de los clientes.
+    Evidencia M005 (Participante):
+      There are 12 employees, 8 are full time and 4 are part time. I want a booking system for the clients to book appointments in advance to I know how many of my employees havr to work that day. It should also show which employee works each day, because there are some clients that want a particular hairdresser to cut their hair
+    Evidencia M019 (Participante):
+      I'd like to keep track of the customer demand so i know when there are busy times but I am interested in any information to run my business more efficiently
+
+SALON-02-R3 | Salon-R3 | RESPALDADO
+  El sistema deberá permitir enviar por correo electrónico los registros preparados al contador.
+    Evidencia M011 (Participante):
+      Currently I am having an accountant who gets an cashbook and who calculates the Goods and Service Tax, I want this to be done by The package FAST ACCOUNTS which I heard is widely used. I'd like to do it that way that i am preparing records on the computer and email these to the accountant who will then prepare the tax return
+
+SALON-02-R4 | Salon-R4 | RESPALDADO
+  El sistema de reservas deberá recopilar datos para el análisis del negocio y presentarlos en informes.
+    Evidencia M003 (Participante):
+      My Name is nancy, I am the owner of a hair salon which is very popular. We have a lot of clients and I would like everything to be planned by a program instead of me writing it down. First I need a booking system with which clients can make appointments. Then I'd like the system to keep track of the business records like receipts,expenses,wages,... and it should also traxk our supplies and notify me in advance when these are running out and I have to order new ones. The last requirement would be to provide data in form of reports to run the business more effeciently
+    Evidencia M019 (Participante):
+      I'd like to keep track of the customer demand so i know when there are busy times but I am interested in any information to run my business more efficiently
+
+SALON-02-R5 | Salon-R5 | RESPALDADO
+  El sistema deberá controlar las existencias de suministros y notificar cuando se estén agotando.
+    Evidencia M003 (Participante):
+      My Name is nancy, I am the owner of a hair salon which is very popular. We have a lot of clients and I would like everything to be planned by a program instead of me writing it down. First I need a booking system with which clients can make appointments. Then I'd like the system to keep track of the business records like receipts,expenses,wages,... and it should also traxk our supplies and notify me in advance when these are running out and I have to order new ones. The last requirement would be to provide data in form of reports to run the business more effeciently
+    Evidencia M029 (Participante):
+      No i would like to order by myself. but id like to have the notifications
+
+SALON-02-R6 | Salon-R6 | RESPALDADO
+  El sistema deberá gestionar los horarios y turnos del personal mediante una función integrada en la agenda digital.
+    Evidencia M005 (Participante):
+      There are 12 employees, 8 are full time and 4 are part time. I want a booking system for the clients to book appointments in advance to I know how many of my employees havr to work that day. It should also show which employee works each day, because there are some clients that want a particular hairdresser to cut their hair
+    Evidencia M021 (Participante):
+      Yes, going back to my first question there should be considered that We also do blow drying, style cutting, manicure and facial and that the latter of two services are by appointment only as they are carried out by the part time stuff. this should also be considered.
+
+SALON-02-R7 | Salon-R7 | RESPALDADO
+  El sistema contable deberá registrar recibos, gastos, salarios, GST y otros movimientos contables.
+    Evidencia M003 (Participante):
+      My Name is nancy, I am the owner of a hair salon which is very popular. We have a lot of clients and I would like everything to be planned by a program instead of me writing it down. First I need a booking system with which clients can make appointments. Then I'd like the system to keep track of the business records like receipts,expenses,wages,... and it should also traxk our supplies and notify me in advance when these are running out and I have to order new ones. The last requirement would be to provide data in form of reports to run the business more effeciently
+    Evidencia M011 (Participante):
+      Currently I am having an accountant who gets an cashbook and who calculates the Goods and Service Tax, I want this to be done by The package FAST ACCOUNTS which I heard is widely used. I'd like to do it that way that i am preparing records on the computer and email these to the accountant who will then prepare the tax return
+    Evidencia M013 (Participante):
+      I need all to calculate the service tax and the goods
+
+SALON-02-R8 | Salon-R8 | RESPALDADO
+  El sistema deberá automatizar la contabilidad utilizando FAST ACCOUNTS.
+    Evidencia M011 (Participante):
+      Currently I am having an accountant who gets an cashbook and who calculates the Goods and Service Tax, I want this to be done by The package FAST ACCOUNTS which I heard is widely used. I'd like to do it that way that i am preparing records on the computer and email these to the accountant who will then prepare the tax return
+
+FUNCIONES ADICIONALES CON EVIDENCIA
+
+SALON-02-A01 | Adicional al catálogo
+  Recoger género, longitud del cabello, servicio, fecha, hora y notas de la reserva.
+    Evidencia M007 (Participante):
+      It should have a simple look. They would have to provide information about their gender, the length of the hair, if they want the hair to be cut/ colored etc.
+    Evidencia M008 (Entrevistador):
+      Got it. The booking interface should collect details such as gender, hair length, and service type (cut, color, etc.). Are there any other specific details or preferences that clients might need to enter, such as preferred date and time, or any additional notes for the hairdresser?
+    Evidencia M009 (Participante):
+      yes that should also be added
+
+SALON-02-A02 | Adicional al catálogo
+  Permitir reservar manicura y tratamientos faciales únicamente con personal a tiempo parcial disponible.
+    Evidencia M021 (Participante):
+      Yes, going back to my first question there should be considered that We also do blow drying, style cutting, manicure and facial and that the latter of two services are by appointment only as they are carried out by the part time stuff. this should also be considered.

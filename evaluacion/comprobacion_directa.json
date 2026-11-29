@@ -1,0 +1,21 @@
+{
+  "version": "RF-1.5",
+  "tipo": "Prueba breve; no evaluación de entrevista real",
+  "entrevista": "Participante: Los clientes deben poder reservar citas y reprogramarlas. El sistema enviará confirmación por correo electrónico.",
+  "documento": "RF-1: Permitir reservar citas.\nADICIONALES:\nPermitir reprogramar las citas y enviar confirmaciones por correo electrónico.\nPrioridad: pendiente de aclaración.",
+  "puntaje": 0.7,
+  "justificacion": "cumplimiento: El documento cubre la reserva y reprogramación de citas, así como el envío de confirmaciones por correo electrónico, reflejando la funcionalidad expresada en la entrevista.\nomision: No se especifica el actor que realiza la reserva o reprogramación de citas. La entrevista implica que los clientes realizan esta acción, pero el documento no lo detalla.\nomision: La prioridad de la funcionalidad no se menciona en la entrevista, y el documento la deja pendiente de aclaración. Esto no es un defecto grave, pero indica una falta de detalle.",
+  "advertencias": [],
+  "respuestas": [
+    {
+      "etapa": "valoracion_directa",
+      "intento": 1,
+      "contenido": "{\n  \"score\": 7,\n  \"hallazgos\": [\n    {\n      \"tipo\": \"cumplimiento\",\n      \"ids_entrevista\": [\"E0001\"],\n      \"ids_documento\": [\"D0001\", \"D0003\"],\n      \"explicacion\": \"El documento cubre la reserva y reprogramación de citas, así como el envío de confirmaciones por correo electrónico, reflejando la funcionalidad expresada en la entrevista.\"\n    },\n    {\n      \"tipo\": \"omision\",\n      \"ids_entrevista\": [\"E0001\"],\n      \"ids_documento\": [],\n      \"explicacion\": \"No se especifica el actor que realiza la reserva o reprogramación de citas. La entrevista implica que los clientes realizan esta acción, pero el documento no lo detalla.\"\n    },\n    {\n      \"tipo\": \"omision\",\n      \"ids_entrevista\": [\"E0001\"],\n      \"ids_documento\": [\"D0004\"],\n      \"explicacion\": \"La prioridad de la funcionalidad no se menciona en la entrevista, y el documento la deja pendiente de aclaración. Esto no es un defecto grave, pero indica una falta de detalle.\"\n    }\n  ]\n}",
+      "done_reason": "stop",
+      "prompt_eval_count": 767,
+      "eval_count": 290,
+      "advertencias": []
+    }
+  ],
+  "segundos": 128.8
+}

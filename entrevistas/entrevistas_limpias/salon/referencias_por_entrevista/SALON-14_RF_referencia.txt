@@ -1,0 +1,83 @@
+REFERENCIA POR ENTREVISTA — PENDIENTE DE VALIDACIÓN HUMANA
+
+Extraída de salon/requisitos_funcionales.txt, sin modificar sus enunciados,
+clasificaciones ni citas. Esta referencia fue preparada con ayuda de IA;
+no constituye todavía un documento elaborado o validado manualmente.
+
+RESPALDADO: incluir el alcance confirmado tras revisar la evidencia.
+PARCIAL: considerar solo el enunciado limitado a lo expresado.
+NO IDENTIFICADO: se conserva para trazabilidad; NO es un RF esperado.
+ADICIONALES: revisar y considerar las funciones respaldadas por el diálogo.
+Las citas se mantienen en su idioma original. No se han traducido aquí.
+Las rutas JSON y Excel parten de la carpeta entrevistas del proyecto.
+
+========================================================================
+SALON-14
+========================================================================
+Entrevista limpia: entrevistas/SALON-14.txt
+JSON de origen: interviews_json/e1edb050-9f6a-489e-9bb5-250273d9bd1d.json
+Excel correspondiente: interviews_categorized_rq3/e1edb050-9f6a-489e-9bb5-250273d9bd1d.xlsx
+Fuente de las citas: messages[position].message_text del JSON.
+El Excel clasifica preguntas; no se utilizó como catálogo de RF.
+
+SALON-14-R1 | Salon-R1 | RESPALDADO
+  El sistema deberá permitir a los clientes reservar citas.
+    Evidencia M007 (Participante):
+      1. currently by pen and paper, I need customers to make appointments online via a website which then helps me to make a schedule for my employees
+    Evidencia M009 (Participante):
+      just website, make a specific appointment and have the option of cancelling up to 24h before appointment. there should be confirmation mails for appointments and for cancellations
+
+SALON-14-R2 | Salon-R2 | RESPALDADO
+  El sistema deberá disponer de una agenda digital para registrar las citas y la demanda de los clientes.
+    Evidencia M019 (Participante):
+      Nancy/Jim wants the digital diary so she/he can keep track of customer demand so she/he knows when the busy times are and can allocate sufficient staff on duty
+
+SALON-14-R3 | Salon-R3 | RESPALDADO
+  El sistema deberá permitir enviar por correo electrónico los registros preparados al contador.
+    Evidencia M017 (Participante):
+      She/he hopes to prepare records on this computer and email it to the accountant who will then prepare the tax retur
+
+SALON-14-R4 | Salon-R4 | RESPALDADO
+  El sistema de reservas deberá recopilar datos para el análisis del negocio y presentarlos en informes.
+    Evidencia M005 (Participante):
+      Offer a booking system for clients to make appointments Keep track of her/his business records (receipts, expenses, wages, GST, etc.) Keep track of supplies and notify her/him when supplies are running out and should be ordered Provide data in form of reports to run the business more efficiently
+    Evidencia M019 (Participante):
+      Nancy/Jim wants the digital diary so she/he can keep track of customer demand so she/he knows when the busy times are and can allocate sufficient staff on duty
+    Evidencia M033 (Participante):
+      reports every month with customer forecast, and comparison to other cities and years
+
+SALON-14-R5 | Salon-R5 | RESPALDADO
+  El sistema deberá controlar las existencias de suministros y notificar cuando se estén agotando.
+    Evidencia M005 (Participante):
+      Offer a booking system for clients to make appointments Keep track of her/his business records (receipts, expenses, wages, GST, etc.) Keep track of supplies and notify her/him when supplies are running out and should be ordered Provide data in form of reports to run the business more efficiently
+
+SALON-14-R6 | Salon-R6 | RESPALDADO
+  El sistema deberá gestionar los horarios y turnos del personal mediante una función integrada en la agenda digital.
+    Evidencia M007 (Participante):
+      1. currently by pen and paper, I need customers to make appointments online via a website which then helps me to make a schedule for my employees
+    Evidencia M011 (Participante):
+      integrated calendar yes, same for stylist selection, I will select the stylist for the week and those are then available for appointment on the website
+    Evidencia M019 (Participante):
+      Nancy/Jim wants the digital diary so she/he can keep track of customer demand so she/he knows when the busy times are and can allocate sufficient staff on duty
+
+SALON-14-R7 | Salon-R7 | RESPALDADO
+  El sistema contable deberá registrar recibos, gastos, salarios, GST y otros movimientos contables.
+    Evidencia M005 (Participante):
+      Offer a booking system for clients to make appointments Keep track of her/his business records (receipts, expenses, wages, GST, etc.) Keep track of supplies and notify her/him when supplies are running out and should be ordered Provide data in form of reports to run the business more efficiently
+
+SALON-14-R8 | Salon-R8 | NO IDENTIFICADO
+  No se incluye como requisito esperado de esta entrevista.
+
+FUNCIONES ADICIONALES CON EVIDENCIA
+
+SALON-14-A01 | Adicional al catálogo
+  Permitir cancelar citas hasta 24 horas antes y enviar confirmaciones por correo de reservas y cancelaciones.
+    Evidencia M009 (Participante):
+      just website, make a specific appointment and have the option of cancelling up to 24h before appointment. there should be confirmation mails for appointments and for cancellations
+
+SALON-14-A02 | Adicional al catálogo
+  Permitir seleccionar estilista entre los asignados manualmente para la semana.
+    Evidencia M011 (Participante):
+      integrated calendar yes, same for stylist selection, I will select the stylist for the week and those are then available for appointment on the website
+    Evidencia M013 (Participante):
+      no extra notification, and I lll do the rotation manually

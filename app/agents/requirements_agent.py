@@ -238,6 +238,10 @@ class RequirementsAgent:
                 "La entrevista no existe."
             )
 
+        from app.models import ProjectAnalysis
+        if db.session.get(ProjectAnalysis, interview.project_id):
+            raise ValueError('Este proyecto utiliza análisis conjunto. Analiza las entrevistas desde el proyecto.')
+
         if not interview.transcription:
 
             raise ValueError(
@@ -268,6 +272,25 @@ class RequirementsAgent:
             f"{transcription[:250]}"
         )
 
+        requirements = self.extract_transcription(transcription)
+
+        self._save(
+            interview,
+            requirements
+        )
+
+        print()
+
+        print(
+            f"Agente 2 → "
+            f"{len(requirements)} "
+            "RF guardado(s)."
+        )
+
+        return requirements
+
+    def extract_transcription(self, transcription):
+        """Extract once from a complete source without changing stored RF."""
         from app.services.functional_context import functional_blocks, explicit_actor, fold, pending_information
         from app.services.requirement_specification import extract_specification
 
@@ -313,19 +336,6 @@ class RequirementsAgent:
                     requirement['verification_reason'] = 'La especificación requiere aclaraciones antes de poder verificarse completamente.'
                 requirement.pop('_scope', None)
                 requirements.append(requirement)
-
-        self._save(
-            interview,
-            requirements
-        )
-
-        print()
-
-        print(
-            f"Agente 2 → "
-            f"{len(requirements)} "
-            "RF guardado(s)."
-        )
 
         return requirements
 
@@ -563,6 +573,13 @@ listar X
 20. Ignora funcionalidades rechazadas
     explícitamente.
 
+    Las preguntas del entrevistador no son requisitos, incluso si la
+    transcripción perdió los signos de interrogación. Extrae la necesidad
+    expresada en la respuesta. Una propuesta en una pregunta solo tiene
+    respaldo cuando la respuesta inmediata la confirma sin condiciones.
+    No conviertas posibilidades para desarrollos futuros en alcance actual.
+    No conviertas comentarios sobre la entrevista o su organización en RF.
+
 21. Redacta cada requisito preferentemente:
 
 "El sistema deberá..."
@@ -608,6 +625,9 @@ Devuelve exclusivamente JSON válido.
 
         except Exception as error:
 
+            if getattr(self, 'strict_extraction', False):
+                raise
+
             print(
                 f"Error Ollama: {error}"
             )
@@ -650,6 +670,16 @@ Devuelve exclusivamente JSON válido.
 
         if not description:
 
+            return None
+
+        from app.services.functional_context import (
+            question, deferred, interview_comment, sentences, confirmed_question,
+        )
+        parts = sentences(source)
+        source_confirmed = bool(parts and confirmed_question(parts, 0))
+        if (question(description) or deferred(description) or interview_comment(description)
+                or deferred(source) or interview_comment(source)
+                or (question(source) and not source_confirmed)):
             return None
 
         # =================================================
@@ -1524,6 +1554,10 @@ Devuelve exclusivamente JSON válido.
 
         patterns = (
 
+            # Business benefits alone do not specify an executable operation.
+            r"^(?:el sistema (?:debera|debe) )?(?:agilizar|mejorar|optimizar) (?:el |la |los |las )?"
+            r"(?:seguimiento|eficiencia|productividad|satisfaccion|procesos|operaciones)\b",
+
             # Rendimiento
             r"\bresponder\b.*\b(?:rapido|rapida)\b",
 
@@ -1542,16 +1576,20 @@ Devuelve exclusivamente JSON válido.
             r"confiable|mantenible|portable|"
             r"accesible)\b",
 
-            # Disponibilidad
-            r"\b(?:alta )?disponibilidad\b",
-
             # Propiedades generales
             r"\b(?:tener|contar con)\b.*"
             r"\b(?:escalabilidad|mantenibilidad|"
             r"portabilidad|confiabilidad)\b"
         )
 
-        return any(
+        # Availability can be business data (appointments, stock, rooms), not
+        # only an uptime property. Preserve explicit operations over that data.
+        availability_property = (
+            re.search(r"\bdisponibilidad\b", text)
+            and not re.search(r"\b(?:consultar|mostrar|visualizar|comprobar|verificar|"
+                              r"buscar|actualizar|registrar|reservar|listar)\b", text)
+        )
+        return bool(availability_property) or any(
 
             re.search(
                 pattern,

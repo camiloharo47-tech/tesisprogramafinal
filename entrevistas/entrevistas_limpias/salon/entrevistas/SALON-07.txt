@@ -1,0 +1,135 @@
+[M001] Participante
+Hello
+
+[M002] Entrevistador
+Hello! Thank you for taking the time to speak with me today. To get started, could you please tell me a bit about your business and your role within it?
+
+[M003] Participante
+Hello, I am Jim and I have a salon near a university. I am the owner of this business and my role is to manage my twelve staff as well as the reservations.
+
+[M004] Entrevistador
+Great to meet you, Jim! Could you tell me more about the range of services your salon offers and what your typical clientele looks like?
+
+[M005] Participante
+Since its near a university I have a lot of students walk in or make an appointment, but also some older people who are typically busier and therefore tend to make appointments. Also we offer haircuts, coloring, washing and blow-drying, style cutting, manicure, and facials
+
+[M006] Entrevistador
+It sounds like you have a diverse range of services that cater to various customer needs. How do you currently handle appointments and manage your staff schedules? Are there any challenges you face in these areas?
+
+[M007] Participante
+so for the latter two services we only take appointments and they are done by my part timers. I manage my staff accourding to what i think how busy it will get. But this is not always easy. Often times we are short staffed or overstaffed
+
+[M008] Entrevistador
+It sounds like managing staff schedules based on anticipated customer demand can be challenging. Are you considering any tools or systems to help streamline appointment scheduling and staff management? If so, what are you looking for in such a solution?
+
+[M009] Participante
+I want something to track or predict how many customers might be walk in and how many appointments we are expecting.
+
+[M010] Entrevistador
+That's a sensible approach to optimize your staffing and resources. Would you be interested in a system that also utilizes past data to make these predictions, or are there specific features you envision that would assist in forecasting customer flow?
+
+[M011] Participante
+Yes, but it should also consider the university's influence. Obviously we have more customers when they dont have classes
+
+[M012] Entrevistador
+Incorporating the university's schedule into predictions makes a lot of sense given your location. Would you like this system to integrate directly with any other tools or systems you currently use, such as point-of-sale systems or customer management software?
+
+[M013] Participante
+I dont know
+
+[M014] Entrevistador
+That's completely fine! We can explore different integration options based on your current operations as we dive deeper. Are there other particular business processes or pain points in your salon that you would like this new system or any improvements to address?
+
+[M015] Participante
+yes, i want the booking system to be automated. Doing it per hand is tiring
+
+[M016] Entrevistador
+Automating the booking process could definitely ease the workload and improve efficiency. Do you envision the system handling online bookings through a website or app, and would you like it to send confirmations and reminders to customers once they book an appointment?
+
+[M017] Participante
+it should be integrated in a way where the bookkeeping will be easier
+
+[M018] Entrevistador
+Integrating the booking system with your bookkeeping process can certainly help streamline financial management. Are there specific financial reports or data insights you’d like to gain from this integration, such as revenue tracking per service, customer spending habits, or staff performance metrics?
+
+[M019] Participante
+i want to do Fast Accounts
+
+[M020] Entrevistador
+Great, integrating with Fast Accounts can facilitate efficient financial management. Would you like the system to automate certain bookkeeping tasks, such as invoicing or expense tracking, or are there any particular features of Fast Accounts that you find particularly useful and would like to enhance?
+
+[M021] Participante
+yes as much as possible should be automated
+
+[M022] Entrevistador
+That makes perfect sense for improving efficiency. Are there any other areas in your salon operations where you'd like to see increased automation or enhancements, such as marketing or customer communication?
+
+[M023] Participante
+we dont need marketing or such, but we would like to use the booking system's data to run the business more efficiently
+
+[M024] Entrevistador
+Utilizing booking data to enhance operational efficiency is a smart approach. Are there specific types of analytics or insights you’d like the system to provide, such as peak hours, popular services, or customer demographics, that could help in making more informed business decisions?
+
+[M025] Participante
+i want to keep track of customer demands and allocate sufficient staff and schedule it
+
+[M026] Entrevistador
+Understood. Would you like the system to provide recommendations for staff scheduling based on predicted customer demand patterns, or perhaps even automatically adjust schedules and notify staff of their shifts?
+
+[M027] Participante
+yes
+
+[M028] Entrevistador
+That sounds like a comprehensive solution to improve operational efficiency. Are there any other features or functionalities you'd like this system to include, such as customer feedback integration, loyalty programs, or staff performance tracking?
+
+[M029] Participante
+Yes but no loyalty programs
+
+[M030] Entrevistador
+Got it, we can focus on customer feedback integration and staff performance tracking. For customer feedback, would you prefer the system to automatically request feedback after appointments and compile reports for review? And regarding staff performance, are there specific metrics or information that would be most useful for you to track?
+
+[M031] Participante
+no
+
+[M032] Entrevistador
+No problem! If you have other specific requirements or any additional thoughts on what you’d like to achieve with this new system, feel free to share. Otherwise, we can summarize what we've discussed so far to ensure it aligns with your vision.
+
+[M033] Participante
+ok
+
+[M034] Entrevistador
+Here's a quick summary of what we've discussed:
+
+1. **Customer Flow Prediction**: A system that predicts customer walk-ins and appointments while considering influences like the university's schedule.
+
+2. **Automated Booking System**: To handle online bookings, send confirmations and reminders, and integrate with Fast Accounts for easier bookkeeping.
+
+3. **Data-Driven Efficiency**: Utilize booking data to improve business efficiency by tracking customer demands and optimizing staff scheduling.
+
+4. **Automatic Staff Scheduling**: Based on predicted customer demands, with notifications for staff shifts.
+
+5. **Feedback Integration and Staff Tracking**: Although specifics were declined, there is an interest in enhancing operational efficiency and staff management.
+
+Is there anything significant missing or anything else you'd like to elaborate on?
+
+[M035] Participante
+so does the system Offer a booking system for clients to make appointments Keep track of her/his business records (receipts, expenses, wages, GST, etc.) Keep track of supplies and notify her/him when supplies are running out and should be ordered Provide data in form of reports to run the business more efficiently
+
+[M036] Entrevistador
+Yes, based on the requirements we've discussed, the system should offer the following capabilities:
+
+1. **Booking System for Clients**: Allow clients to seamlessly make appointments online, with automated confirmations and reminders.
+
+2. **Business Record Management**: Integrate with Fast Accounts to keep track of business records such as receipts, expenses, wages, and GST.
+
+3. **Inventory Management**: Track supplies and provide notifications when they are running low and need to be reordered.
+
+4. **Data Reports for Business Efficiency**: Provide detailed reports and analytics to help you run the business more efficiently, potentially including demand forecasting and staff scheduling recommendations.
+
+Does this align with your needs, or are there any additional features you'd like to include or modify?
+
+[M037] Participante
+ok thats all i need
+
+[M038] Entrevistador
+Perfect! With these requirements in mind, you'll have a solid foundation for developing a system that enhances your salon's operations. If you have any further questions or need additional support as you move forward, feel free to reach out. Best of luck with implementing your new system!

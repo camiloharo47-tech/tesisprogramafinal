@@ -1,0 +1,718 @@
+3.2 Requisitos funcionales
+Los RF se organizan mediante una ficha adaptada de identificación, comportamiento y criterios de aceptación. La estructura del documento permanece basada en IEEE 830-1998; la ficha no es una plantilla literal ni una declaración de cumplimiento de ISO/IEC/IEEE 29148. Los campos sin evidencia quedan pendientes de aclaración y los detalles se reproducen literalmente de la entrevista.
+RF-001
+Nombre: Comprender el contexto y los objetivos de tu negocio
+Origen: Entrevista 4
+Enunciado: El sistema deberá Comprender el contexto y los objetivos de tu negocio.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Comprender el contexto y los objetivos de tu negocio
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-002
+Nombre: profundizar en los detalles del proyecto que tienes en mente
+Origen: Entrevista 4
+Enunciado: El sistema deberá profundizar en los detalles del proyecto que tienes en mente.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	profundizar en los detalles del proyecto que tienes en mente
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-003
+Nombre: identificar a las principales partes interesadas y sus funciones
+Origen: Entrevista 4
+Enunciado: El sistema deberá identificar a las principales partes interesadas y sus funciones.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	identificar a las principales partes interesadas y sus funciones
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-004
+Nombre: recopilar requisitos funcionales y no funcionales detallados
+Origen: Entrevista 4
+Enunciado: recopilar requisitos funcionales y no funcionales detallados
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	recopilar requisitos funcionales y no funcionales detallados
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-005
+Nombre: explorar los sistemas o procesos existentes relacionados con el proyecto
+Origen: Entrevista 4
+Enunciado: El sistema deberá explorar los sistemas o procesos existentes relacionados con el proyecto.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	explorar los sistemas o procesos existentes relacionados con el proyecto
+Comportamiento principal:
+•	explorar los sistemas o procesos existentes relacionados con el proyecto
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-006
+Nombre: conocer los plazos y las restricciones presupuestarias
+Origen: Entrevista 4
+Enunciado: El sistema deberá conocer los plazos y las restricciones presupuestarias.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	conocer los plazos y las restricciones presupuestarias
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-007
+Nombre: analizar los riesgos, desafíos y criterios de éxito
+Origen: Entrevista 4
+Enunciado: El sistema deberá analizar los riesgos, desafíos y criterios de éxito.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Contamos con dos empleados, ocho trabaja en tiempo completo y cuatro a tiempo parcial, ofrecemos una variedad de servicios, como cortes de cabello, coloración, lavado y secado de cabello, cortes de estilo, manicura y tratamientos faciales.
+Comportamiento principal:
+•	analizar los riesgos, desafíos y criterios de éxito.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-008
+Nombre: limitar el número de citas simultáneas según la cantidad de empleados disponibles
+Origen: Entrevista 4
+Enunciado: El sistema deberá limitar el número de citas simultáneas según la cantidad de empleados disponibles.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+•	En cuanto al sistema de reservas, respecto a la pregunta sobre los horarios de mayor demanda y las restricciones en la cantidad de citas simultáneas, el número de citas debería estar limitado por la cantidad de empleados disponibles.
+Datos de entrada y validaciones:
+•	En cuanto al sistema de reservas, respecto a la pregunta sobre los horarios de mayor demanda y las restricciones en la cantidad de citas simultáneas, el número de citas debería estar limitado por la cantidad de empleados disponibles.
+Comportamiento principal:
+•	En cuanto al sistema de reservas, respecto a la pregunta sobre los horarios de mayor demanda y las restricciones en la cantidad de citas simultáneas, el número de citas debería estar limitado por la cantidad de empleados disponibles.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+•	Respecto a las cancelaciones y reprogramaciones, si deberían poder realizarse en línea, además, si los clientes están en una lista de espera, deberían recibir una notificación cuando una cita quede disponible debido a una cancelación.
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+•	RF-008-CA-01: En cuanto al sistema de reservas, respecto a la pregunta sobre los horarios de mayor demanda y las restricciones en la cantidad de citas simultáneas, el número de citas debería estar limitado por la cantidad de empleados disponibles.
+RF-009
+Nombre: llevar un registro de los comprobantes de ingresos
+Origen: Entrevista 4
+Enunciado: El sistema deberá llevar un registro de los comprobantes de ingresos
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	El sistema debería llevar un registro de los comprobantes de ingresos, los gastos, los salarios y el impuesto sobre bienes y servicios.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-010
+Nombre: llevar un registro de los gastos
+Origen: Entrevista 4
+Enunciado: El sistema deberá llevar un registro de los gastos
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	El sistema debería llevar un registro de los comprobantes de ingresos, los gastos, los salarios y el impuesto sobre bienes y servicios.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-011
+Nombre: llevar un registro de los salarios
+Origen: Entrevista 4
+Enunciado: El sistema deberá llevar un registro de los salarios
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	El sistema debería llevar un registro de los comprobantes de ingresos, los gastos, los salarios y el impuesto sobre bienes y servicios.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-012
+Nombre: llevar un registro del impuesto sobre bienes y servicios
+Origen: Entrevista 4
+Enunciado: El sistema deberá llevar un registro del impuesto sobre bienes y servicios
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	El sistema debería llevar un registro de los comprobantes de ingresos, los gastos, los salarios y el impuesto sobre bienes y servicios.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-013
+Nombre: notificar a la persona cuando se estime que los suministros se agotarán durante las próximas dos semanas
+Origen: Entrevista 4
+Enunciado: El sistema deberá notificar a la persona cuando se estime que los suministros se agotarán durante las próximas dos semanas.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Respecto a la gestión de suministros, debería recibir una notificación cuando se estime que los suministros se agotarán durante las próximas dos semanas.
+•	Si las existencias son críticamente bajas, debería enviarse una alerta de emergencia a mi correo electrónico.
+•	Mediante el ingreso manual de información, la sincronización con los horarios del personal u otro método.
+Reglas de negocio:
+•	Respecto a la gestión de suministros, debería recibir una notificación cuando se estime que los suministros se agotarán durante las próximas dos semanas.
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+•	RF-013-CA-01: Respecto a la gestión de suministros, debería recibir una notificación cuando se estime que los suministros se agotarán durante las próximas dos semanas.
+RF-014
+Nombre: existir un empleado designado o varios miembros del personal necesitarán acceso a ella
+Origen: Entrevista 4
+Enunciado: El sistema deberá existir un empleado designado o varios miembros del personal necesitarán acceso a ella.
+Actor: datos
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Respecto a las preferencias de notificación para la gestión de suministros, preferiría recibir notificaciones por correo electrónico, mensajes de texto o ambos.
+•	Existe algún formato o plantilla específica que te gustaría utilizar para estas notificaciones.
+•	Respecto a la disponibilidad del personal, yo misma ingresaré manualmente la información sobre los horarios de los empleados.
+•	Respecto a las notificaciones de suministros, ya respondía anteriormente que prefiero recibirlas por correo electrónico.
+Comportamiento principal:
+•	Respecto a la disponibilidad del personal, yo misma ingresaré manualmente la información sobre los horarios de los empleados.
+•	Los datos deberán enviarse mensualmente al contador.
+Reglas de negocio:
+•	Sí, deseo que el sistema impida automáticamente las reservas excesivas durante los horarios de mayor demanda.
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+•	RF-014-CA-01: Sí, deseo que el sistema impida automáticamente las reservas excesivas durante los horarios de mayor demanda.
+•	RF-014-CA-02: Los datos deberán enviarse mensualmente al contador.
+RF-015
+Nombre: incluir notificaciones con el nombre del suministro y una estimación de cuántos días quedan antes de que se agote
+Origen: Entrevista 4
+Enunciado: El sistema deberá incluir notificaciones con el nombre del suministro y una estimación de cuántos días quedan antes de que se agote.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Las notificaciones deberían incluir el nombre del suministro y una estimación de cuántos días quedan antes de que se agote.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-016
+Nombre: gestionar los comprobantes de ingresos, los gastos, los salarios y los registros del impuesto sobre bienes y servicios
+Origen: Entrevista 4
+Enunciado: El sistema deberá gestionar los comprobantes de ingresos, los gastos, los salarios y los registros del impuesto sobre bienes y servicios.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	El sistema deberá gestionar los comprobantes de ingresos, los gastos, los salarios y los registros del impuesto sobre bienes y servicios.
+•	Respecto a la gestión de suministros, las notificaciones sobre existencias bajas se enviar por correo electrónico.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-017
+Nombre: incluir el nombre del suministro en las notificaciones
+Origen: Entrevista 4
+Enunciado: El sistema deberá incluir el nombre del suministro en las notificaciones.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Estas notificaciones deberán incluir el nombre del suministro y una estimación de cuántos días durarán las existencias disponibles.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-018
+Nombre: incluir una estimación de cuántos días durarán las existencias disponibles en las notificaciones
+Origen: Entrevista 4
+Enunciado: El sistema deberá incluir una estimación de cuántos días durarán las existencias disponibles en las notificaciones.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Estas notificaciones deberán incluir el nombre del suministro y una estimación de cuántos días durarán las existencias disponibles.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-019
+Nombre: tener un diseño limpio
+Origen: Entrevista 4
+Enunciado: El sistema deberá tener un diseño limpio
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	En cuanto a la interfaz, debería tener un diseño limpio
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-020
+Nombre: ser fácil de utilizar para los clientes
+Origen: Entrevista 4
+Enunciado: El sistema deberá ser fácil de utilizar para los clientes.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	ser fácil de utilizar para los clientes.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-021
+Nombre: responder rápidamente
+Origen: Entrevista 4
+Enunciado: El sistema deberá responder rápidamente
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Respecto al rendimiento, el sistema deberá responder rápidamente
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-022
+Nombre: contar con tiempos de carga reducidos
+Origen: Entrevista 4
+Enunciado: El sistema deberá contar con tiempos de carga reducidos.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	contar con tiempos de carga reducidos
+Comportamiento principal:
+•	contar con tiempos de carga reducidos
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-023
+Nombre: proporcionar actualizaciones en tiempo real, especialmente para las reservas y las notificaciones
+Origen: Entrevista 4
+Enunciado: El sistema deberá proporcionar actualizaciones en tiempo real, especialmente para las reservas y las notificaciones.
+Actor: Pendiente de aclaración
+Prioridad: Esencial
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	En cuanto a la interacción del usuario y la interfaz, diseñaremos una interfaz limpia y fácil de utilizar inspirada en buenas prácticas de diseño, como las utilizadas por Booking.com.
+Comportamiento principal:
+•	proporcionar actualizaciones en tiempo real, especialmente para las reservas y las notificaciones.
+•	Respecto al cumplimiento normativo, dependiendo de tu ubicación, será fundamental cumplir con el reglamento general de protección de datos conocido como GDPR.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-024
+Nombre: Proporciona información mediante informes que permitan optimizar el rendimiento del negocio
+Origen: Entrevista 4
+Enunciado: Proporciona información mediante informes que permitan optimizar el rendimiento del negocio.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Respecto a las funcionalidades adicionales, por favor, proporciona información mediante informes que permitan optimizar el rendimiento del negocio.
+Comportamiento principal:
+•	Respecto a las funcionalidades adicionales, por favor, proporciona información mediante informes que permitan optimizar el rendimiento del negocio.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-025
+Nombre: permitir a los clientes reservar citas en línea
+Origen: Entrevista 4
+Enunciado: El sistema deberá permitir a los clientes reservar citas en línea.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Los datos serán enviados mensualmente al contador.
+Comportamiento principal:
+•	En primer lugar, el sistema de reservas permitirá a los clientes reservar citas en línea y contará con una vista de calendario para que el personal gestione sus horarios.
+•	En segundo lugar, la gestión de los registros del negocio incluirá una integración con Confas Aconteís para llevar un seguimiento de los comprobantes de ingresos, los gastos, los salarios y el impuesto sobre bienes y servicios.
+•	Nosotros seleccionaremos las tecnologías específicas.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+•	Las cancelaciones y reprogramaciones podrán gestionarse en línea.
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+•	RF-025-CA-01: Los datos serán enviados mensualmente al contador.
+RF-026
+Nombre: contar con una vista de calendario para que el personal gestione sus horarios
+Origen: Entrevista 4
+Enunciado: El sistema deberá contar con una vista de calendario para que el personal gestione sus horarios.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	En primer lugar, el sistema de reservas permitirá a los clientes reservar citas en línea y contará con una vista de calendario para que el personal gestione sus horarios.
+•	En segundo lugar, la gestión de los registros del negocio incluirá una integración con Confas Aconteís para llevar un seguimiento de los comprobantes de ingresos, los gastos, los salarios y el impuesto sobre bienes y servicios.
+•	Los datos serán enviados mensualmente al contador.
+•	En tercer lugar, la gestión de suministros proporcionará una revisión semanal cada lunes, junto con alertas por correo electrónico, cuando se estime que las existencias durarán aproximadamente dos semanas.
+Comportamiento principal:
+•	En primer lugar, el sistema de reservas permitirá a los clientes reservar citas en línea y contará con una vista de calendario para que el personal gestione sus horarios.
+•	En segundo lugar, la gestión de los registros del negocio incluirá una integración con Confas Aconteís para llevar un seguimiento de los comprobantes de ingresos, los gastos, los salarios y el impuesto sobre bienes y servicios.
+•	Los datos serán enviados mensualmente al contador.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+•	Las cancelaciones y reprogramaciones podrán gestionarse en línea.
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+•	RF-026-CA-01: Además, los clientes que estén en la lista de espera recibirán notificaciones cuando haya citas disponibles.
+RF-027
+Nombre: garantizar que esté conforme con cada diseño importante antes de continuar
+Origen: Entrevista 4
+Enunciado: El sistema deberá garantizar que esté conforme con cada diseño importante antes de continuar.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+•	Estas revisiones podrán organizarse según los sitos del proyecto, garantizando que estés conforme con con cada diseño importante antes de continuar.
+Datos de entrada y validaciones:
+•	Estas revisiones podrán organizarse según los sitos del proyecto, garantizando que estés conforme con con cada diseño importante antes de continuar.
+Comportamiento principal:
+•	También recibirás actualizaciones periódicas por correo electrónico o mediante una herramienta de gestión de proyectos como Trello o Asana para mantenerte informada sobre el progreso diario o semanal.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-028
+Nombre: comenzar a inviar las actualizaciones
+Origen: Entrevista 4
+Enunciado: El sistema deberá comenzar a inviar las actualizaciones.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	comenzar a inviar las actualizaciones.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-029
+Nombre: permitir al usuario pagar un máximo de 20 mil dólares estadounidenses
+Origen: Entrevista 4
+Enunciado: El sistema deberá permitir al usuario pagar un máximo de 20 mil dólares estadounidenses.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Me gustaría pagar un máximo de 20 mil dólares estadounidenses.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+•	A continuación, te presento una distribución revisada de visada de los costos y el plan de pagos para ajustarnos a tus restricciones presupuestarias.
+Criterios de aceptación:
+Pendiente de aclaración
+RF-030
+Nombre: programar la reunión inicial
+Origen: Entrevista 4
+Enunciado: programar la reunión inicial
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+Pendiente de aclaración
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-031
+Nombre: continuar con este presupuesto y plan de pagos revisados
+Origen: Entrevista 4
+Enunciado: continuar con este presupuesto y plan de pagos revisados
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Te gustaría continuar con este presupuesto y plan de pagos revisados.
+Comportamiento principal:
+Pendiente de aclaración
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-032
+Nombre: programar una reunión inicial detallada para finalizar el plan del proyecto
+Origen: Entrevista 4
+Enunciado: programar una reunión inicial detallada para finalizar el plan del proyecto
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+Pendiente de aclaración
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-033
+Nombre: establecer los plazos
+Origen: Entrevista 4
+Enunciado: El sistema deberá establecer los plazos.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	establecer los plazos
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-034
+Nombre: analizar cualquier detalle pendiente
+Origen: Entrevista 4
+Enunciado: El sistema deberá analizar cualquier detalle pendiente.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	analizar cualquier detalle pendiente.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-035
+Nombre: Podremos continuar una vez que el depósito haya sido procesado
+Origen: Entrevista 4
+Enunciado: Podremos continuar una vez que el depósito haya sido procesado.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+Pendiente de aclaración
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración

@@ -1,0 +1,113 @@
+[M001] Participante
+Hello
+
+[M002] Entrevistador
+Hi there! Thank you for joining me today. I'm here to help you determine the requirements for your project or business. Could you start by telling me a little bit about your business and what project or idea you are currently focused on?
+
+[M003] Participante
+Guten Tag, ja genau das ist richtig. Cool Ski Resorts ist eine Kette von drei Skigebieten, die sich in verschiedenen Bergen der USA befinden. Die Skigebiete dieses Unternehmens bieten Dienstleistungen für ihre Kunden an, die für einen Skiurlaub in die Berge kommen.
+
+[M004] Entrevistador
+Danke für die Einführung in Ihr Unternehmen. Klingt nach einem spannenden Bereich! Welche Art von Dienstleistungen bieten Sie derzeit in Ihren Skigebieten an, und gibt es spezielle Angebote oder Merkmale, die Sie hervorheben möchten?
+
+[M005] Participante
+Wir bieten ein Resort Hotels, Ski-Ausleihe und Ski-Trainigings an
+
+[M006] Entrevistador
+Wunderbar! Das klingt nach einem umfassenden Serviceangebot für Ihre Gäste. Was ist das Hauptziel Ihres aktuellen Projekts, und gibt es bestimmte Anforderungen oder Veränderungen, die Sie sich für Ihre Resorts wünschen?
+
+[M007] Participante
+Hauptziel meines Projektes ist Kunden einen möglichst angenehmen und reibungslosen Aufenthalt auf unseren Resorts zu bieten. Ich würde mir gerne mehr sichtbarkeit für mein unternehemn wünschen. ich bin der Meinung ich könnte noch mehr kunden erreichen
+
+[M008] Entrevistador
+Das klingt nach einem sehr wichtigen und erfüllbaren Ziel. Um mehr Sichtbarkeit für Ihr Unternehmen zu erreichen, gibt es bestimmte Marketingstrategien oder Plattformen, die Sie ins Auge gefasst haben? Oder überlegen Sie, in neue Technologien oder Systeme zu investieren, um den Aufenthalt Ihrer Gäste zu verbessern?
+
+[M009] Participante
+Ich würde gerne mehr im Berreich Social-Media machen
+
+[M010] Entrevistador
+Eine starke Social-Media-Präsenz kann sicherlich dazu beitragen, mehr Kunden anzuziehen. Haben Sie bereits eine bestehende Social-Media-Strategie oder Plattformen, auf denen Ihr Unternehmen aktiv ist? Und gibt es bestimmte Zielgruppen oder Märkte, die Sie über Social Media erreichen möchten?
+
+[M011] Participante
+Nein wird sind momentan noch nicht sehr modern unterwegs und haben wenig erfahrung in social media
+
+[M012] Entrevistador
+Kein Problem, wir können von Grund auf starten. Gibt es bestimmte Social-Media-Plattformen, die Sie in Betracht ziehen möchten, wie Instagram, Facebook oder vielleicht TikTok? Und welche Art von Inhalten stellen Sie sich für Ihre Skigebiete vor, um potenzielle Kunden anzusprechen? Zum Beispiel: Videos, Fotos, Geschichten von Besuchern oder etwas anderes?
+
+[M013] Participante
+Ja kann ich mir gut vorstellen+
+
+[M014] Entrevistador
+Super, das klingt nach einem guten Ansatz! Möchten Sie für den Beginn externe Unterstützung in Betracht ziehen, wie etwa eine Social-Media-Agentur, oder planen Sie, ein internes Team dafür aufzubauen? Gibt es ein festgelegtes Budget oder Ressourcen, die Sie für diese Initiative bereitstellen können?
+
+[M015] Participante
+Gerne über eine Social-Meida Agentur, welche aber unser Personal auch schult
+
+[M016] Entrevistador
+Das klingt nach einem sinnvollen Ansatz, um sowohl Expertise zu nutzen als auch langfristig ein kompetentes internes Team aufzubauen. Welche Schlüsselqualifikationen oder Fähigkeiten erwarten Sie von der Agentur oder den Schulungen, und gibt es einen bestimmten Zeitrahmen, in dem Sie diese Implementierung und Schulung umsetzen möchten?
+
+[M017] Participante
+Dieses Jahr noch
+
+[M018] Entrevistador
+Prima, einen zeitnahen Plan zu haben, kann die Umsetzung erheblich erleichtern. Haben Sie schon Vorstellungen oder Anforderungen bezüglich des Umfangs der Schulung? Beispielsweise, ob sie spezifische Plattformtechniken, Content-Erstellung, Community-Management oder Analysen abdecken sollte?
+
+[M019] Participante
+Ne noch nicht
+
+[M020] Entrevistador
+Kein Problem, das können wir im Laufe des Prozesses konkretisieren. Um weiter an der Klarheit Ihrer Anforderungen zu arbeiten: Gibt es bestimmte Kriterien, nach denen Sie die passende Social-Media-Agentur aussuchen möchten? Vielleicht Referenzen in derselben Branche oder eine bestimmte Größe der Agentur?
+
+[M021] Participante
+Größe ist egal, fachwissen ist uns wichtig
+
+[M022] Entrevistador
+Das ist verständlich, Fachwissen ist entscheidend für den Erfolg Ihrer Strategie. Möchten Sie die Agentur auch in Bezug auf ihre Erfahrung in der Tourismus- oder Resort-Branche einschätzen? Oder sind Ihnen innovative Ansätze und frische Ideen wichtiger?
+
+[M023] Participante
+Innovation klingt immer gut. Ich würde gerne noch ansprechen, dass wir grundlegend auch unser Buchungs-und Verwaltungssystem umstrukturieren möchten. Wir möchten komplette digitalisieren + eine zentrale datenbank
+
+[M024] Entrevistador
+Das ist ein großer, aber wichtiger Schritt zur Verbesserung der Betriebsabläufe und Kundenerlebnisse. Haben Sie bereits spezifische Funktionen oder Merkmale im Kopf, die das neue Buchungs- und Verwaltungssystem umfassen sollte? Beispielsweise, ob es Integration mit bestehenden Systemen, mobile Zugänglichkeit für Gäste oder bestimmte Berichterstattungsfunktionen bieten sollte?
+
+[M025] Participante
+Ja ich möchte Online Reservierungen und Zahluingen ermöglichen sowie eine digitale verwaltung über alles inventar
+
+[M026] Entrevistador
+Das sind sehr praktische Funktionen, die den Service sowohl für Ihre Kunden als auch für Ihr Personal erleichtern werden. Haben Sie bereits überlegt, ob Sie ein bestehendes System anpassen oder eine komplett neue Lösung implementieren möchten? Und gibt es spezifische Anforderungen in Bezug auf Datensicherheit und Datenschutz, die Ihnen besonders wichtig sind?
+
+[M027] Participante
+komplette neue lösung. Ich möchte nicht mehr mit fax und telefon arbeiteb
+
+[M028] Entrevistador
+Das klingt nach einem logischen und modernen Ansatz! Bei der Einführung einer neuen Lösung ist es wichtig, auch an die Schulung Ihres Personals zu denken. Haben Sie bereits Überlegungen dazu angestellt, wie Sie sicherstellen können, dass Ihr Team den Übergang reibungslos bewältigt? Und gibt es bestimmte Anbieter oder Technologieplattformen, die Sie in Betracht ziehen oder bereits recherchiert haben?
+
+[M029] Participante
+ja Schulung meines personals ist mir wichtig
+
+[M030] Entrevistador
+Das ist eine weise Entscheidung, da gut geschultes Personal den Erfolg eines neuen Systems erheblich beeinflussen kann. Möchten Sie die Schulungen intern durch eigene Trainer durchführen lassen oder planen Sie, externe Schulungsanbieter hinzuzuziehen? Und haben Sie bereits spezielle Erwartungen an den Schulungsprozess, wie z.B. Dauer oder Schulungsmethoden?
+
+[M031] Participante
+extrene Schulungsanbieter#
+
+[M032] Entrevistador
+Perfekt, externe Schulungsanbieter können oft spezialisierte Expertise bieten. Haben Sie schon überlegt, wie Sie die Auswahl des Schulungsanbieters treffen möchten, zum Beispiel durch Empfehlungen, Bewertungen oder Ausschreibungen? Und gibt es eine bevorzugte Art der Schulung, wie Workshops, Online-Kurse oder praktische Vor-Ort-Trainings?
+
+[M033] Participante
+Vor-Ort-Training wäre uns am liebsten
+
+[M034] Entrevistador
+Das ergibt Sinn, besonders wenn es um komplexere Systeme geht, bei denen direkte Interaktion hilfreich ist. Gibt es spezifische Zeitfenster oder Perioden, in denen Sie diese Schulungen einplanen möchten, um den laufenden Betrieb Ihrer Skigebiete nicht zu stören? Und möchten Sie die Schulungen eventuell staffelweise durchführen, um sicherzustellen, dass immer genügend Personal vorhanden ist?
+
+[M035] Participante
+Ja staffelweise klingt gut, als alles auf einmal. Mein Zeit läuft, ich muss mich jetzt von ihnen verabschieden. Danke für das gespräch
+
+[M036] Entrevistador
+Vielen Dank auch von meiner Seite! Es war ein produktives Gespräch, und ich freue mich, dass wir einige wichtige Punkte klären konnten. Wenn Sie in der Zukunft weitere Unterstützung bei Ihrem Projekt benötigen, stehe ich Ihnen gerne zur Verfügung. Viel Erfolg bei der Umsetzung Ihrer Pläne! Auf Wiedersehen!
+
+[M037] Participante
+Auf Wiedersehen!
+
+[M038] Entrevistador
+Auf Wiedersehen! Alles Gute für Ihr Projekt!

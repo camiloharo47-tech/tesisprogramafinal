@@ -1,0 +1,137 @@
+REFERENCIA POR ENTREVISTA — PENDIENTE DE VALIDACIÓN HUMANA
+
+Extraída de salon/requisitos_funcionales.txt, sin modificar sus enunciados,
+clasificaciones ni citas. Esta referencia fue preparada con ayuda de IA;
+no constituye todavía un documento elaborado o validado manualmente.
+
+RESPALDADO: incluir el alcance confirmado tras revisar la evidencia.
+PARCIAL: considerar solo el enunciado limitado a lo expresado.
+NO IDENTIFICADO: se conserva para trazabilidad; NO es un RF esperado.
+ADICIONALES: revisar y considerar las funciones respaldadas por el diálogo.
+Las citas se mantienen en su idioma original. No se han traducido aquí.
+Las rutas JSON y Excel parten de la carpeta entrevistas del proyecto.
+
+========================================================================
+SALON-05
+========================================================================
+Entrevista limpia: entrevistas/SALON-05.txt
+JSON de origen: interviews_json/55e47141-6c67-4f76-a5fc-0593b1d04d44.json
+Excel correspondiente: interviews_categorized_rq3/55e47141-6c67-4f76-a5fc-0593b1d04d44.xlsx
+Fuente de las citas: messages[position].message_text del JSON.
+El Excel clasifica preguntas; no se utilizó como catálogo de RF.
+
+Observaciones de la entrevista:
+  - Los recordatorios y pagos integrados se describen como funciones opcionales; evaluar por separado del alcance obligatorio.
+
+SALON-05-R1 | Salon-R1 | RESPALDADO
+  El sistema deberá permitir a los clientes reservar citas.
+    Evidencia M009 (Participante):
+      Queremos mejorar:
+      El proceso de reserva de citas,
+      el seguimiento de los registros del negocio, como los comprobantes de ingresos, los salarios, los gastos, el impuesto sobre bienes y servicios...
+      el seguimiento de los suministros y cuándo realizar nuevos pedidos de suministros.
+      Además, nos gustaría contar con informes para administrar el negocio de manera más eficiente.
+    Evidencia M021 (Participante):
+      Queremos realizar un seguimiento de los horarios de mayor demanda y programar citas para determinados servicios especiales únicamente en los días en que esté disponible algún empleado capacitado para realizar dichos servicios. Todo lo demás es opcional.
+
+SALON-05-R2 | Salon-R2 | RESPALDADO
+  El sistema deberá disponer de una agenda digital para registrar las citas y la demanda de los clientes.
+    Evidencia M017 (Participante):
+      Tenemos 8 empleados a tiempo completo y 4 a tiempo parcial. Queremos facilitar la planificación de los horarios y la asignación de turnos del personal. Mediante una agenda digital, esperamos conocer con anticipación cuáles serán los días de mayor demanda para contar con suficiente personal.
+
+SALON-05-R3 | Salon-R3 | RESPALDADO
+  El sistema deberá permitir enviar por correo electrónico los registros preparados al contador.
+    Evidencia M025 (Participante):
+      Simplemente nos gustaría obtener información valiosa que nos ayude a administrar mejor el negocio. Toda la información que deba entregarse al contador debería poder enviarse fácilmente por correo electrónico.
+
+SALON-05-R4 | Salon-R4 | RESPALDADO
+  El sistema de reservas deberá recopilar datos para el análisis del negocio y presentarlos en informes.
+    Evidencia M036 (Entrevistador):
+      ¡Por supuesto! A continuación, presento algunas ideas de informes que podrían ser útiles para administrar su salón de belleza de manera más eficiente:
+
+      1. **Informes de ventas**:
+         - Resúmenes de ventas diarias, semanales y mensuales.
+         - Ingresos por tipo de servicio (por ejemplo, cortes de cabello, coloración y tratamientos especiales).
+
+      2. **Informes de citas**:
+         - Número de citas por día, semana o mes.
+         - Tasas de inasistencia y cancelación de citas.
+         - Horarios de mayor demanda de reservas.
+
+      3. **Informes de rendimiento de los empleados**:
+         - Servicios realizados por cada empleado.
+         - Ventas y propinas obtenidas por cada empleado.
+         - Calificaciones otorgadas por los clientes a los empleados.
+
+      4. **Informes financieros**:
+         - Estados de pérdidas y ganancias.
+         - Seguimiento de gastos (por ejemplo, salarios, suministros y servicios básicos).
+         - Resumen de impuestos (impuesto sobre bienes y servicios, impuesto sobre la renta).
+
+      5. **Informes de inventario**:
+         - Niveles actuales de existencias.
+         - Tasas de consumo de los suministros.
+         - Próximas necesidades de suministros y planificación de nuevos pedidos.
+
+      6. **Informes de clientes**:
+         - Clientes más frecuentes.
+         - Preferencias de los clientes e historial de servicios.
+         - Recordatorios de cumpleaños y ocasiones especiales.
+
+      ¿Estos tipos de informes satisfacen sus necesidades o tienen alguna sugerencia o preferencia adicional?
+    Evidencia M037 (Participante):
+      Eso está bien.
+
+SALON-05-R5 | Salon-R5 | RESPALDADO
+  El sistema deberá controlar las existencias de suministros y notificar cuando se estén agotando.
+    Evidencia M029 (Participante):
+      Queremos realizar un seguimiento de los suministros y recibir notificaciones cuando estén por agotarse y sea necesario realizar nuevos pedidos.
+    Evidencia M032 (Entrevistador):
+      ¡Por supuesto! Basándome en las prácticas habituales y la facilidad de uso, recomendaría dos opciones para las notificaciones:
+
+      1. **Alertas dentro de la aplicación**: Estas pueden proporcionar notificaciones inmediatas mientras están utilizando activamente el sistema.
+      2. **Notificaciones por correo electrónico**: Esto les permite recibir alertas incluso cuando no están utilizando activamente el sistema, lo cual puede ser especialmente útil cuando se encuentren fuera.
+
+      ¿Preferirían utilizar una de estas opciones o les gustaría utilizar ambos métodos de notificación?
+    Evidencia M033 (Participante):
+      Ambos métodos.
+
+SALON-05-R6 | Salon-R6 | RESPALDADO
+  El sistema deberá gestionar los horarios y turnos del personal mediante una función integrada en la agenda digital.
+    Evidencia M013 (Participante):
+      Sí, la planificación de los horarios de los empleados debería incluirse con una prioridad alta, ya que necesitamos mucho tiempo para realizar esta actividad manualmente. Las otras dos funcionalidades son buenas, pero son opcionales.
+    Evidencia M017 (Participante):
+      Tenemos 8 empleados a tiempo completo y 4 a tiempo parcial. Queremos facilitar la planificación de los horarios y la asignación de turnos del personal. Mediante una agenda digital, esperamos conocer con anticipación cuáles serán los días de mayor demanda para contar con suficiente personal.
+
+SALON-05-R7 | Salon-R7 | RESPALDADO
+  El sistema contable deberá registrar recibos, gastos, salarios, GST y otros movimientos contables.
+    Evidencia M009 (Participante):
+      Queremos mejorar:
+      El proceso de reserva de citas,
+      el seguimiento de los registros del negocio, como los comprobantes de ingresos, los salarios, los gastos, el impuesto sobre bienes y servicios...
+      el seguimiento de los suministros y cuándo realizar nuevos pedidos de suministros.
+      Además, nos gustaría contar con informes para administrar el negocio de manera más eficiente.
+
+SALON-05-R8 | Salon-R8 | NO IDENTIFICADO
+  No se incluye como requisito esperado de esta entrevista.
+
+FUNCIONES ADICIONALES CON EVIDENCIA
+
+SALON-05-A01 | Adicional al catálogo
+  Permitir reservar servicios especiales únicamente cuando haya personal cualificado disponible.
+    Evidencia M021 (Participante):
+      Queremos realizar un seguimiento de los horarios de mayor demanda y programar citas para determinados servicios especiales únicamente en los días en que esté disponible algún empleado capacitado para realizar dichos servicios. Todo lo demás es opcional.
+
+SALON-05-A02 | Adicional al catálogo
+  Como función opcional, enviar recordatorios de citas por correo electrónico.
+    Evidencia M013 (Participante):
+      Sí, la planificación de los horarios de los empleados debería incluirse con una prioridad alta, ya que necesitamos mucho tiempo para realizar esta actividad manualmente. Las otras dos funcionalidades son buenas, pero son opcionales.
+    Evidencia M039 (Participante):
+      Los clientes deberían recibir recordatorios por correo electrónico. Los pagos deberían poder realizarse mediante tarjeta, dispositivos móviles y efectivo.
+
+SALON-05-A03 | Adicional al catálogo
+  Como función opcional, admitir pagos con tarjeta, móvil y efectivo.
+    Evidencia M013 (Participante):
+      Sí, la planificación de los horarios de los empleados debería incluirse con una prioridad alta, ya que necesitamos mucho tiempo para realizar esta actividad manualmente. Las otras dos funcionalidades son buenas, pero son opcionales.
+    Evidencia M039 (Participante):
+      Los clientes deberían recibir recordatorios por correo electrónico. Los pagos deberían poder realizarse mediante tarjeta, dispositivos móviles y efectivo.

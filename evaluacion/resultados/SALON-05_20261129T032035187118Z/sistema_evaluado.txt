@@ -1,0 +1,1087 @@
+Los RF se organizan mediante una ficha adaptada de identificación, comportamiento y criterios de aceptación. La estructura del documento permanece basada en IEEE 830-1998; la ficha no es una plantilla literal ni una declaración de cumplimiento de ISO/IEC/IEEE 29148. Los campos sin evidencia quedan pendientes de aclaración y los detalles se reproducen literalmente de la entrevista.
+RF-001
+Nombre: controlar los suministros
+Origen: Entrevista 5
+Enunciado: El sistema deberá controlar los suministros
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	También queremos controlar los suministros
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-002
+Nombre: saber cuando debemos realizar nuevos pedidos
+Origen: Entrevista 5
+Enunciado: El sistema deberá saber cuando debemos realizar nuevos pedidos.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	saber cuando debemos realizar nuevos pedidos.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-003
+Nombre: administrar el negocio de manera más eficiente
+Origen: Entrevista 5
+Enunciado: El sistema deberá administrar el negocio de manera más eficiente
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Además, nos gustaría contar con informes que permitan administrar el negocio de manera más eficiente.
+Comportamiento principal:
+•	Además, nos gustaría contar con informes que permitan administrar el negocio de manera más eficiente.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-004
+Nombre: realizar un seguimiento de los registros financieros como los comprobantes de ingresos y el impuesto sobre bienes y servicios
+Origen: Entrevista 5
+Enunciado: El sistema deberá realizar un seguimiento de los registros financieros como los comprobantes de ingresos y el impuesto sobre bienes y servicios.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	realizar un seguimiento de los registros financieros como los comprobantes de ingresos y el impuesto sobre bienes y servicios
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-005
+Nombre: gestionar el inventario de suministros
+Origen: Entrevista 5
+Enunciado: El sistema deberá gestionar el inventario de suministros.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	gestionar el inventario de suministros
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-006
+Nombre: generar informes para mejorar la eficiencia del negocio
+Origen: Entrevista 5
+Enunciado: El sistema deberá generar informes para mejorar la eficiencia del negocio.
+Actor: Pendiente de aclaración
+Prioridad: Opcional
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	En tercer lugar, el seguimiento de los registros financieros del negocio incluidos los comprobantes de ingresos, los salarios, los gastos y el impuesto sobrevienes y servicios.
+Comportamiento principal:
+•	generar informes para mejorar la eficiencia del negocio.
+•	Sí, la planificación de los horarios de los empleados debería incluirse con una prioridad alta, ya que actualmente dedicamos mucho tiempo a realizar esta actividad de manera manual, las otras dos funcionalidades son buenas, pero son opcionales.
+•	En tercer lugar, el seguimiento de los registros financieros del negocio incluidos los comprobantes de ingresos, los salarios, los gastos y el impuesto sobrevienes y servicios.
+•	En quinto lugar, la generación de informes para mejorar la eficiencia del negocio.
+Reglas de negocio:
+•	Sí, la planificación de los horarios de los empleados debería incluirse con una prioridad alta, ya que actualmente dedicamos mucho tiempo a realizar esta actividad de manera manual, las otras dos funcionalidades son buenas, pero son opcionales.
+•	En cuarto lugar, el seguimiento de los suministros y la identificación de cuando realizar nuevos pedidos.
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-007
+Nombre: facilitar la planificación de los horarios y la asignación de turnos del personal
+Origen: Entrevista 5
+Enunciado: El sistema deberá facilitar la planificación de los horarios y la asignación de turnos del personal.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Mediante una agenda digital, esperamos conocer con anticipación cuáles serán los días de mayor demanda para contar con suficiente personal.
+Comportamiento principal:
+•	Queremos facilitar la planificación de los horarios y la asignación de turnos del personal.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-008
+Nombre: contar con una agenda digital que facilite la planificación de los horarios
+Origen: Entrevista 5
+Enunciado: El sistema deberá contar con una agenda digital que facilite la planificación de los horarios.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	También desean que el sistema cuente con una agenda digital que facilite la planificación de los horarios.
+Comportamiento principal:
+•	Además, quieren que el sistema permita predecir los días de mayor demanda para garantizar que haya suficiente personal disponible.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-009
+Nombre: realizar un seguimiento de los horarios de mayor demanda
+Origen: Entrevista 5
+Enunciado: El sistema deberá realizar un seguimiento de los horarios de mayor demanda.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Queremos realizar un seguimiento de los horarios de mayor demanda
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-010
+Nombre: programar citas para determinados servicios especiales únicamente en los días en que esté disponible algún empleado capacitado para realizar dichos servicios
+Origen: Entrevista 5
+Enunciado: El sistema deberá programar citas para determinados servicios especiales únicamente en los días en que esté disponible algún empleado capacitado para realizar dichos servicios.
+Actor: Pendiente de aclaración
+Prioridad: Opcional
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	programar citas para determinados servicios especiales únicamente en los días en que esté disponible algún empleado capacitado para realizar dichos servicios.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-011
+Nombre: garantizar que las citas para servicios especiales se programen únicamente cuando haya empleados capacitados disponibles
+Origen: Entrevista 5
+Enunciado: El sistema deberá garantizar que las citas para servicios especiales se programen únicamente cuando haya empleados capacitados disponibles.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+•	También deberá garantizar que las citas para servicios especiales se programen únicamente cuando haya empleados capacitados disponibles.
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	También deberá garantizar que las citas para servicios especiales se programen únicamente cuando haya empleados capacitados disponibles.
+Reglas de negocio:
+•	También deberá garantizar que las citas para servicios especiales se programen únicamente cuando haya empleados capacitados disponibles.
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-012
+Nombre: realizar el seguimiento de los horarios de mayor demanda
+Origen: Entrevista 5
+Enunciado: El sistema deberá realizar el seguimiento de los horarios de mayor demanda
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Tienen alguna preferencia sobre cómo debería realizar el sistema el seguimiento de los horarios de mayor demanda
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-013
+Nombre: gestionar las citas para servicios especiales
+Origen: Entrevista 5
+Enunciado: El sistema deberá gestionar las citas para servicios especiales.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	gestionar las citas para servicios especiales.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-014
+Nombre: registrar un negocio con nombre, correo y teléfono
+Origen: Entrevista 5
+Enunciado: El sistema deberá registrar un negocio con nombre, correo y teléfono.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Podrían proporcionar más detalles sobre lo que desean lograr con el sistema en cuanto a la gestión de los registros del negocio.
+Comportamiento principal:
+•	Podrían proporcionar más detalles sobre lo que desean lograr con el sistema en cuanto a la gestión de los registros del negocio.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-015
+Nombre: enviar información al contador por correo electrónico
+Origen: Entrevista 5
+Enunciado: El sistema deberá enviar información al contador por correo electrónico
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Toda la información que deba entregarse al contador debería poder enviarse fácilmente por correo electrónico.
+Comportamiento principal:
+•	Toda la información que deba entregarse al contador debería poder enviarse fácilmente por correo electrónico.
+•	Para resumir los requisitos relacionados con la gestión de los registros del negocio, el sistema debería facilitar la generación de información valiosa para mejorar las operaciones del negocio.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+•	RF-015-CA-01: Toda la información que deba entregarse al contador debería poder enviarse fácilmente por correo electrónico.
+RF-016
+Nombre: recopilar toda la información financiera necesaria
+Origen: Entrevista 5
+Enunciado: El sistema deberá recopilar toda la información financiera necesaria
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Toda la información financiera necesaria, como los comprobantes de ingresos, los salarios, los gastos y el impuesto sobre bienes y servicios, debería poder recopilarse
+Comportamiento principal:
+•	Toda la información financiera necesaria, como los comprobantes de ingresos, los salarios, los gastos y el impuesto sobre bienes y servicios, debería poder recopilarse
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-017
+Nombre: poder recopilar comprobantes de ingresos
+Origen: Entrevista 5
+Enunciado: El sistema deberá poder recopilar comprobantes de ingresos
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Toda la información financiera necesaria, como los comprobantes de ingresos, los salarios, los gastos y el impuesto sobre bienes y servicios, debería poder recopilarse
+Comportamiento principal:
+•	Toda la información financiera necesaria, como los comprobantes de ingresos, los salarios, los gastos y el impuesto sobre bienes y servicios, debería poder recopilarse
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-018
+Nombre: poder recopilar salarios
+Origen: Entrevista 5
+Enunciado: El sistema deberá poder recopilar salarios
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Toda la información financiera necesaria, como los comprobantes de ingresos, los salarios, los gastos y el impuesto sobre bienes y servicios, debería poder recopilarse
+Comportamiento principal:
+•	Toda la información financiera necesaria, como los comprobantes de ingresos, los salarios, los gastos y el impuesto sobre bienes y servicios, debería poder recopilarse
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-019
+Nombre: poder recopilar gastos
+Origen: Entrevista 5
+Enunciado: El sistema deberá poder recopilar gastos
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Toda la información financiera necesaria, como los comprobantes de ingresos, los salarios, los gastos y el impuesto sobre bienes y servicios, debería poder recopilarse
+Comportamiento principal:
+•	Toda la información financiera necesaria, como los comprobantes de ingresos, los salarios, los gastos y el impuesto sobre bienes y servicios, debería poder recopilarse
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-020
+Nombre: poder recopilar el impuesto sobre bienes y servicios
+Origen: Entrevista 5
+Enunciado: El sistema deberá poder recopilar el impuesto sobre bienes y servicios
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Toda la información financiera necesaria, como los comprobantes de ingresos, los salarios, los gastos y el impuesto sobre bienes y servicios, debería poder recopilarse
+Comportamiento principal:
+•	Toda la información financiera necesaria, como los comprobantes de ingresos, los salarios, los gastos y el impuesto sobre bienes y servicios, debería poder recopilarse
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-021
+Nombre: enviarse fácilmente al contador mediante correo electrónico
+Origen: Entrevista 5
+Enunciado: enviarse fácilmente al contador mediante correo electrónico
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	enviarse fácilmente al contador mediante correo electrónico.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-022
+Nombre: gestionar el inventario de suministros
+Origen: Entrevista 5
+Enunciado: El sistema deberá gestionar el inventario de suministros
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+Pendiente de aclaración
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-023
+Nombre: gestionar el proceso de pedidos
+Origen: Entrevista 5
+Enunciado: El sistema deberá gestionar el proceso de pedidos
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+Pendiente de aclaración
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-024
+Nombre: alertar cuando las existencias sean bajas
+Origen: Entrevista 5
+Enunciado: El sistema deberá alertar cuando las existencias sean bajas
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Por ejemplo, les gustaría que el sistema les alertara cuando las existencias sean bajas o que automatizará el proceso de pedidos.
+Comportamiento principal:
+Pendiente de aclaración
+Reglas de negocio:
+•	Por ejemplo, les gustaría que el sistema les alertara cuando las existencias sean bajas o que automatizará el proceso de pedidos.
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+•	RF-024-CA-01: Por ejemplo, les gustaría que el sistema les alertara cuando las existencias sean bajas o que automatizará el proceso de pedidos.
+RF-025
+Nombre: automatizar el proceso de pedidos
+Origen: Entrevista 5
+Enunciado: El sistema deberá automatizar el proceso de pedidos
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Por ejemplo, les gustaría que el sistema les alertara cuando las existencias sean bajas o que automatizará el proceso de pedidos.
+Comportamiento principal:
+Pendiente de aclaración
+Reglas de negocio:
+•	Por ejemplo, les gustaría que el sistema les alertara cuando las existencias sean bajas o que automatizará el proceso de pedidos.
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+•	RF-025-CA-01: Por ejemplo, les gustaría que el sistema les alertara cuando las existencias sean bajas o que automatizará el proceso de pedidos.
+RF-026
+Nombre: realizar un seguimiento de los suministros
+Origen: Entrevista 5
+Enunciado: El sistema deberá realizar un seguimiento de los suministros
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Queremos realizar un seguimiento de los suministros
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-027
+Nombre: recibir notificaciones cuando estén por agotarse y sean necesarios realizar nuevos pedidos
+Origen: Entrevista 5
+Enunciado: El sistema deberá recibir notificaciones cuando estén por agotarse y sean necesarios realizar nuevos pedidos.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	recibir notificaciones cuando estén por agotarse y sean necesarios realizar nuevos pedidos.
+Comportamiento principal:
+•	recibir notificaciones cuando estén por agotarse y sean necesarios realizar nuevos pedidos.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-028
+Nombre: Enviar notificaciones cuando los suministros estén por agotarse y sean necesarios realizar nuevos pedidos
+Origen: Entrevista 5
+Enunciado: Enviar notificaciones cuando los suministros estén por agotarse y sean necesarios realizar nuevos pedidos.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	También deberá enviar notificaciones cuando los suministros estén por agotarse y sean necesarios realizar nuevos pedidos.
+Comportamiento principal:
+•	También deberá enviar notificaciones cuando los suministros estén por agotarse y sean necesarios realizar nuevos pedidos.
+Reglas de negocio:
+•	También deberá enviar notificaciones cuando los suministros estén por agotarse y sean necesarios realizar nuevos pedidos.
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-029
+Nombre: recibir notificaciones de manera específica
+Origen: Entrevista 5
+Enunciado: El sistema deberá recibir notificaciones de manera específica
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Estas pueden proporcionar notificaciones inmediatas mientras están utilizando activamente el sistema.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-030
+Nombre: Esto les permitiría recibir alertas incluso cuando no estén utilizando el sistema, lo cual puede ser especialmente útil cuando se encuentren fuera del salón
+Origen: Entrevista 5
+Enunciado: Esto les permitiría recibir alertas incluso cuando no estén utilizando el sistema, lo cual puede ser especialmente útil cuando se encuentren fuera del salón.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Esto les permitiría recibir alertas incluso cuando no estén utilizando el sistema, lo cual puede ser especialmente útil cuando se encuentren fuera del salón.
+Reglas de negocio:
+•	Esto les permitiría recibir alertas incluso cuando no estén utilizando el sistema, lo cual puede ser especialmente útil cuando se encuentren fuera del salón.
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-031
+Nombre: realizar un seguimiento de las existencias
+Origen: Entrevista 5
+Enunciado: El sistema deberá realizar un seguimiento de las existencias.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Entonces, respecto a la gestión del inventario de suministros, el sistema deberá realizar un seguimiento de las existencias.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-032
+Nombre: Notificar alertas dentro de la aplicación y correos electrónicos cuando los suministros estén por agotarse y sean necesarios realizar nuevos pedidos
+Origen: Entrevista 5
+Enunciado: Notificar alertas dentro de la aplicación y correos electrónicos cuando los suministros estén por agotarse y sean necesarios realizar nuevos pedidos.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	También deberá notificarles mediante alertas dentro de la aplicación y correos electrónicos cuando los suministros estén por agotarse y sean necesario realizar nuevos pedidos.
+Comportamiento principal:
+•	También deberá notificarles mediante alertas dentro de la aplicación y correos electrónicos cuando los suministros estén por agotarse y sean necesario realizar nuevos pedidos.
+Reglas de negocio:
+•	También deberá notificarles mediante alertas dentro de la aplicación y correos electrónicos cuando los suministros estén por agotarse y sean necesario realizar nuevos pedidos.
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-033
+Nombre: Registrar resñmenes de ventas diarias, semanales y mensuales
+Origen: Entrevista 5
+Enunciado: Registrar resñmenes de ventas diarias, semanales y mensuales
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Estos podrían incluir resúmenes de ventas diarias, semanales y mensuales, así como los ingresos obtenidos por cada tipo de servicio, por ejemplo, cortes de cabello, coloración y tratamientos especiales.
+Comportamiento principal:
+•	Estos podrían incluir resúmenes de ventas diarias, semanales y mensuales, así como los ingresos obtenidos por cada tipo de servicio, por ejemplo, cortes de cabello, coloración y tratamientos especiales.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+•	Estos podrían incluir la cantidad de citas por día, semana o mes, las tasas de inasistencia y cancelación de citas y los horarios de mayor demanda de reservas.
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-034
+Nombre: Mostrar los ingresos obtenidos por cada tipo de servicio
+Origen: Entrevista 5
+Enunciado: Mostrar los ingresos obtenidos por cada tipo de servicio
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Estos podrían incluir resúmenes de ventas diarias, semanales y mensuales, así como los ingresos obtenidos por cada tipo de servicio, por ejemplo, cortes de cabello, coloración y tratamientos especiales.
+Comportamiento principal:
+•	Estos podrían incluir resúmenes de ventas diarias, semanales y mensuales, así como los ingresos obtenidos por cada tipo de servicio, por ejemplo, cortes de cabello, coloración y tratamientos especiales.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+•	Estos podrían incluir la cantidad de citas por día, semana o mes, las tasas de inasistencia y cancelación de citas y los horarios de mayor demanda de reservas.
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-035
+Nombre: Eliminar registros de ventas
+Origen: Entrevista 5
+Enunciado: Eliminar registros de ventas
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Estos podrían incluir resúmenes de ventas diarias, semanales y mensuales, así como los ingresos obtenidos por cada tipo de servicio, por ejemplo, cortes de cabello, coloración y tratamientos especiales.
+Comportamiento principal:
+•	Estos podrían incluir resúmenes de ventas diarias, semanales y mensuales, así como los ingresos obtenidos por cada tipo de servicio, por ejemplo, cortes de cabello, coloración y tratamientos especiales.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+•	Estos podrían incluir la cantidad de citas por día, semana o mes, las tasas de inasistencia y cancelación de citas y los horarios de mayor demanda de reservas.
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-036
+Nombre: enviar recordatorios a los clientes
+Origen: Entrevista 5
+Enunciado: El sistema deberá enviar recordatorios a los clientes
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Respecto a los recordatorios para los clientes, tienen alguna preferencia sobre cómo deberían enviarse, por ejemplo, mediante correo electrónico o mensajes de texto.
+Comportamiento principal:
+•	Respecto a los recordatorios para los clientes, tienen alguna preferencia sobre cómo deberían enviarse, por ejemplo, mediante correo electrónico o mensajes de texto.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+•	Respecto a los recordatorios para los clientes, tienen alguna preferencia sobre cómo deberían enviarse, por ejemplo, mediante correo electrónico o mensajes de texto.
+Criterios de aceptación:
+Pendiente de aclaración
+RF-037
+Nombre: permitir la selección de métodos de pago o servicios específicos
+Origen: Entrevista 5
+Enunciado: El sistema deberá permitir la selección de métodos de pago o servicios específicos
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+Pendiente de aclaración
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-038
+Nombre: enviar recordatorios por correo electrónico a los clientes
+Origen: Entrevista 5
+Enunciado: El sistema deberá enviar recordatorios por correo electrónico a los clientes
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Los clientes deberían recibir recordatorios por correo electrónico.
+Comportamiento principal:
+•	Los clientes deberían recibir recordatorios por correo electrónico.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-039
+Nombre: permitir el pago mediante tarjeta
+Origen: Entrevista 5
+Enunciado: El sistema deberá permitir el pago mediante tarjeta
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Los pagos deberían poder realizarse mediante tarjeta, dispositivos móviles y efectivo.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-040
+Nombre: permitir el pago mediante dispositivos móviles
+Origen: Entrevista 5
+Enunciado: El sistema deberá permitir el pago mediante dispositivos móviles
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Los pagos deberían poder realizarse mediante tarjeta, dispositivos móviles y efectivo.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-041
+Nombre: permitir el pago mediante efectivo
+Origen: Entrevista 5
+Enunciado: El sistema deberá permitir el pago mediante efectivo
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Los pagos deberían poder realizarse mediante tarjeta, dispositivos móviles y efectivo.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-042
+Nombre: aceptar pagos mediante tarjetas de crédito
+Origen: Entrevista 5
+Enunciado: El sistema deberá aceptar pagos mediante tarjetas de crédito
+Actor: sistema integrado de pagos
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	El sistema integrado de pagos deberá aceptar pagos mediante tarjetas de crédito, dispositivos móviles y efectivo.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-043
+Nombre: aceptar pagos mediante dispositivos móviles
+Origen: Entrevista 5
+Enunciado: El sistema deberá aceptar pagos mediante dispositivos móviles
+Actor: sistema integrado de pagos
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	El sistema integrado de pagos deberá aceptar pagos mediante tarjetas de crédito, dispositivos móviles y efectivo.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-044
+Nombre: aceptar pagos mediante efectivo
+Origen: Entrevista 5
+Enunciado: El sistema deberá aceptar pagos mediante efectivo
+Actor: sistema integrado de pagos
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	El sistema integrado de pagos deberá aceptar pagos mediante tarjetas de crédito, dispositivos móviles y efectivo.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-045
+Nombre: gestionar los horarios de 8 empleados a tiempo completo y 4 empleados a tiempo parcial
+Origen: Entrevista 5
+Enunciado: El sistema deberá gestionar los horarios de 8 empleados a tiempo completo y 4 empleados a tiempo parcial.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	El sistema deberá gestionar los horarios de 8 empleados a tiempo completo y 4 empleados a tiempo parcial.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-046
+Nombre: contar con una agenda digital que permita predecir los días de mayor demanda
+Origen: Entrevista 5
+Enunciado: El sistema deberá contar con una agenda digital que permita predecir los días de mayor demanda
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	También deberá contar con una agenda digital que permita predecir los días de mayor demanda
+Comportamiento principal:
+•	También deberá contar con una agenda digital que permita predecir los días de mayor demanda
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-047
+Nombre: realizar un seguimiento de los horarios de mayor demanda
+Origen: Entrevista 5
+Enunciado: El sistema deberá realizar un seguimiento de los horarios de mayor demanda
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	El sistema deberá realizar un seguimiento de los horarios de mayor demanda
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-048
+Nombre: garantizar que los servicios especiales se programen únicamente cuando haya empleados capacitados disponibles
+Origen: Entrevista 5
+Enunciado: El sistema deberá garantizar que los servicios especiales se programen únicamente cuando haya empleados capacitados disponibles.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	garantizar que los servicios especiales se programen únicamente cuando haya empleados capacitados disponibles.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-049
+Nombre: generar información valiosa para mejorar las operaciones del negocio
+Origen: Entrevista 5
+Enunciado: El sistema deberá generar información valiosa para mejorar las operaciones del negocio.
+Actor: datos financieros
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Los datos financieros deberán poder recopilarse y enviarse fácilmente al contador mediante correo electrónico.
+Comportamiento principal:
+•	El sistema deberá generar información valiosa para mejorar las operaciones del negocio.
+•	Los datos financieros deberán poder recopilarse y enviarse fácilmente al contador mediante correo electrónico.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-050
+Nombre: realizar un seguimiento de las existencias de suministros
+Origen: Entrevista 5
+Enunciado: El sistema deberá realizar un seguimiento de las existencias de suministros
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	El sistema deberá realizar un seguimiento de las existencias de suministros
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-051
+Nombre: enviar notificaciones mediante alertas dentro de la aplicación y correos electrónicos cuando los suministros estén por agotarse
+Origen: Entrevista 5
+Enunciado: El sistema deberá enviar notificaciones mediante alertas dentro de la aplicación y correos electrónicos cuando los suministros estén por agotarse.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	enviar notificaciones mediante alertas dentro de la aplicación y correos electrónicos cuando los suministros estén por agotarse.
+Comportamiento principal:
+•	enviar notificaciones mediante alertas dentro de la aplicación y correos electrónicos cuando los suministros estén por agotarse.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-052
+Nombre: generar informes de ventas, informes de citas, informes de rendimiento de los empleados, informes financieros, informes de inventario y informes de clientes
+Origen: Entrevista 5
+Enunciado: El sistema deberá generar informes de ventas, informes de citas, informes de rendimiento de los empleados, informes financieros, informes de inventario y informes de clientes.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	El sistema deberá generar informes de ventas, informes de citas, informes de rendimiento de los empleados, informes financieros, informes de inventario y informes de clientes.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-053
+Nombre: enviar recordatorios de citas a los clientes mediante correo electrónico
+Origen: Entrevista 5
+Enunciado: El sistema deberá enviar recordatorios de citas a los clientes mediante correo electrónico
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	El sistema podrá enviar recordatorios de citas a los clientes mediante correo electrónico
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-054
+Nombre: contar con un sistema integrado de pagos que acepte tarjetas, pagos mediante dispositivos móviles y efectivo
+Origen: Entrevista 5
+Enunciado: El sistema deberá contar con un sistema integrado de pagos que acepte tarjetas, pagos mediante dispositivos móviles y efectivo.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	contar con un sistema integrado de pagos que acepte tarjetas, pagos mediante dispositivos móviles y efectivo.
+Comportamiento principal:
+•	contar con un sistema integrado de pagos que acepte tarjetas, pagos mediante dispositivos móviles y efectivo.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración

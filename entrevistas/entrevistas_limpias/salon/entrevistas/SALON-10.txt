@@ -1,0 +1,83 @@
+[M001] Participante
+Hello
+
+[M002] Entrevistador
+Hello! I'm GPTREI, your requirements elicitation assistant. Today, I'll be gathering detailed information about your project needs to ensure we understand all requirements clearly. Before we begin, are you in line with the scope of this interview, or do your expectations of this interview differ?
+
+[M003] Participante
+Can we talk in German?
+
+[M004] Entrevistador
+Ja, natürlich! Wir können gerne auf Deutsch sprechen. Ich bin hier, um Ihre Anforderungen an das Projekt zu erfassen. Stimmen Ihre Erwartungen mit dem Ziel dieses Interviews überein, oder sehen Sie das anders?
+
+[M005] Participante
+Damit bin ich vollkommen einverstanden.
+
+[M006] Entrevistador
+Das ist wunderbar! Um den Anfang zu machen, könnten Sie sich bitte vorstellen und Ihre Verbindung zu diesem Projekt erläutern?
+
+[M007] Participante
+Gerne. Mein Name in Jim Jones und ich bin der Besitzer des Friseursalons "Jim's Salon". Daher bin ich an dem Projekt sehr interessiert.
+
+[M008] Entrevistador
+Vielen Dank, Jim, für die Vorstellung. Wie würden Sie das Projekt in zwei bis vier Sätzen beschreiben?
+
+[M009] Participante
+Mit dem Projekt möchte ich bisher manuell und analog laufende Prozesse wie die Schichteinteilung, Terminvergabe oder Buchhaltung digitalisieren. Dabei ist es wichtig, dass die Abläufe dadurch effizienter gestaltet werden können.#
+
+[M010] Entrevistador
+Vielen Dank für die Beschreibung. Können Sie mir ein wenig über die aktuellen Systeme oder Vorgehensweisen erzählen, die Sie für die Schichteinteilung, Terminvergabe und Buchhaltung verwenden?
+
+[M011] Participante
+Bisher teile ich für jede Woche einzeln meine Mitarbeiter für ihre Schichten ein und halte dies in einem Kalender fest. Dort werden auch die Termine der Kunden, welche entweder in unserem Laden vorbeikommen oder per Telefon anrufen, vermerkt. Für die Buchhaltung schreibe ich in zwei verschiedenen Bücher, eins für die Einnahmen und eins über die Ausgaben für Arbeitsmaterialien, alle relevanten Zahlen auf.
+
+[M012] Entrevistador
+Danke für die detaillierte Beschreibung. Welche spezifischen Prozesse oder Funktionen möchten Sie durch dieses Projekt verändern oder verbessern, und welche neuen Funktionen erhoffen Sie sich von der Digitalisierung dieser Abläufe?
+
+[M013] Participante
+Ich möchte zum einen die Buchhaltung digitalisieren. Dadurch möchte ich zum einen Zeit sparen und zum anderen die Möglichkeit erhalten, mit meinem Steuerberater digital kommunizieren zu können. Bei der Schichteinteilung hoffe ich, dass durch die neue Software die Zeiten effizienter und mehr nach Kundenbedürfnissen ausgerichtet verteilt werden können.
+
+[M014] Entrevistador
+In Ordnung. Nur um sicherzustellen, dass ich alles richtig verstanden habe: Sie möchten die Buchhaltung digitalisieren, um Zeit zu sparen und die Kommunikation mit Ihrem Steuerberater zu verbessern. Bei der Schichteinteilung hoffen Sie, die Effizienz zu steigern und die Arbeitszeiten besser an die Kundenbedürfnisse anzupassen. Sind das die wichtigsten Funktionen und Änderungen, die Sie sich von diesem Projekt erhoffen? Gibt es noch andere spezifische Features oder Änderungen, die Sie hinzufügen möchten?
+
+[M015] Participante
+Ja genau. Ich möchte durch das digitale Buchungssystem erfahren können, zu welchen Zeiten besonders viel los ist und welche Dienstleistungen wann häufig nachgefragt werden. Auf Basis dieser Daten kann ich die Schichten anschließend leichter einteilen.
+
+[M016] Entrevistador
+Das macht Sinn. Möchten Sie, dass das System automatisch Berichte über die Stoßzeiten und am meisten nachgefragten Dienstleistungen erstellt? Oder soll es Ihnen stattdessen nur die Rohdaten liefern, die Sie dann selbst analysieren können?
+
+[M017] Participante
+Das System soll gerne bereits Berichte erstellen.
+
+[M018] Entrevistador
+Verstanden. Es soll also ein System implementiert werden, das automatisch Berichte über Stoßzeiten und gefragte Dienstleistungen erstellt. Haben Sie bereits bestimmte Prioritäten für diese Funktionen im Kopf, wenn es darum geht, welche zuerst entwickelt werden sollten?
+
+[M019] Participante
+Nein, beide sind gleich wichtig.
+
+[M020] Entrevistador
+In Ordnung, das ist hilfreich zu wissen. Könnten Sie bitte genauer ausführen, wie Sie sich die Funktion zur Erstellung von Berichten vorstellen? Was sollte diese Berichterstattung umfassen oder wie sollte sie Ihnen präsentiert werden?
+
+[M021] Participante
+Es sollte möglichst übersichtlich präsentiert werden, sodass die Zeiten schnell ersichtlich sind.
+
+[M022] Entrevistador
+Könnten Sie sich vorstellen, dass diese Berichte in Form von Diagrammen oder Grafiken dargestellt werden, um die Übersichtlichkeit zu erhöhen? Oder bevorzugen Sie eine andere Darstellungsform, um die Informationen schnell erfassen zu können?
+
+[M023] Participante
+Diagramme und Grafiken sind denke ich am besten. Gibt es sonst noch wichtige Informationen die Sie von mir benötigen?
+
+[M024] Entrevistador
+Wir haben bereits einen guten Überblick über die wichtigsten Funktionen und Anforderungen erhalten. Lassen Sie uns die Prioritäten und Anforderungen noch einmal zusammenfassen: 
+
+1. Digitalisierung und Effizienzsteigerung in der Buchhaltung und Schichteinteilung. 
+2. Erstellung automatisierter Berichte über Stoßzeiten und gefragte Dienstleistungen durch Diagramme und Grafiken. 
+3. Verbesserung der Kommunikation mit dem Steuerberater.
+
+Gibt es noch etwas, das Sie hinzufügen möchten? Ansonsten könnten Sie mir sagen, wer noch wertvolle Einblicke in das Projekt geben könnte oder wessen Bedürfnisse berücksichtigt werden sollten.
+
+[M025] Participante
+Das klingt gut! Vielen Dank!
+
+[M026] Entrevistador
+Gern geschehen! Vielen Dank für Ihre wertvollen Einblicke und Ihre Zeit. Ich werde eine detaillierte Zusammenfassung unserer Diskussion vorbereiten und sie Ihnen zur Überprüfung zukommen lassen. Falls es noch weitere Fragen oder Klarstellungen gibt, stehe ich Ihnen jederzeit zur Verfügung. Ich freue mich darauf, mit Ihnen zusammenzuarbeiten, um Ihre Anforderungen zu erfüllen. Viel Erfolg mit Ihrem Projekt!

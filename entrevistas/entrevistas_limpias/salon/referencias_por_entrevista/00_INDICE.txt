@@ -1,0 +1,63 @@
+REFERENCIAS SEPARADAS DEL SALÓN
+
+SALON-01
+  Entrevista: ../entrevistas/SALON-01.txt
+  Referencia: SALON-01_RF_referencia.txt
+
+SALON-02
+  Entrevista: ../entrevistas/SALON-02.txt
+  Referencia: SALON-02_RF_referencia.txt
+
+SALON-03
+  Entrevista: ../entrevistas/SALON-03.txt
+  Referencia: SALON-03_RF_referencia.txt
+
+SALON-04
+  Entrevista: ../entrevistas/SALON-04.txt
+  Referencia: SALON-04_RF_referencia.txt
+
+SALON-05
+  Entrevista: ../entrevistas/SALON-05.txt
+  Referencia: SALON-05_RF_referencia.txt
+
+SALON-06
+  Entrevista: ../entrevistas/SALON-06.txt
+  Referencia: SALON-06_RF_referencia.txt
+
+SALON-07
+  Entrevista: ../entrevistas/SALON-07.txt
+  Referencia: SALON-07_RF_referencia.txt
+
+SALON-08
+  Entrevista: ../entrevistas/SALON-08.txt
+  Referencia: SALON-08_RF_referencia.txt
+
+SALON-09
+  Entrevista: ../entrevistas/SALON-09.txt
+  Referencia: SALON-09_RF_referencia.txt
+
+SALON-10
+  Entrevista: ../entrevistas/SALON-10.txt
+  Referencia: SALON-10_RF_referencia.txt
+
+SALON-11
+  Entrevista: ../entrevistas/SALON-11.txt
+  Referencia: SALON-11_RF_referencia.txt
+
+SALON-12
+  Entrevista: ../entrevistas/SALON-12.txt
+  Referencia: SALON-12_RF_referencia.txt
+
+SALON-13
+  Entrevista: ../entrevistas/SALON-13.txt
+  Referencia: SALON-13_RF_referencia.txt
+
+SALON-14
+  Entrevista: ../entrevistas/SALON-14.txt
+  Referencia: SALON-14_RF_referencia.txt
+
+SALON-15
+  Entrevista: ../entrevistas/SALON-15.txt
+  Referencia: SALON-15_RF_referencia.txt
+
+El archivo general permanece intacto. Revisar cada referencia antes de evaluar.

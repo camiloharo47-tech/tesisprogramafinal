@@ -1,0 +1,327 @@
+REFERENCIA POR ENTREVISTA
+
+Extraída de salon/requisitos_funcionales.txt, sin modificar sus enunciados,
+clasificaciones ni citas. Esta referencia fue preparada con ayuda de IA;
+no constituye todavía un documento elaborado o validado manualmente.
+
+RESPALDADO: incluir el alcance confirmado tras revisar la evidencia.
+PARCIAL: considerar solo el enunciado limitado a lo expresado.
+NO IDENTIFICADO: se conserva para trazabilidad; NO es un RF esperado.
+ADICIONALES: revisar y considerar las funciones respaldadas por el diálogo.
+Las citas se mantienen en su idioma original. No se han traducido aquí.
+Las rutas JSON y Excel parten de la carpeta entrevistas del proyecto.
+
+========================================================================
+SALON-04
+========================================================================
+Entrevista limpia: entrevistas/SALON-04.txt
+JSON de origen: interviews_json/4c37098d-1f3e-468f-b8c3-4649cc30f550.json
+Excel correspondiente: interviews_categorized_rq3/4c37098d-1f3e-468f-b8c3-4649cc30f550.xlsx
+Fuente de las citas: messages[position].message_text del JSON.
+El Excel clasifica preguntas; no se utilizó como catálogo de RF.
+
+SALON-04-R1 | Salon-R1 | RESPALDADO
+  El sistema deberá permitir a los clientes reservar citas.
+    Evidencia M009 (Participante):
+      1. Sistema de reservas:
+      - reservas en línea, vista de calendario para el personal, recordatorios automáticos por correo electrónico y SMS para los clientes
+      2. Gestión de registros del negocio:
+      - programa FAST ACCOUNTS para enviar los registros directamente al asesor fiscal
+      3. Gestión de suministros:
+      - revisión semanal de suministros cada lunes
+    Evidencia M011 (Participante):
+      1. **Sistema de reservas**:
+          - Para las reservas en línea, ¿prevés horarios específicos de mayor demanda o restricciones en la cantidad de citas que pueden programarse simultáneamente?
+      ° la cantidad de citas debería estar limitada por la cantidad de empleados disponibles
+      ° se espera que los horarios de mayor demanda sean durante la hora del almuerzo y después de la jornada laboral
+          - ¿Cómo preferirías gestionar las cancelaciones y reprogramaciones? ¿Estas acciones también deberían poder realizarse en línea?
+      ° Sí, debería ser posible en línea y, si los clientes están en una lista de espera, deberían recibir una notificación cuando una cita quede disponible debido a cancelaciones
+      
+      2. **Gestión de registros del negocio**:
+          - ¿Podrías proporcionar más detalles sobre el programa FAST ACCOUNTS? ¿Qué tipo de registros o datos debería gestionar y transmitir específicamente al asesor fiscal?
+      ° FAST ACCOUNTS es ampliamente utilizado, no es necesario que yo proporcione detalles sobre eso, es responsabilidad de ustedes
+      ° debería llevar un registro de los recibos, los gastos, los salarios y el impuesto sobre bienes y servicios (GST) 
+      
+      
+      3. **Gestión de suministros**:
+          - Para la revisión semanal de suministros de cada lunes, ¿imaginas un informe, un panel de control o notificaciones detalladas? ¿Qué nivel de detalle debería incluir la revisión?
+      ° debería recibir una notificación cuando los suministros estén por agotarse en las próximas dos semanas; si las existencias son críticamente bajas, debería enviarse una alerta de emergencia a mi correo electrónico
+
+SALON-04-R2 | Salon-R2 | RESPALDADO
+  El sistema deberá disponer de una agenda digital para registrar las citas y la demanda de los clientes.
+    Evidencia M009 (Participante):
+      1. Sistema de reservas:
+      - reservas en línea, vista de calendario para el personal, recordatorios automáticos por correo electrónico y SMS para los clientes
+      2. Gestión de registros del negocio:
+      - programa FAST ACCOUNTS para enviar los registros directamente al asesor fiscal
+      3. Gestión de suministros:
+      - revisión semanal de suministros cada lunes
+    Evidencia M013 (Participante):
+      ### Sistema de reservas
+      1. **Disponibilidad del personal y horarios de mayor demanda**:
+          - ¿Cómo realizará el sistema el seguimiento de la disponibilidad del personal: mediante el ingreso manual de información, la sincronización con los horarios del personal u otro método?
+      ° yo ingresaré la información manualmente
+          - ¿Deseas que el sistema impida automáticamente las reservas excesivas durante los horarios de mayor demanda?
+      ° sí
+      
+      ### Gestión de registros del negocio
+      2. **Integración con FAST ACCOUNTS**:
+          - ¿Quién utilizará principalmente esta funcionalidad? ¿Existe un empleado designado o varios miembros del personal necesitarán acceso a ella?
+      ° yo utilizaré esta funcionalidad
+          - ¿Con qué frecuencia necesitas que los datos sean enviados a tu asesor fiscal: diariamente, semanalmente o mensualmente?
+      ° mensualmente 
+      ### Gestión de suministros
+      3. **Preferencias de notificación**:
+          - Para las notificaciones de existencias bajas, ¿preferirías recibirlas por correo electrónico, SMS o ambos?
+      ° ya respondí: correo electrónico
+          - ¿Tienes en mente algún formato o plantilla específica para estas notificaciones?
+      ° nombre del suministro, estimación de cuántos días quedan
+
+SALON-04-R3 | Salon-R3 | PARCIAL
+  El sistema deberá enviar mensualmente registros al asesor fiscal mediante FAST ACCOUNTS.
+    Evidencia M009 (Participante):
+      1. Sistema de reservas:
+      - reservas en línea, vista de calendario para el personal, recordatorios automáticos por correo electrónico y SMS para los clientes
+      2. Gestión de registros del negocio:
+      - programa FAST ACCOUNTS para enviar los registros directamente al asesor fiscal
+      3. Gestión de suministros:
+      - revisión semanal de suministros cada lunes
+    Evidencia M013 (Participante):
+      ### Sistema de reservas
+      1. **Disponibilidad del personal y horarios de mayor demanda**:
+          - ¿Cómo realizará el sistema el seguimiento de la disponibilidad del personal: mediante el ingreso manual de información, la sincronización con los horarios del personal u otro método?
+      ° yo ingresaré la información manualmente
+          - ¿Deseas que el sistema impida automáticamente las reservas excesivas durante los horarios de mayor demanda?
+      ° sí
+      
+      ### Gestión de registros del negocio
+      2. **Integración con FAST ACCOUNTS**:
+          - ¿Quién utilizará principalmente esta funcionalidad? ¿Existe un empleado designado o varios miembros del personal necesitarán acceso a ella?
+      ° yo utilizaré esta funcionalidad
+          - ¿Con qué frecuencia necesitas que los datos sean enviados a tu asesor fiscal: diariamente, semanalmente o mensualmente?
+      ° mensualmente 
+      ### Gestión de suministros
+      3. **Preferencias de notificación**:
+          - Para las notificaciones de existencias bajas, ¿preferirías recibirlas por correo electrónico, SMS o ambos?
+      ° ya respondí: correo electrónico
+          - ¿Tienes en mente algún formato o plantilla específica para estas notificaciones?
+      ° nombre del suministro, estimación de cuántos días quedan
+    Alcance / observación: No se precisa el canal de envío al contador; el correo citado es para alertas de suministros.
+
+SALON-04-R4 | Salon-R4 | PARCIAL
+  El sistema deberá proporcionar informes para optimizar el rendimiento del negocio.
+    Evidencia M017 (Participante):
+      1. **Implementación y capacitación**:
+          - ¿Necesitarías asistencia para implementar el sistema y capacitar a tu personal?
+      ° sí
+          
+      2. **Funcionalidades adicionales**:
+          - ¿Existe alguna otra funcionalidad o integración que consideres valiosa (por ejemplo, correos electrónicos de marketing, opiniones de los clientes)?
+      ° por favor, proporcionar datos en forma de informe para optimizar el rendimiento del negocio
+    Alcance / observación: No se detallan los datos de reservas a recopilar.
+
+SALON-04-R5 | Salon-R5 | RESPALDADO
+  El sistema deberá controlar las existencias de suministros y notificar cuando se estén agotando.
+    Evidencia M011 (Participante):
+      1. **Sistema de reservas**:
+          - Para las reservas en línea, ¿prevés horarios específicos de mayor demanda o restricciones en la cantidad de citas que pueden programarse simultáneamente?
+      ° la cantidad de citas debería estar limitada por la cantidad de empleados disponibles
+      ° se espera que los horarios de mayor demanda sean durante la hora del almuerzo y después de la jornada laboral
+          - ¿Cómo preferirías gestionar las cancelaciones y reprogramaciones? ¿Estas acciones también deberían poder realizarse en línea?
+      ° Sí, debería ser posible en línea y, si los clientes están en una lista de espera, deberían recibir una notificación cuando una cita quede disponible debido a cancelaciones
+      
+      2. **Gestión de registros del negocio**:
+          - ¿Podrías proporcionar más detalles sobre el programa FAST ACCOUNTS? ¿Qué tipo de registros o datos debería gestionar y transmitir específicamente al asesor fiscal?
+      ° FAST ACCOUNTS es ampliamente utilizado, no es necesario que yo proporcione detalles sobre eso, es responsabilidad de ustedes
+      ° debería llevar un registro de los recibos, los gastos, los salarios y el impuesto sobre bienes y servicios (GST) 
+      
+      
+      3. **Gestión de suministros**:
+          - Para la revisión semanal de suministros de cada lunes, ¿imaginas un informe, un panel de control o notificaciones detalladas? ¿Qué nivel de detalle debería incluir la revisión?
+      ° debería recibir una notificación cuando los suministros estén por agotarse en las próximas dos semanas; si las existencias son críticamente bajas, debería enviarse una alerta de emergencia a mi correo electrónico
+    Evidencia M013 (Participante):
+      ### Sistema de reservas
+      1. **Disponibilidad del personal y horarios de mayor demanda**:
+          - ¿Cómo realizará el sistema el seguimiento de la disponibilidad del personal: mediante el ingreso manual de información, la sincronización con los horarios del personal u otro método?
+      ° yo ingresaré la información manualmente
+          - ¿Deseas que el sistema impida automáticamente las reservas excesivas durante los horarios de mayor demanda?
+      ° sí
+      
+      ### Gestión de registros del negocio
+      2. **Integración con FAST ACCOUNTS**:
+          - ¿Quién utilizará principalmente esta funcionalidad? ¿Existe un empleado designado o varios miembros del personal necesitarán acceso a ella?
+      ° yo utilizaré esta funcionalidad
+          - ¿Con qué frecuencia necesitas que los datos sean enviados a tu asesor fiscal: diariamente, semanalmente o mensualmente?
+      ° mensualmente 
+      ### Gestión de suministros
+      3. **Preferencias de notificación**:
+          - Para las notificaciones de existencias bajas, ¿preferirías recibirlas por correo electrónico, SMS o ambos?
+      ° ya respondí: correo electrónico
+          - ¿Tienes en mente algún formato o plantilla específica para estas notificaciones?
+      ° nombre del suministro, estimación de cuántos días quedan
+
+SALON-04-R6 | Salon-R6 | RESPALDADO
+  El sistema deberá gestionar los horarios y turnos del personal mediante una función integrada en la agenda digital.
+    Evidencia M009 (Participante):
+      1. Sistema de reservas:
+      - reservas en línea, vista de calendario para el personal, recordatorios automáticos por correo electrónico y SMS para los clientes
+      2. Gestión de registros del negocio:
+      - programa FAST ACCOUNTS para enviar los registros directamente al asesor fiscal
+      3. Gestión de suministros:
+      - revisión semanal de suministros cada lunes
+    Evidencia M011 (Participante):
+      1. **Sistema de reservas**:
+          - Para las reservas en línea, ¿prevés horarios específicos de mayor demanda o restricciones en la cantidad de citas que pueden programarse simultáneamente?
+      ° la cantidad de citas debería estar limitada por la cantidad de empleados disponibles
+      ° se espera que los horarios de mayor demanda sean durante la hora del almuerzo y después de la jornada laboral
+          - ¿Cómo preferirías gestionar las cancelaciones y reprogramaciones? ¿Estas acciones también deberían poder realizarse en línea?
+      ° Sí, debería ser posible en línea y, si los clientes están en una lista de espera, deberían recibir una notificación cuando una cita quede disponible debido a cancelaciones
+      
+      2. **Gestión de registros del negocio**:
+          - ¿Podrías proporcionar más detalles sobre el programa FAST ACCOUNTS? ¿Qué tipo de registros o datos debería gestionar y transmitir específicamente al asesor fiscal?
+      ° FAST ACCOUNTS es ampliamente utilizado, no es necesario que yo proporcione detalles sobre eso, es responsabilidad de ustedes
+      ° debería llevar un registro de los recibos, los gastos, los salarios y el impuesto sobre bienes y servicios (GST) 
+      
+      
+      3. **Gestión de suministros**:
+          - Para la revisión semanal de suministros de cada lunes, ¿imaginas un informe, un panel de control o notificaciones detalladas? ¿Qué nivel de detalle debería incluir la revisión?
+      ° debería recibir una notificación cuando los suministros estén por agotarse en las próximas dos semanas; si las existencias son críticamente bajas, debería enviarse una alerta de emergencia a mi correo electrónico
+    Evidencia M013 (Participante):
+      ### Sistema de reservas
+      1. **Disponibilidad del personal y horarios de mayor demanda**:
+          - ¿Cómo realizará el sistema el seguimiento de la disponibilidad del personal: mediante el ingreso manual de información, la sincronización con los horarios del personal u otro método?
+      ° yo ingresaré la información manualmente
+          - ¿Deseas que el sistema impida automáticamente las reservas excesivas durante los horarios de mayor demanda?
+      ° sí
+      
+      ### Gestión de registros del negocio
+      2. **Integración con FAST ACCOUNTS**:
+          - ¿Quién utilizará principalmente esta funcionalidad? ¿Existe un empleado designado o varios miembros del personal necesitarán acceso a ella?
+      ° yo utilizaré esta funcionalidad
+          - ¿Con qué frecuencia necesitas que los datos sean enviados a tu asesor fiscal: diariamente, semanalmente o mensualmente?
+      ° mensualmente 
+      ### Gestión de suministros
+      3. **Preferencias de notificación**:
+          - Para las notificaciones de existencias bajas, ¿preferirías recibirlas por correo electrónico, SMS o ambos?
+      ° ya respondí: correo electrónico
+          - ¿Tienes en mente algún formato o plantilla específica para estas notificaciones?
+      ° nombre del suministro, estimación de cuántos días quedan
+
+SALON-04-R7 | Salon-R7 | RESPALDADO
+  El sistema contable deberá registrar recibos, gastos, salarios, GST y otros movimientos contables.
+    Evidencia M011 (Participante):
+      1. **Sistema de reservas**:
+          - Para las reservas en línea, ¿prevés horarios específicos de mayor demanda o restricciones en la cantidad de citas que pueden programarse simultáneamente?
+      ° la cantidad de citas debería estar limitada por la cantidad de empleados disponibles
+      ° se espera que los horarios de mayor demanda sean durante la hora del almuerzo y después de la jornada laboral
+          - ¿Cómo preferirías gestionar las cancelaciones y reprogramaciones? ¿Estas acciones también deberían poder realizarse en línea?
+      ° Sí, debería ser posible en línea y, si los clientes están en una lista de espera, deberían recibir una notificación cuando una cita quede disponible debido a cancelaciones
+      
+      2. **Gestión de registros del negocio**:
+          - ¿Podrías proporcionar más detalles sobre el programa FAST ACCOUNTS? ¿Qué tipo de registros o datos debería gestionar y transmitir específicamente al asesor fiscal?
+      ° FAST ACCOUNTS es ampliamente utilizado, no es necesario que yo proporcione detalles sobre eso, es responsabilidad de ustedes
+      ° debería llevar un registro de los recibos, los gastos, los salarios y el impuesto sobre bienes y servicios (GST) 
+      
+      
+      3. **Gestión de suministros**:
+          - Para la revisión semanal de suministros de cada lunes, ¿imaginas un informe, un panel de control o notificaciones detalladas? ¿Qué nivel de detalle debería incluir la revisión?
+      ° debería recibir una notificación cuando los suministros estén por agotarse en las próximas dos semanas; si las existencias son críticamente bajas, debería enviarse una alerta de emergencia a mi correo electrónico
+
+SALON-04-R8 | Salon-R8 | RESPALDADO
+  El sistema deberá automatizar la contabilidad utilizando FAST ACCOUNTS.
+    Evidencia M009 (Participante):
+      1. Sistema de reservas:
+      - reservas en línea, vista de calendario para el personal, recordatorios automáticos por correo electrónico y SMS para los clientes
+      2. Gestión de registros del negocio:
+      - programa FAST ACCOUNTS para enviar los registros directamente al asesor fiscal
+      3. Gestión de suministros:
+      - revisión semanal de suministros cada lunes
+    Evidencia M011 (Participante):
+      1. **Sistema de reservas**:
+          - Para las reservas en línea, ¿prevés horarios específicos de mayor demanda o restricciones en la cantidad de citas que pueden programarse simultáneamente?
+      ° la cantidad de citas debería estar limitada por la cantidad de empleados disponibles
+      ° se espera que los horarios de mayor demanda sean durante la hora del almuerzo y después de la jornada laboral
+          - ¿Cómo preferirías gestionar las cancelaciones y reprogramaciones? ¿Estas acciones también deberían poder realizarse en línea?
+      ° Sí, debería ser posible en línea y, si los clientes están en una lista de espera, deberían recibir una notificación cuando una cita quede disponible debido a cancelaciones
+      
+      2. **Gestión de registros del negocio**:
+          - ¿Podrías proporcionar más detalles sobre el programa FAST ACCOUNTS? ¿Qué tipo de registros o datos debería gestionar y transmitir específicamente al asesor fiscal?
+      ° FAST ACCOUNTS es ampliamente utilizado, no es necesario que yo proporcione detalles sobre eso, es responsabilidad de ustedes
+      ° debería llevar un registro de los recibos, los gastos, los salarios y el impuesto sobre bienes y servicios (GST) 
+      
+      
+      3. **Gestión de suministros**:
+          - Para la revisión semanal de suministros de cada lunes, ¿imaginas un informe, un panel de control o notificaciones detalladas? ¿Qué nivel de detalle debería incluir la revisión?
+      ° debería recibir una notificación cuando los suministros estén por agotarse en las próximas dos semanas; si las existencias son críticamente bajas, debería enviarse una alerta de emergencia a mi correo electrónico
+
+FUNCIONES ADICIONALES CON EVIDENCIA
+
+SALON-04-A01 | Adicional al catálogo
+  Enviar recordatorios de citas por correo electrónico y SMS.
+    Evidencia M009 (Participante):
+      1. Sistema de reservas:
+      - reservas en línea, vista de calendario para el personal, recordatorios automáticos por correo electrónico y SMS para los clientes
+      2. Gestión de registros del negocio:
+      - programa FAST ACCOUNTS para enviar los registros directamente al asesor fiscal
+      3. Gestión de suministros:
+      - revisión semanal de suministros cada lunes
+
+SALON-04-A02 | Adicional al catálogo
+  Permitir cancelar y reprogramar citas en línea y avisar a la lista de espera cuando se libere una cita.
+    Evidencia M011 (Participante):
+      1. **Sistema de reservas**:
+          - Para las reservas en línea, ¿prevés horarios específicos de mayor demanda o restricciones en la cantidad de citas que pueden programarse simultáneamente?
+      ° la cantidad de citas debería estar limitada por la cantidad de empleados disponibles
+      ° se espera que los horarios de mayor demanda sean durante la hora del almuerzo y después de la jornada laboral
+          - ¿Cómo preferirías gestionar las cancelaciones y reprogramaciones? ¿Estas acciones también deberían poder realizarse en línea?
+      ° Sí, debería ser posible en línea y, si los clientes están en una lista de espera, deberían recibir una notificación cuando una cita quede disponible debido a cancelaciones
+      
+      2. **Gestión de registros del negocio**:
+          - ¿Podrías proporcionar más detalles sobre el programa FAST ACCOUNTS? ¿Qué tipo de registros o datos debería gestionar y transmitir específicamente al asesor fiscal?
+      ° FAST ACCOUNTS es ampliamente utilizado, no es necesario que yo proporcione detalles sobre eso, es responsabilidad de ustedes
+      ° debería llevar un registro de los recibos, los gastos, los salarios y el impuesto sobre bienes y servicios (GST) 
+      
+      
+      3. **Gestión de suministros**:
+          - Para la revisión semanal de suministros de cada lunes, ¿imaginas un informe, un panel de control o notificaciones detalladas? ¿Qué nivel de detalle debería incluir la revisión?
+      ° debería recibir una notificación cuando los suministros estén por agotarse en las próximas dos semanas; si las existencias son críticamente bajas, debería enviarse una alerta de emergencia a mi correo electrónico
+
+SALON-04-A03 | Adicional al catálogo
+  Limitar las reservas al personal disponible, registrado manualmente por la persona propietaria, y evitar sobreocupación.
+    Evidencia M011 (Participante):
+      1. **Sistema de reservas**:
+          - Para las reservas en línea, ¿prevés horarios específicos de mayor demanda o restricciones en la cantidad de citas que pueden programarse simultáneamente?
+      ° la cantidad de citas debería estar limitada por la cantidad de empleados disponibles
+      ° se espera que los horarios de mayor demanda sean durante la hora del almuerzo y después de la jornada laboral
+          - ¿Cómo preferirías gestionar las cancelaciones y reprogramaciones? ¿Estas acciones también deberían poder realizarse en línea?
+      ° Sí, debería ser posible en línea y, si los clientes están en una lista de espera, deberían recibir una notificación cuando una cita quede disponible debido a cancelaciones
+      
+      2. **Gestión de registros del negocio**:
+          - ¿Podrías proporcionar más detalles sobre el programa FAST ACCOUNTS? ¿Qué tipo de registros o datos debería gestionar y transmitir específicamente al asesor fiscal?
+      ° FAST ACCOUNTS es ampliamente utilizado, no es necesario que yo proporcione detalles sobre eso, es responsabilidad de ustedes
+      ° debería llevar un registro de los recibos, los gastos, los salarios y el impuesto sobre bienes y servicios (GST) 
+      
+      
+      3. **Gestión de suministros**:
+          - Para la revisión semanal de suministros de cada lunes, ¿imaginas un informe, un panel de control o notificaciones detalladas? ¿Qué nivel de detalle debería incluir la revisión?
+      ° debería recibir una notificación cuando los suministros estén por agotarse en las próximas dos semanas; si las existencias son críticamente bajas, debería enviarse una alerta de emergencia a mi correo electrónico
+    Evidencia M013 (Participante):
+      ### Sistema de reservas
+      1. **Disponibilidad del personal y horarios de mayor demanda**:
+          - ¿Cómo realizará el sistema el seguimiento de la disponibilidad del personal: mediante el ingreso manual de información, la sincronización con los horarios del personal u otro método?
+      ° yo ingresaré la información manualmente
+          - ¿Deseas que el sistema impida automáticamente las reservas excesivas durante los horarios de mayor demanda?
+      ° sí
+      
+      ### Gestión de registros del negocio
+      2. **Integración con FAST ACCOUNTS**:
+          - ¿Quién utilizará principalmente esta funcionalidad? ¿Existe un empleado designado o varios miembros del personal necesitarán acceso a ella?
+      ° yo utilizaré esta funcionalidad
+          - ¿Con qué frecuencia necesitas que los datos sean enviados a tu asesor fiscal: diariamente, semanalmente o mensualmente?
+      ° mensualmente 
+      ### Gestión de suministros
+      3. **Preferencias de notificación**:
+          - Para las notificaciones de existencias bajas, ¿preferirías recibirlas por correo electrónico, SMS o ambos?
+      ° ya respondí: correo electrónico
+          - ¿Tienes en mente algún formato o plantilla específica para estas notificaciones?
+      ° nombre del suministro, estimación de cuántos días quedan

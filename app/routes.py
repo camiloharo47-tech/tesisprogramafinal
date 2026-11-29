@@ -22,7 +22,9 @@ from app import db
 from app.models import (
     Project,
     ProjectContext,
+    ProjectAnalysis,
     Interview,
+    InterviewAudioPart,
     Requirement,
     SRSDocument
 )
@@ -332,6 +334,7 @@ def create_project():
     "/projects/<int:project_id>"
 )
 def project_detail(project_id):
+    from app.services.project_analysis import analysis_pending
 
     project = Project.query.get_or_404(
         project_id
@@ -367,6 +370,7 @@ def project_detail(project_id):
         "project.html",
         project=project,
         interviews=interviews,
+        analysis_pending=analysis_pending(project.id),
         project_context=get_project_context(project.id),
         latest_srs=latest_srs
     )
@@ -386,69 +390,37 @@ def upload_interview(project_id):
         project_id
     )
 
-    audio = request.files.get(
-        "audio"
-    )
+    audios = request.files.getlist('audio')
+    if not audios or any(not audio.filename or not allowed_audio(audio.filename) for audio in audios):
+        flash('Selecciona uno o varios audios con formato admitido de la misma entrevista.', 'warning')
+        return redirect(url_for('main.project_detail', project_id=project.id))
 
-    if (
-        not audio
-        or not audio.filename
-    ):
+    saved_paths = []
+    try:
+        interview = Interview(project_id=project.id)
+        db.session.add(interview)
+        for position, audio in enumerate(audios, 1):
+            extension = audio.filename.rsplit('.', 1)[1].lower()
+            filename = f'{uuid4().hex}.{extension}'
+            path = os.path.join(current_app.config['UPLOAD_FOLDER'], filename)
+            saved_paths.append(path)
+            audio.save(path)
+            interview.audio_parts.append(InterviewAudioPart(
+                position=position, audio_path=filename,
+                original_name=secure_filename(audio.filename) or f'audio.{extension}'))
+            if position == 1:
+                interview.audio_path = filename  # Compatibility with existing integrations.
+        db.session.commit()
+    except Exception:
+        db.session.rollback()
+        for path in saved_paths:
+            if os.path.isfile(path):
+                os.remove(path)
+        current_app.logger.exception('No se pudo guardar la entrevista con sus fragmentos.')
+        flash('No se pudo guardar la entrevista. Vuelve a cargar sus audios.', 'warning')
+        return redirect(url_for('main.project_detail', project_id=project.id))
 
-        return redirect(
-            url_for(
-                "main.project_detail",
-                project_id=project.id
-            )
-        )
-
-    if not allowed_audio(
-        audio.filename
-    ):
-
-        return redirect(
-            url_for(
-                "main.project_detail",
-                project_id=project.id
-            )
-        )
-
-    original_name = secure_filename(
-        audio.filename
-    )
-
-    extension = original_name.rsplit(
-        ".",
-        1
-    )[1].lower()
-
-    # Nombre único para evitar
-    # sobrescribir audios anteriores.
-    filename = (
-        f"{uuid4().hex}.{extension}"
-    )
-
-    path = os.path.join(
-        current_app.config[
-            "UPLOAD_FOLDER"
-        ],
-        filename
-    )
-
-    audio.save(
-        path
-    )
-
-    interview = Interview(
-        project_id=project.id,
-        audio_path=filename
-    )
-
-    db.session.add(
-        interview
-    )
-
-    db.session.commit()
+    flash(f'Entrevista creada con {len(audios)} archivo(s). Revisa su orden antes de transcribir.', 'success')
 
     return redirect(
         url_for(
@@ -461,6 +433,34 @@ def upload_interview(project_id):
 # =====================================================
 # VER ENTREVISTA
 # =====================================================
+
+
+def audio_order_locked(interview):
+    return bool(interview.transcription or interview.original_transcription or interview.corrected_transcription
+                or interview.clarifications or Requirement.query.filter_by(interview_id=interview.id).first())
+
+
+@main.route('/interviews/<int:interview_id>/audio-order', methods=['POST'])
+def order_interview_audio(interview_id):
+    interview = Interview.query.get_or_404(interview_id)
+    target = url_for('main.interview_detail', interview_id=interview.id)
+    if audio_order_locked(interview):
+        flash('El orden solo puede cambiarse antes de transcribir o analizar la entrevista.', 'warning')
+        return redirect(target)
+    parts = list(interview.audio_parts)
+    try:
+        positions = [int(request.form.get(f'position_{part.id}', '')) for part in parts]
+        if not parts or sorted(positions) != list(range(1, len(parts) + 1)):
+            raise ValueError('invalid order')
+    except ValueError:
+        flash('Indica un orden consecutivo, sin números repetidos, para todos los fragmentos.', 'warning')
+        return redirect(target)
+    for part, position in zip(parts, positions):
+        part.position = position
+    interview.audio_path = parts[positions.index(1)].audio_path
+    db.session.commit()
+    flash('Orden de los fragmentos guardado.', 'success')
+    return redirect(target)
 
 @main.route(
     "/interviews/<int:interview_id>"
@@ -494,6 +494,7 @@ def interview_detail(interview_id):
         current_transcription=current_transcription,
         initial_text=initial_text,
         has_previous_text=has_previous_text,
+        audio_order_locked=audio_order_locked(interview),
         visible_clarifications=visible_clarifications
     )
 
@@ -587,25 +588,22 @@ def analyze_requirements(interview_id):
         interview_id
     )
 
-    agent = RequirementsAgent()
-
+    from app.services.project_analysis import analyze_project
     try:
-
-        agent.process(
-            interview.id
-        )
+        analyze_project(interview.project_id)
 
     except Exception as error:
 
         print(
             f"Error Agente 2: {error}"
         )
+        db.session.rollback()
         flash(str(error), 'warning')
 
     return redirect(
         url_for(
-            "main.view_requirements",
-            interview_id=interview.id
+            "main.project_requirements",
+            project_id=interview.project_id
         )
     )
 
@@ -622,6 +620,8 @@ def view_requirements(interview_id):
     interview = Interview.query.get_or_404(
         interview_id
     )
+    if db.session.get(ProjectAnalysis, interview.project_id):
+        return redirect(url_for('main.project_requirements', project_id=interview.project_id))
 
     project = Project.query.get_or_404(
         interview.project_id
@@ -878,6 +878,11 @@ def delete_project(project_id):
         for interview in interviews:
             from app.models import TranscriptionCorrection
             TranscriptionCorrection.query.filter_by(interview_id=interview.id).delete(synchronize_session=False)
+            for part in interview.audio_parts:
+                part_path = os.path.join(current_app.config['UPLOAD_FOLDER'], part.audio_path)
+                if os.path.isfile(part_path):
+                    os.remove(part_path)
+            InterviewAudioPart.query.filter_by(interview_id=interview.id).delete(synchronize_session=False)
             for item in RequirementClarification.query.filter_by(interview_id=interview.id).all():
                 extra_path = os.path.join(current_app.config['UPLOAD_FOLDER'], item.audio_path)
                 if os.path.isfile(extra_path):
@@ -948,6 +953,7 @@ def delete_project(project_id):
         # =============================================
 
         ProjectContext.query.filter_by(project_id=project.id).delete(synchronize_session=False)
+        ProjectAnalysis.query.filter_by(project_id=project.id).delete(synchronize_session=False)
 
         db.session.delete(
             project
@@ -983,6 +989,36 @@ def delete_project(project_id):
 # ORQUESTADOR - PROCESAR ENTREVISTA COMPLETA
 # =====================================================
 
+@main.route('/projects/<int:project_id>/requirements', methods=['GET', 'POST'])
+def project_requirements(project_id):
+    from app.services.project_analysis import analyze_project, analysis_pending
+    project = Project.query.get_or_404(project_id)
+    if request.method == 'POST':
+        try:
+            analyze_project(project.id)
+            flash('Análisis conjunto actualizado. Se conservaron los requisitos con aclaraciones.', 'success')
+        except Exception as error:
+            db.session.rollback()
+            flash(f'No se pudo completar el análisis: {error}', 'warning')
+        return redirect(url_for('main.project_requirements', project_id=project.id))
+    requirements = Requirement.query.filter_by(project_id=project.id).order_by(Requirement.id).all()
+    return render_template('requirements.html', project=project, interview=None, project_wide=True,
+        requirements=requirements, analysis_pending=analysis_pending(project.id),
+        project_context=get_project_context(project.id))
+
+
+@main.route('/projects/<int:project_id>/process-all', methods=['POST'])
+def process_project_all(project_id):
+    Project.query.get_or_404(project_id)
+    try:
+        result = Orchestrator().process_project(project_id)
+        return redirect(url_for('main.view_srs', document_id=result['document_id']))
+    except Exception as error:
+        db.session.rollback()
+        flash(f'No se pudo completar el procesamiento: {error}', 'warning')
+        return redirect(url_for('main.project_detail', project_id=project_id))
+
+
 @main.route(
     "/interviews/<int:interview_id>/process-all",
     methods=["POST"]
@@ -1016,8 +1052,8 @@ def process_interview_all(
 
         result = (
             orchestrator
-            .process_interview(
-                interview.id
+            .process_project(
+                interview.project_id
             )
         )
 

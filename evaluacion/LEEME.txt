@@ -1,0 +1,121 @@
+EVALUACIÓN DE REQUISITOS FUNCIONALES — CAPÍTULO IV
+
+Configuración vigente: RF-1.5, Gemma3:12b como único juez local, cuatro métricas,
+una repetición y ocho valoraciones por caso. Consultar CONDICIONES_FIJADAS.txt;
+sus instrucciones prevalecen sobre las recomendaciones históricas de esta guía.
+Comando: .\evaluacion\.venv\Scripts\python.exe evaluacion/ejecutar_caso.py SALON-02
+La evaluación conserva notas y advierte problemas de evidencia; no certifica
+la interpretación del modelo. Los resultados de versiones distintas no se mezclan.
+El evaluador es independiente: no importa Flask ni escribe en su base de datos.
+
+1. CASOS
+La carpeta contiene 15 entrevistas SALON y 18 ESQUI: 33 conversaciones de
+dos escenarios. Para la comparación principal crea UN PROYECTO POR ENTREVISTA:
+EVAL-SALON-02, EVAL-SALON-03, etc. Los fragmentos del audio de UNA entrevista
+sí van juntos dentro de ese proyecto. No mezcles conversaciones distintas:
+el análisis acumulado les daría información adicional y eliminaría la
+correspondencia entre cada entrevista y su resultado.
+SALON-01 ya fue usado para corregir el programa: conservar como piloto,
+no presentarlo como caso independiente no utilizado durante el desarrollo.
+Revisar si otros casos también se usaron para ajustes antes de cerrar la muestra.
+Las conversaciones comparten dos escenarios: 32 casos restantes no equivalen
+a 32 dominios independientes ni a una muestra representativa de todo software.
+
+2. PRIMER PASO CONCRETO
+Usar SALON-01 para comprobar el procedimiento y la rúbrica, no para mejorar
+el generador. Preparar en una carpeta del caso:
+  entrevista_es.txt: traducción revisada de preguntas y respuestas, conservando
+  actores, negaciones, cantidades, incertidumbres y confirmaciones.
+  manual.txt o manual.docx: RF redactados/revisados por una persona a partir
+  de ESA entrevista, sin consultar primero la salida del sistema.
+  sistema.docx: exportación conservada tal como la produjo el prototipo.
+Guardar además el audio, texto de Whisper, versión de software y configuración.
+Si el audio se crea con voz sintética, registrar voz, herramienta y parámetros:
+esa prueba no representa entrevistas grabadas en condiciones reales de ruido.
+Para el juez usar el texto fuente revisado, no los errores de Whisper como verdad.
+
+Los archivos requisitos_funcionales.txt existentes son referencias asistidas
+por IA pendientes de validación humana. No llamarlos documentos manuales
+originales publicados. El catálogo de ocho RF de cada escenario no contiene
+necesariamente todo lo confirmado en cada conversación. No exigir funciones
+ausentes; revisar también funciones adicionales respaldadas.
+
+3. CUATRO DIMENSIONES PRINCIPALES
+Completitud: cobertura de funciones y detalles efectivamente expresados.
+Coherencia: compatibilidad lógica interna y con la entrevista, sin invenciones.
+Claridad: redacción inequívoca y comprensible de cada función.
+Verificabilidad: posibilidad de comprobar comportamientos y resultados.
+La rúbrica completa está en rubrica.py. Es una propuesta para revisar con
+la directora durante el piloto, no una rúbrica ya validada por expertos.
+Coherencia incluye contradicciones; no añadir consistencia como dimensión
+separada sin delimitarla para evitar contar el mismo defecto dos veces.
+Complejidad no es completitud: no usar complejidad como sinónimo de calidad.
+Los pendientes pueden limitar claridad/verificabilidad sin ser errores de
+extracción cuando la entrevista no aporta la información necesaria.
+
+4. EJECUCIÓN EN POWERSHELL DESDE LA RAÍZ DEL PROYECTO
+El entorno evaluacion/.venv está instalado en este equipo. En otro equipo:
+  python -m venv evaluacion/.venv
+  .\evaluacion\.venv\Scripts\python.exe -m pip install -r evaluacion/requirements.txt
+Iniciar Ollama como habitualmente. No cambia los modelos usados por el prototipo.
+El juez inicial propuesto es qwen3:8b, ya instalado, diferente de llama3.2:3b
+usado por el extractor. Su capacidad de evaluar debe contrastarse en el piloto.
+
+Comprobar archivos sin llamar a la IA (sustituir las rutas por archivos reales):
+  .\evaluacion\.venv\Scripts\python.exe evaluacion/evaluar.py entrevista_es.txt manual.docx sistema.docx --caso SALON-01 --validar
+Ejecutar el piloto completo, una repetición para revisar funcionamiento:
+  .\evaluacion\.venv\Scripts\python.exe evaluacion/evaluar.py entrevista_es.txt manual.docx sistema.docx --caso SALON-01 --fase piloto --repeticiones 1
+Tras revisar las razones y fijar el protocolo, evaluar cada caso con tres
+repeticiones (24 mediciones por caso, pueden tardar bastante en CPU):
+  .\evaluacion\.venv\Scripts\python.exe evaluacion/evaluar.py entrevista_es.txt manual.docx sistema.docx --caso SALON-02 --fase evaluacion --repeticiones 3
+No elegir la repetición con mejor puntaje. Conservar todas y registrar fallos.
+Las repeticiones evalúan los mismos documentos: no son nuevas entrevistas.
+
+5. SALIDAS E INTERPRETACIÓN
+Cada ejecución crea una carpeta en evaluacion/resultados con JSON, CSV y los
+textos exactos evaluados. Incluye hashes, modelo, versión, rúbrica, razones,
+tiempos del juez y medias por documento con diferencias pareadas.
+Los tiempos del juez NO son tiempos de generación de requisitos.
+La escala 0–1 NO es porcentaje de requisitos satisfechos ni precisión/recall.
+Los errores técnicos quedan sin puntaje y no se convierten en cero.
+El juez no recibe la etiqueta manual/sistema, pero el estilo puede revelar
+procedencia; esto reduce una fuente de sesgo sin garantizar evaluación ciega.
+El recorte automático reconoce la sección 3.2 del SRS del prototipo hasta
+3.3. Revisar el alcance mostrado por --validar. Para otros formatos preparar
+solo el apartado funcional, usando el mismo alcance en ambos documentos.
+Las entradas largas se rechazan, no se recortan silenciosamente. Revisar el
+contexto del modelo antes de aumentar --contexto.
+
+6. PROTOCOLO ANTES DE EJECUTAR TODOS LOS CASOS
+Revisar las justificaciones del piloto con una persona experta. Comprobar
+que detecta omisiones, contradicciones y contenido inventado con citas reales.
+Fijar rúbrica, modelo, idioma, muestra y repeticiones antes de la evaluación.
+Mantener idéntica política de corrección de transcripción en todos los casos
+y registrar las intervenciones humanas. No añadir aclaraciones ad hoc en la
+comparación inicial: serían información extra que el manual no recibió.
+Si se evalúan aclaraciones o cargas acumuladas, hacer un experimento separado
+con la misma información adicional disponible para ambos procedimientos.
+Si se modifica el generador después de ver resultados, conservar la versión
+y resultados anteriores y evaluar la nueva versión como otra condición.
+
+7. ORGANIZACIÓN DEL CAPÍTULO IV
+4.1 Objetivo y diseño de la evaluación.
+4.2 Casos, procedencia del corpus y preparación de traducciones/audios.
+4.3 Elaboración y validación de documentos manuales.
+4.4 Instrumento: cuatro dimensiones, rúbrica y configuración del juez.
+4.5 Procedimiento, versión del prototipo y control de condiciones.
+4.6 Resultados por caso y dimensión: media, mediana, dispersión y diferencias
+    sistema menos manual. Separar piloto y evaluación final.
+4.7 Juicio de expertos, discusión de errores y limitaciones.
+No reemplazar el juicio de expertos comprometido en el capítulo III por IA.
+Precisión, exhaustividad y F1 podrían añadirse como análisis secundario, pero
+requieren unidades funcionales y correspondencias revisadas; no derivarlas
+de los puntajes de G-Eval ni del número bruto de RF.
+
+FUENTES Y REFERENCIA
+El evaluar.py y Excel del compañero sirvieron de referencia del procedimiento,
+no como datos ni como rúbrica aplicable literalmente. Su tema evalúa planes
+Scrum: completitud, relevancia, coherencia y consistencia. El nuestro evalúa RF.
+https://deepeval.com/docs/metrics-llm-evals
+https://deepeval.com/integrations/models/ollama
+https://zenodo.org/records/15016930

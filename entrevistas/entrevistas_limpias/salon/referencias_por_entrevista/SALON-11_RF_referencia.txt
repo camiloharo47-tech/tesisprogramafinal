@@ -1,0 +1,81 @@
+REFERENCIA POR ENTREVISTA — PENDIENTE DE VALIDACIÓN HUMANA
+
+Extraída de salon/requisitos_funcionales.txt, sin modificar sus enunciados,
+clasificaciones ni citas. Esta referencia fue preparada con ayuda de IA;
+no constituye todavía un documento elaborado o validado manualmente.
+
+RESPALDADO: incluir el alcance confirmado tras revisar la evidencia.
+PARCIAL: considerar solo el enunciado limitado a lo expresado.
+NO IDENTIFICADO: se conserva para trazabilidad; NO es un RF esperado.
+ADICIONALES: revisar y considerar las funciones respaldadas por el diálogo.
+Las citas se mantienen en su idioma original. No se han traducido aquí.
+Las rutas JSON y Excel parten de la carpeta entrevistas del proyecto.
+
+========================================================================
+SALON-11
+========================================================================
+Entrevista limpia: entrevistas/SALON-11.txt
+JSON de origen: interviews_json/959a0116-b74b-40bb-93a5-2e302ebe719b.json
+Excel correspondiente: interviews_categorized_rq3/959a0116-b74b-40bb-93a5-2e302ebe719b.xlsx
+Fuente de las citas: messages[position].message_text del JSON.
+El Excel clasifica preguntas; no se utilizó como catálogo de RF.
+
+SALON-11-R1 | Salon-R1 | RESPALDADO
+  El sistema deberá permitir a los clientes reservar citas.
+    Evidencia M005 (Participante):
+      Currently, we use a reservation diary to manage bookings. Customers either walk in or call to schedule appointments, and we manually record their details. This process makes it difficult to keep track of availability and can lead to double bookings.  With the new system, I envision an online booking platform where clients can easily make appointments. This would allow us to see real-time availability, reduce errors, and help us allocate staff more effectively based on expected customer demand.
+    Evidencia M007 (Participante):
+      I envision several key features for the online booking platform to enhance our operations. First, I’d like automatic email or SMS confirmations for bookings to keep clients informed. Additionally, sending appointment reminders a day before will help reduce no-shows. It's important that customers can see real-time availability for each stylist, as well as have easy options for canceling or rescheduling their appointments online. Finally, integrating the platform with FAST ACCOUNTS would streamline our bookkeeping processes by automatically updating records after each appointment. These features will significantly improve the customer experience and our operational efficiency.
+
+SALON-11-R2 | Salon-R2 | RESPALDADO
+  El sistema deberá disponer de una agenda digital para registrar las citas y la demanda de los clientes.
+    Evidencia M005 (Participante):
+      Currently, we use a reservation diary to manage bookings. Customers either walk in or call to schedule appointments, and we manually record their details. This process makes it difficult to keep track of availability and can lead to double bookings.  With the new system, I envision an online booking platform where clients can easily make appointments. This would allow us to see real-time availability, reduce errors, and help us allocate staff more effectively based on expected customer demand.
+    Evidencia M013 (Participante):
+      I manage staff scheduling manually by writing down who is working each week in the reservation diary. This method can be time-consuming and often leads to confusion about availability.  With the new system, I envision an automated scheduling feature that allows me to easily assign shifts based on bookings and staff availability. This would streamline the process and help ensure we have adequate coverage during busy times.  As for staff access, I’d like to provide employees with limited access to view their schedules and appointment details. However, only I should have the ability to modify the master schedule and manage staff assignments. This way, we can maintain control while giving staff the information they need.
+
+SALON-11-R3 | Salon-R3 | NO IDENTIFICADO
+  No se incluye como requisito esperado de esta entrevista.
+
+SALON-11-R4 | Salon-R4 | RESPALDADO
+  El sistema de reservas deberá recopilar datos para el análisis del negocio y presentarlos en informes.
+    Evidencia M011 (Participante):
+      I’d like the new system to generate several key reports and business records. Specifically, I want daily and weekly sales summaries to track revenue trends, as well as insights into customer appointment patterns to identify peak booking times and popular services. Additionally, I need inventory reports to monitor supply levels and usage rates, along with alerts for low supplies. Finally, having a detailed overview of expenses, including wages and supplier costs, will be essential. These reports will help us identify patterns, make informed decisions about staffing and inventory, and ultimately improve our overall efficiency and profitability.
+
+SALON-11-R5 | Salon-R5 | RESPALDADO
+  El sistema deberá controlar las existencias de suministros y notificar cuando se estén agotando.
+    Evidencia M009 (Participante):
+      Right now , we manage inventory manually by keeping a written log of supplies in a separate book. Once a week, I review this log and place orders with suppliers. This process can lead to delays and occasional shortages.  With the new system, I hope to have automated inventory tracking that alerts me when supplies are running low. This will help ensure we always have the necessary products on hand and streamline the ordering process.
+
+SALON-11-R6 | Salon-R6 | RESPALDADO
+  El sistema deberá gestionar los horarios y turnos del personal mediante una función integrada en la agenda digital.
+    Evidencia M013 (Participante):
+      I manage staff scheduling manually by writing down who is working each week in the reservation diary. This method can be time-consuming and often leads to confusion about availability.  With the new system, I envision an automated scheduling feature that allows me to easily assign shifts based on bookings and staff availability. This would streamline the process and help ensure we have adequate coverage during busy times.  As for staff access, I’d like to provide employees with limited access to view their schedules and appointment details. However, only I should have the ability to modify the master schedule and manage staff assignments. This way, we can maintain control while giving staff the information they need.
+
+SALON-11-R7 | Salon-R7 | PARCIAL
+  El sistema deberá registrar gastos, incluidos salarios y costes de proveedores, y generar resúmenes de ventas.
+    Evidencia M011 (Participante):
+      I’d like the new system to generate several key reports and business records. Specifically, I want daily and weekly sales summaries to track revenue trends, as well as insights into customer appointment patterns to identify peak booking times and popular services. Additionally, I need inventory reports to monitor supply levels and usage rates, along with alerts for low supplies. Finally, having a detailed overview of expenses, including wages and supplier costs, will be essential. These reports will help us identify patterns, make informed decisions about staffing and inventory, and ultimately improve our overall efficiency and profitability.
+    Alcance / observación: No se explicitan recibos ni GST.
+
+SALON-11-R8 | Salon-R8 | RESPALDADO
+  El sistema deberá automatizar la contabilidad utilizando FAST ACCOUNTS.
+    Evidencia M007 (Participante):
+      I envision several key features for the online booking platform to enhance our operations. First, I’d like automatic email or SMS confirmations for bookings to keep clients informed. Additionally, sending appointment reminders a day before will help reduce no-shows. It's important that customers can see real-time availability for each stylist, as well as have easy options for canceling or rescheduling their appointments online. Finally, integrating the platform with FAST ACCOUNTS would streamline our bookkeeping processes by automatically updating records after each appointment. These features will significantly improve the customer experience and our operational efficiency.
+
+FUNCIONES ADICIONALES CON EVIDENCIA
+
+SALON-11-A01 | Adicional al catálogo
+  Enviar confirmaciones por correo electrónico o SMS y recordatorios un día antes de la cita.
+    Evidencia M007 (Participante):
+      I envision several key features for the online booking platform to enhance our operations. First, I’d like automatic email or SMS confirmations for bookings to keep clients informed. Additionally, sending appointment reminders a day before will help reduce no-shows. It's important that customers can see real-time availability for each stylist, as well as have easy options for canceling or rescheduling their appointments online. Finally, integrating the platform with FAST ACCOUNTS would streamline our bookkeeping processes by automatically updating records after each appointment. These features will significantly improve the customer experience and our operational efficiency.
+
+SALON-11-A02 | Adicional al catálogo
+  Permitir a los clientes cancelar y reprogramar citas en línea y consultar disponibilidad por estilista.
+    Evidencia M007 (Participante):
+      I envision several key features for the online booking platform to enhance our operations. First, I’d like automatic email or SMS confirmations for bookings to keep clients informed. Additionally, sending appointment reminders a day before will help reduce no-shows. It's important that customers can see real-time availability for each stylist, as well as have easy options for canceling or rescheduling their appointments online. Finally, integrating the platform with FAST ACCOUNTS would streamline our bookkeeping processes by automatically updating records after each appointment. These features will significantly improve the customer experience and our operational efficiency.
+
+SALON-11-A03 | Adicional al catálogo
+  Dar al personal acceso de consulta a horarios y citas y reservar la modificación del horario general a la persona propietaria.
+    Evidencia M013 (Participante):
+      I manage staff scheduling manually by writing down who is working each week in the reservation diary. This method can be time-consuming and often leads to confusion about availability.  With the new system, I envision an automated scheduling feature that allows me to easily assign shifts based on bookings and staff availability. This would streamline the process and help ensure we have adequate coverage during busy times.  As for staff access, I’d like to provide employees with limited access to view their schedules and appointment details. However, only I should have the ability to modify the master schedule and manage staff assignments. This way, we can maintain control while giving staff the information they need.

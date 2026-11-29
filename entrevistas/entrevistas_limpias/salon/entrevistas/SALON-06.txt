@@ -1,0 +1,83 @@
+[M001] Participante
+Hello
+
+[M002] Entrevistador
+Hello! Thank you for joining me today. Could you start by telling me a little about your business and the project you're currently working on?
+
+[M003] Participante
+I have a Hair salon. we have different services, some are only available by booking an appointment. As of right now we do not use any software to keep track of the work schedule for the employees or for the booked appointments
+
+[M004] Entrevistador
+Thank you for sharing that. Could you tell me more about the services you offer at your hair salon and which specific ones require appointments? This will help us understand your needs better.
+
+[M005] Participante
+manicure and facials require an appointment. For hair cutting, colouring, styling, washing, blow-drying or stylee-cutting an appointment is not needed but possible
+
+[M006] Entrevistador
+Great, that clarifies the services. How do you currently manage employee schedules and appointments? Are there any specific challenges you're facing with the current method that you'd like to address with software?
+
+[M007] Participante
+right now i use a reservation diary, in there are also the working schedules noted. I do them every week by hand. If someone wantss to book an appointment the availabilty is checked in the diary and noted down if possible
+
+[M008] Entrevistador
+It sounds like a lot of manual work. Are there any particular problems or inefficiencies you face with this method, such as double bookings or scheduling conflicts? Additionally, how do you currently communicate the schedule to your employees?
+
+[M009] Participante
+Right now i have 8 fulltime employees and 4 part time employees. Making sure that everyone has enough/ not to much hours is complicsted an time consuming.
+
+[M010] Entrevistador
+I see, balancing employee hours can definitely be challenging. In terms of managing appointments and work schedules, are there any specific features or capabilities you would like the new software to have? For example, automatic scheduling, employee availability tracking, or customer notifications?
+
+[M011] Participante
+with the system i wnat to be able to allocate the staff acoording to demand, so that noone is at the salon unnecessary or overworked because of shortstaffing. RIght now the days keeping is recorded in a cashbook which i have to give to the accounting, if thos would be manageable by the software, so the accountant can work more efficiently
+
+[M012] Entrevistador
+Thank you for outlining those needs. Just to clarify, would you want the software to integrate directly with your accounting system, or would you prefer it to generate reports and then have those reports used by your accountant? Also, are there any other business processes you'd like the software to help with besides scheduling and accounting?
+
+[M013] Participante
+the records should be send per email to the accountant. Another helpfil option would be the possibility to keep an eye on supplies
+
+[M014] Entrevistador
+Noted. For managing supplies, do you want the software to track inventory levels, alert you when stock is low, or even manage orders from suppliers? How do you manage your supply level presently?
+
+[M015] Participante
+roght now i have a book which i update once a week and then place orders with the supliers
+
+[M016] Entrevistador
+Understood. Would you be interested in an automated inventory tracking feature that updates in real-time and possibly even allows you to reorder supplies directly through the software? Additionally, how do you currently determine the right time to reorder, and would you like any analytics or forecasting features to assist in this area?
+
+[M017] Participante
+i would prefer to be able to reorder through teh software but not automated, maybe with an alert whe sokmething runs kow
+
+[M018] Entrevistador
+That's a good approach for maintaining control over your orders while also staying informed. Regarding the employees, do you have any specific requirements for their interaction with the system? For example, would you like them to have personal logins to check their schedules, request time off, or view their hours worked?
+
+[M019] Participante
+yess taht would be helpful
+
+[M020] Entrevistador
+Great, providing employees with personal logins can enhance accessibility and communication. Lastly, do you have any preferences regarding how customers interact with the appointment booking system? For instance, would you like a customer-facing app or web portal where they can book, modify, or cancel appointments?
+
+[M021] Participante
+yes a website for reservation would be ideal, but the employees need to be able to enter appointments to, in case someone calls and makes a reservation that way
+
+[M022] Entrevistador
+That makes sense for accommodating both online and phone-in reservations. In terms of customer interaction, would you like any additional features, such as appointment reminders, loyalty programs, or feedback collection?
+
+[M023] Participante
+no thank you
+
+[M024] Entrevistador
+Understood. Do you have any particular budget constraints, or have you considered whether you'd prefer a cloud-based solution or a locally installed one?
+
+[M025] Participante
+cloud based is good as i am possible to keep track at home that way
+
+[M026] Entrevistador
+A cloud-based solution sounds like it would offer the flexibility you need. To help us better tailor the solution, are there any other specific requirements or concerns you have that we haven’t covered yet?
+
+[M027] Participante
+no the time is running out i have ot go
+
+[M028] Entrevistador
+Thank you for your time and for sharing your needs with me. If you have any more questions or additional requirements in the future, feel free to reach out. Have a great day!

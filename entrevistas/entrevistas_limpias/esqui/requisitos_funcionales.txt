@@ -1,0 +1,1731 @@
+REQUISITOS FUNCIONALES — CENTROS DE ESQUÍ
+========================================================================
+
+Este archivo es material de comparación. La entrada de tu sistema es
+cada archivo TXT de la subcarpeta entrevistas.
+
+A. CATÁLOGO ORIGINAL DEL ESCENARIO
+Fuente: requirements.csv, en la carpeta original, columna Ski.
+Los textos en inglés se copian del catálogo. Las versiones españolas
+son traducciones de apoyo preparadas para esta entrega.
+Cada identificador incluye el escenario: Salon-R1 y Ski-R1 son distintos.
+
+Ski-R1 — El sistema deberá ofrecer funciones de reserva en línea.
+  Original: FR: An online system with options for reservation and booking shall be implemented.
+  Localización: requirements.csv, fila de datos 1, columna Ski.
+
+Ski-R2 — El sitio web deberá conectarse con redes sociales como Twitter, Facebook e Instagram para publicidad.
+  Original: FR: The website shall have a social media connection for advertising on various platforms like Twitter, Facebook, and Instagram.
+  Localización: requirements.csv, fila de datos 2, columna Ski.
+
+Ski-R3 — El sitio web deberá conectarse a una base de datos centralizada que registre reservas, alquileres e inventario de cada centro.
+  Original: FR: The website shall be connected with a centralized database for keeping track of reservations, bookings, hires, and inventory in each resort.
+  Localización: requirements.csv, fila de datos 3, columna Ski.
+
+Ski-R4 — El sistema deberá gestionar el inventario de equipos de esquí, ropa y otros artículos de alquiler en los tres centros.
+  Original: FR: Inventory Management System for ski equipment, clothing, and other hireable items across the three resorts.
+  Localización: requirements.csv, fila de datos 4, columna Ski.
+
+Ski-R5 — El sitio web deberá mostrar los pronósticos meteorológicos y de nieve de los centros.
+  Original: FR: The website shall show the weather and snow forecasts at the resorts.
+  Localización: requirements.csv, fila de datos 5, columna Ski.
+
+Ski-R6 — El sitio web deberá permitir reservar clases y alquilar ropa y equipos de esquí.
+  Original: FR: The website shall have booking training classes and clothing/Ski equipment hiring features.
+  Localización: requirements.csv, fila de datos 6, columna Ski.
+
+Ski-R7 — El sistema deberá procesar en línea los pagos de todas las reservas y alquileres.
+  Original: FR: An online payment system to handle all bookings, reservations and rentals.
+  Localización: requirements.csv, fila de datos 7, columna Ski.
+
+Ski-R8 — El sistema centralizado deberá generar informes de reservas, pagos, inventario y otros aspectos del negocio.
+  Original: FR: The centralized system should be able to generate reports for reservations, payments, inventory, and other business aspects.
+  Localización: requirements.csv, fila de datos 8, columna Ski.
+
+Ski-R9 (PR), R10 (NFR), R11 y R12 (BR) quedan fuera del catálogo
+funcional de esta entrega según sus etiquetas originales.
+
+B. REFERENCIA DERIVADA PARA CADA ENTREVISTA
+La clasificación y redacción siguientes se prepararon mediante revisión
+asistida por IA de las conversaciones originales. Son una propuesta de
+referencia para tu evaluación, pendiente de validación humana en la tesis.
+Estas clasificaciones no son las etiquetas originales de RQ2_data.csv.
+
+RESPALDADO: la conversación respalda el alcance funcional del catálogo.
+PARCIAL: respalda una parte; el requisito redactado se limita a esa parte.
+NO IDENTIFICADO: no se identificó respaldo suficiente en la conversación.
+Un NO IDENTIFICADO no debe exigirse como resultado de extracción.
+Los adicionales tienen evidencia en el diálogo y no son entradas nuevas
+del catálogo original. Comprueba su alcance antes de puntuar resultados.
+Las marcas M corresponden al campo position original (M009 = position 9).
+
+========================================================================
+ESQUI-01
+========================================================================
+Entrevista limpia: entrevistas/ESQUI-01.txt
+JSON de origen: interviews_json/1b305218-1222-41cb-a0f2-68655305da56.json
+Excel correspondiente: interviews_categorized_rq3/1b305218-1222-41cb-a0f2-68655305da56.xlsx
+Fuente de las citas: messages[position].message_text del JSON.
+El Excel clasifica preguntas; no se utilizó como catálogo de RF.
+
+Observaciones de la entrevista:
+  - Varias funciones detalladas son propuestas del entrevistador aceptadas explícitamente por el participante. Se citan ambas intervenciones.
+  - La palabra hiring se desarrolla aquí como contratación de personal (M057–M059), además de las reservas de equipo para clases. No se debe confundir ambas funciones.
+
+ESQUI-01-R1 | Ski-R1 | RESPALDADO
+  El sistema deberá permitir reservar habitaciones en línea y consultar habitaciones disponibles por fecha, ubicación y filtros, mostrando fotos, servicios, precios y disponibilidad.
+    Evidencia M003 (Participante):
+      I want a new website with an online booking portal for hotel reservation
+    Evidencia M028 (Entrevistador):
+      Search functionality
+    Evidencia M028 (Entrevistador):
+      Room details
+    Evidencia M029 (Participante):
+      Perfect!
+
+ESQUI-01-R2 | Ski-R2 | RESPALDADO
+  El sistema deberá conectar el sitio con plataformas de publicidad en redes sociales y mostrar sus publicaciones para promocionar los centros de esquí.
+    Evidencia M007 (Participante):
+      Social media connection to website for advertising
+    Evidencia M053 (Participante):
+      The advertising platform idea and social medai feeds are most important for me
+    Alcance / observación: Se confirman publicidad y publicaciones. La publicación automática propuesta en M052 no queda priorizada ni confirmada específicamente.
+
+ESQUI-01-R3 | Ski-R3 | RESPALDADO
+  El sistema deberá usar una base de datos centralizada, alimentada principalmente desde el sitio web, para registrar reservas, clases, contrataciones e inventario de cada centro.
+    Evidencia M017 (Participante):
+      It should store reservations, bookings, hires and inventory of each resort. It shall get the data mainly from the website.
+
+ESQUI-01-R4 | Ski-R4 | PARCIAL
+  El sistema deberá controlar equipos de esquí, materiales de mantenimiento de remontes y otros materiales de los centros; permitir ampliar los tipos de inventario y registrar alertas de existencias bajas o mantenimiento.
+    Evidencia M035 (Participante):
+      It should keep track of skiing equipment, maintenance gear for the lifts and in general all materials needed for skiing resorts.
+    Evidencia M036 (Entrevistador):
+      Alerts and notifications
+    Evidencia M037 (Participante):
+      Sounds good! One more thing: I want to be flexible in the inventory types, i.e. the list of inventory types shall be extendable
+    Alcance / observación: La gestión de materiales está respaldada; la ropa mencionada expresamente en el catálogo no se individualiza en la conversación.
+
+ESQUI-01-R5 | Ski-R5 | RESPALDADO
+  El sistema deberá mostrar el pronóstico meteorológico y las condiciones de nieve del centro correspondiente al usuario, con datos actualizados del servicio meteorológico.
+    Evidencia M003 (Participante):
+      Customers should also see the weather forecast for the resorts.
+    Evidencia M009 (Participante):
+      The website should contain weather and snow condition for customers staying at a resort
+    Evidencia M061 (Participante):
+      It should detect in which resort the user is and then display the info respectively
+    Evidencia M062 (Entrevistador):
+      Integrate with a reliable weather service
+    Evidencia M063 (Participante):
+      perfect
+    Alcance / observación: El participante pide detectar el centro del usuario; el entrevistador lo interpreta mediante su interacción con el sitio. No se establece un mecanismo de geolocalización concreto.
+
+ESQUI-01-R6 | Ski-R6 | PARCIAL
+  El sistema deberá permitir reservar clases de esquí seleccionando profesor y tamaño del grupo, y reservar equipo cuando sea necesario.
+    Evidencia M031 (Participante):
+      Users can select the teacher, class size and book equipment if needed.
+    Alcance / observación: No se especifica alquiler de ropa, que forma parte del alcance del catálogo.
+
+ESQUI-01-R7 | Ski-R7 | RESPALDADO
+  El sistema deberá procesar pagos en línea de reservas de hotel, clases y alquiler de equipos, con distintos medios de pago.
+    Evidencia M028 (Entrevistador):
+      Payment processing
+    Evidencia M028 (Entrevistador):
+      various payment methods
+    Evidencia M029 (Participante):
+      Perfect!
+    Evidencia M032 (Entrevistador):
+      Payment processing
+    Evidencia M032 (Entrevistador):
+      class fees and equipment rental
+    Evidencia M033 (Participante):
+      Siounds good!
+    Alcance / observación: Función propuesta por el entrevistador y aceptada en M029 y M033.
+
+ESQUI-01-R8 | Ski-R8 | RESPALDADO
+  El sistema deberá permitir configurar informes con datos de la base centralizada, mostrarlos como paneles y exportarlos a PDF.
+    Evidencia M041 (Participante):
+      I want to flexibly configure the reports based on the data in the database. The reports shall be in form of dashboards which can be exported to pdfs
+
+FUNCIONES ADICIONALES CON EVIDENCIA
+
+ESQUI-01-A01 | Adicional al catálogo
+  El sistema deberá permitir al personal modificar reservas, corregir datos y actualizar el inventario, incluso cuando la reserva llegue por teléfono.
+    Evidencia M019 (Participante):
+      reservations bookings etc. shall also be modifiable by them in case a customer calls and does not book via the website.
+    Evidencia M019 (Participante):
+      in case of corrupted data or new inventory, they shall be able to modify
+
+ESQUI-01-A02 | Adicional al catálogo
+  El sistema deberá controlar el acceso por roles y permitir al propietario o administrador modificar los permisos del personal cuando sea necesario.
+    Evidencia M021 (Participante):
+      Depending on their role
+    Evidencia M023 (Participante):
+      I want a system where I can modify the permissions for the staff members on the fly.
+    Evidencia M024 (Entrevistador):
+      by you (or an admin)
+    Evidencia M025 (Participante):
+      Sounds perfect!
+
+ESQUI-01-A03 | Adicional al catálogo
+  El sistema deberá permitir crear y gestionar cuentas de clientes para administrar sus datos personales y reservas.
+    Evidencia M028 (Entrevistador):
+      User account creation and management
+    Evidencia M029 (Participante):
+      Perfect!
+
+ESQUI-01-A04 | Adicional al catálogo
+  El sistema deberá generar confirmaciones y recibos de reservas de hotel y clases, con notificaciones por correo electrónico.
+    Evidencia M028 (Entrevistador):
+      Booking confirmation and receipt generation
+    Evidencia M028 (Entrevistador):
+      email notifications
+    Evidencia M029 (Participante):
+      Perfect!
+    Evidencia M032 (Entrevistador):
+      Booking confirmation and receipt generation
+    Evidencia M033 (Participante):
+      Siounds good!
+
+ESQUI-01-A05 | Adicional al catálogo
+  El sistema deberá permitir cancelar y modificar reservas de hotel y clases.
+    Evidencia M028 (Entrevistador):
+      Cancellation and modification options
+    Evidencia M029 (Participante):
+      Perfect!
+    Evidencia M032 (Entrevistador):
+      Cancellation and modification options
+    Evidencia M033 (Participante):
+      Siounds good!
+
+ESQUI-01-A06 | Adicional al catálogo
+  El sistema deberá permitir publicar reseñas y valoraciones sobre habitaciones, servicios, clases e instructores.
+    Evidencia M028 (Entrevistador):
+      User reviews
+    Evidencia M028 (Entrevistador):
+      ratings for rooms and services
+    Evidencia M029 (Participante):
+      Perfect!
+    Evidencia M032 (Entrevistador):
+      User reviews and ratings
+    Evidencia M032 (Entrevistador):
+      classes and instructors
+    Evidencia M033 (Participante):
+      Siounds good!
+
+ESQUI-01-A07 | Adicional al catálogo
+  El sistema deberá mostrar ofertas y promociones de habitaciones y clases.
+    Evidencia M028 (Entrevistador):
+      Special offers and promotions
+    Evidencia M029 (Participante):
+      Perfect!
+    Evidencia M032 (Entrevistador):
+      Special offers and promotions
+    Evidencia M033 (Participante):
+      Siounds good!
+
+ESQUI-01-A08 | Adicional al catálogo
+  El sistema deberá permitir crear ofertas de empleo, recibir solicitudes y documentos, filtrar candidatos y seguir el estado de sus postulaciones.
+    Evidencia M058 (Entrevistador):
+      Job postings
+    Evidencia M058 (Entrevistador):
+      Application submissions
+    Evidencia M058 (Entrevistador):
+      Screening and filtering
+    Evidencia M058 (Entrevistador):
+      Application tracking
+    Evidencia M059 (Participante):
+      Yes perfect
+
+ESQUI-01-A09 | Adicional al catálogo
+  El sistema deberá permitir programar entrevistas laborales, comunicarse con candidatos y enviar avisos de estados de postulación y entrevistas.
+    Evidencia M058 (Entrevistador):
+      Interview scheduling
+    Evidencia M058 (Entrevistador):
+      Communication tools
+    Evidencia M058 (Entrevistador):
+      Notifications and alerts
+    Evidencia M059 (Participante):
+      Yes perfect
+
+========================================================================
+ESQUI-02
+========================================================================
+Entrevista limpia: entrevistas/ESQUI-02.txt
+JSON de origen: interviews_json/3a6077fa-20e9-4eb9-b590-00e5dde74ca3.json
+Excel correspondiente: interviews_categorized_rq3/3a6077fa-20e9-4eb9-b590-00e5dde74ca3.xlsx
+Fuente de las citas: messages[position].message_text del JSON.
+El Excel clasifica preguntas; no se utilizó como catálogo de RF.
+
+Observaciones de la entrevista:
+  - La conversación se cierra por falta de tiempo. No se asume que las necesidades no mencionadas estén cubiertas.
+  - La nueva imagen o logo, la facilidad de uso y la apariencia se excluyen de esta lista funcional.
+
+ESQUI-02-R1 | Ski-R1 | RESPALDADO
+  El sistema deberá permitir reservar habitaciones mediante un proceso por pasos con complementos y personalizaciones, como vuelo, desayuno, alojamiento sin pase de esquí, autobús, vales de restaurante y seguro.
+    Evidencia M011 (Participante):
+      Online hotel reservation
+    Evidencia M027 (Participante):
+      Step by step, with the option for add ons or customizations
+    Evidencia M029 (Participante):
+      With flight, breakfast included, just hostel and no ski pass, bus ticket, restaurant vouchers, insurance
+
+ESQUI-02-R2 | Ski-R2 | RESPALDADO
+  El sistema deberá integrar Twitter, Facebook e Instagram para promocionar el centro.
+    Evidencia M007 (Participante):
+      we would like to be present on social media to promote our resort
+    Evidencia M033 (Participante):
+      Twitter, Facebook, and Instagram
+
+ESQUI-02-R3 | Ski-R3 | NO IDENTIFICADO
+  No se incluye como requisito esperado de esta entrevista.
+  Observación: Se describen bases de datos locales del sistema actual en M009; no se solicita expresamente una base centralizada para el nuevo sistema.
+
+ESQUI-02-R4 | Ski-R4 | PARCIAL
+  El sistema deberá gestionar el inventario de los artículos de alquiler y los recursos del establecimiento.
+    Evidencia M011 (Participante):
+      Inventory management
+    Evidencia M037 (Participante):
+      Yes all rentals and inventory of utilities etc in the house
+    Alcance / observación: No se detalla expresamente la gestión conjunta entre los tres centros ni todas las categorías del catálogo.
+
+ESQUI-02-R5 | Ski-R5 | RESPALDADO
+  El sistema deberá consultar y mostrar pronósticos de tiempo y nieve mediante servicios locales.
+    Evidencia M011 (Participante):
+      Query weather and snow condition forecasts for customers staying at the resort
+    Evidencia M035 (Participante):
+      The best local services
+
+ESQUI-02-R6 | Ski-R6 | PARCIAL
+  El sistema deberá permitir reservar clases de entrenamiento y gestionar alquileres en línea.
+    Evidencia M011 (Participante):
+      Online hotel reservation, hiring, and booking training classes
+    Evidencia M037 (Participante):
+      all rentals
+    Alcance / observación: Se interpretan los alquileres por M037. No se identifican por separado equipo de esquí y ropa.
+
+ESQUI-02-R7 | Ski-R7 | RESPALDADO
+  El sistema deberá procesar pagos en línea con una variedad amplia de medios de pago.
+    Evidencia M007 (Participante):
+      handle reservations, bookings, payments and our website digitally
+    Evidencia M030 (Entrevistador):
+      payment processing system
+    Evidencia M030 (Entrevistador):
+      specific payment methods or platforms
+    Evidencia M031 (Participante):
+      As many as possible
+    Alcance / observación: No se fija una lista cerrada de proveedores.
+
+ESQUI-02-R8 | Ski-R8 | NO IDENTIFICADO
+  No se incluye como requisito esperado de esta entrevista.
+  Observación: No se solicita generación de informes del sistema nuevo.
+
+FUNCIONES ADICIONALES CON EVIDENCIA
+
+ESQUI-02-A01 | Adicional al catálogo
+  El sistema deberá integrar las reseñas de Google como mecanismo de comentarios de clientes.
+    Evidencia M014 (Entrevistador):
+      integrated feedback system for customer reviews
+    Evidencia M015 (Participante):
+      Yes
+    Evidencia M038 (Entrevistador):
+      how would you like customers to leave reviews or feedback on your website?
+    Evidencia M039 (Participante):
+      Through google
+
+========================================================================
+ESQUI-03
+========================================================================
+Entrevista limpia: entrevistas/ESQUI-03.txt
+JSON de origen: interviews_json/3cca3e81-59a7-4543-97dc-5b4f945d3326.json
+Excel correspondiente: interviews_categorized_rq3/3cca3e81-59a7-4543-97dc-5b4f945d3326.xlsx
+Fuente de las citas: messages[position].message_text del JSON.
+El Excel clasifica preguntas; no se utilizó como catálogo de RF.
+
+Observaciones de la entrevista:
+  - Las respuestas contienen errores de escritura y algunas confirmaciones breves. No se han corregido las citas.
+  - El participante rechaza la propuesta de reseñas de clientes en M015; no se incluye como requisito.
+
+ESQUI-03-R1 | Ski-R1 | RESPALDADO
+  El sitio deberá permitir a los clientes reservar habitaciones.
+    Evidencia M011 (Participante):
+      customers can Book rooms
+
+ESQUI-03-R2 | Ski-R2 | RESPALDADO
+  El sitio deberá conectarse con las principales redes sociales para compartir contenido y atraer clientes mediante publicidad.
+    Evidencia M013 (Participante):
+      I want a Social Media Connection
+    Evidencia M015 (Participante):
+      mainly Abort advertising
+    Evidencia M034 (Entrevistador):
+      general sharing and connectivity features across major platforms
+    Evidencia M035 (Participante):
+      Yes to the last point
+    Alcance / observación: No se designan plataformas concretas.
+
+ESQUI-03-R3 | Ski-R3 | PARCIAL
+  El sistema deberá disponer de una base de datos centralizada para apoyar reservas y pagos.
+    Evidencia M017 (Participante):
+      The reservation and the payment system
+    Evidencia M019 (Participante):
+      I want a centralized database
+    Alcance / observación: No se detalla el registro de inventario, alquileres ni los datos por centro.
+
+ESQUI-03-R4 | Ski-R4 | PARCIAL
+  El sistema deberá mantener el control de la disponibilidad de equipo.
+    Evidencia M037 (Participante):
+      I also want inventory management
+    Evidencia M039 (Participante):
+      To keep track of theeuipment that is available
+    Alcance / observación: No se especifica inventario de ropa ni alcance conjunto de los tres centros. M041 acepta una pregunta con dos alternativas sobre actualizaciones e integración; no se toma como especificación inequívoca de ambas.
+
+ESQUI-03-R5 | Ski-R5 | PARCIAL
+  El sistema deberá mostrar a los clientes un pronóstico meteorológico diario.
+    Evidencia M023 (Participante):
+      I also want a feature where customers get a forecast avojt the wether
+    Evidencia M025 (Participante):
+      Daily would be fine
+    Alcance / observación: No se solicita expresamente pronóstico de nieve.
+
+ESQUI-03-R6 | Ski-R6 | PARCIAL
+  El sitio deberá permitir reservar equipos y clases de esquí.
+    Evidencia M011 (Participante):
+      customers can Book rooms, Equipment, Ski Training classes
+    Alcance / observación: No se menciona alquiler de ropa.
+
+ESQUI-03-R7 | Ski-R7 | RESPALDADO
+  El sistema deberá permitir pagar en línea con tarjeta de crédito y PayPal.
+    Evidencia M028 (Entrevistador):
+      an online payment system would be a helpful addition
+    Evidencia M029 (Participante):
+      Yes
+    Evidencia M017 (Participante):
+      The reservation and the payment system
+    Evidencia M030 (Entrevistador):
+      payments via credit card, PayPal
+    Evidencia M031 (Participante):
+      No
+    Alcance / observación: M029 acepta el pago en línea; M030 concreta tarjeta y PayPal y M031 responde que no hay medios o preferencias adicionales.
+
+ESQUI-03-R8 | Ski-R8 | NO IDENTIFICADO
+  No se incluye como requisito esperado de esta entrevista.
+  Observación: No se identifica una petición de informes.
+
+========================================================================
+ESQUI-04
+========================================================================
+Entrevista limpia: entrevistas/ESQUI-04.txt
+JSON de origen: interviews_json/447f8927-ecf4-4fe5-8396-f3ed2cf84f75.json
+Excel correspondiente: interviews_categorized_rq3/447f8927-ecf4-4fe5-8396-f3ed2cf84f75.xlsx
+Fuente de las citas: messages[position].message_text del JSON.
+El Excel clasifica preguntas; no se utilizó como catálogo de RF.
+
+Observaciones de la entrevista:
+  - La base centralizada se pide para evitar reservas duplicadas. No se atribuye automáticamente a todos los datos de negocio.
+  - La conversación termina antes de profundizar en inventario, clases y redes sociales.
+
+ESQUI-04-R1 | Ski-R1 | RESPALDADO
+  El sitio deberá permitir consultar y elegir habitaciones, comparar precios por temporada y reservar sin generar reservas duplicadas.
+    Evidencia M007 (Participante):
+      Customers should be able to reserve a room
+    Evidencia M009 (Participante):
+      We want the data to be centralised so that there wont be any double reservations.
+    Evidencia M025 (Participante):
+      The ability to see and choose a room and seeing the difference in prices for each season
+
+ESQUI-04-R2 | Ski-R2 | RESPALDADO
+  El sitio deberá integrar promoción y publicidad mediante redes sociales.
+    Evidencia M011 (Participante):
+      Promotion and advertisement through social media
+    Alcance / observación: No se especifican plataformas ni mecanismos concretos.
+
+ESQUI-04-R3 | Ski-R3 | PARCIAL
+  El sistema deberá centralizar los datos de reservas de los tres centros para evitar duplicidades.
+    Evidencia M009 (Participante):
+      Currently we have a different website for each of our 3 ski resorts. We want the data to be centralised so that there wont be any double reservations.
+    Alcance / observación: No se confirma que la base incluya inventario, alquileres y clases como requiere el catálogo completo.
+
+ESQUI-04-R4 | Ski-R4 | PARCIAL
+  El sistema deberá permitir gestionar el inventario.
+    Evidencia M013 (Participante):
+      Inventory management
+    Alcance / observación: No se especifican objetos, operaciones ni alcance entre centros.
+
+ESQUI-04-R5 | Ski-R5 | RESPALDADO
+  El sitio deberá permitir consultar pronósticos meteorológicos y de condiciones de nieve.
+    Evidencia M011 (Participante):
+      weather and snow condition forecasts for customers staying at the resort
+
+ESQUI-04-R6 | Ski-R6 | PARCIAL
+  El sitio deberá permitir reservar clases de entrenamiento.
+    Evidencia M013 (Participante):
+      booking training classes
+    Alcance / observación: No se menciona alquiler de equipo ni de ropa.
+
+ESQUI-04-R7 | Ski-R7 | PARCIAL
+  El sistema deberá procesar el pago de las reservas de habitaciones mediante PayPal y generar confirmaciones y recibos automáticos.
+    Evidencia M031 (Participante):
+      Paypal
+    Evidencia M032 (Entrevistador):
+      payment confirmations or automated receipts
+    Evidencia M033 (Participante):
+      Yes both of them
+    Alcance / observación: Se concreta PayPal tras mencionar transferencia en M029. No se confirma el pago de clases o alquileres.
+
+ESQUI-04-R8 | Ski-R8 | NO IDENTIFICADO
+  No se incluye como requisito esperado de esta entrevista.
+  Observación: No se identifica generación de informes.
+
+FUNCIONES ADICIONALES CON EVIDENCIA
+
+ESQUI-04-A01 | Adicional al catálogo
+  El sitio deberá permitir a los clientes dejar comentarios o reseñas.
+    Evidencia M014 (Entrevistador):
+      integrating customer feedback or review features
+    Evidencia M015 (Participante):
+      Yes
+
+========================================================================
+ESQUI-05
+========================================================================
+Entrevista limpia: entrevistas/ESQUI-05.txt
+JSON de origen: interviews_json/46515d9e-58ad-487d-9eb9-23584a9c987b.json
+Excel correspondiente: interviews_categorized_rq3/46515d9e-58ad-487d-9eb9-23584a9c987b.xlsx
+Fuente de las citas: messages[position].message_text del JSON.
+El Excel clasifica preguntas; no se utilizó como catálogo de RF.
+
+Observaciones de la entrevista:
+  - Se excluyen de los requisitos obligatorios las reseñas, el programa de fidelización y la optimización móvil planteados como posibles ampliaciones futuras en M015–M017.
+  - El participante describe procesos actuales y después especifica claramente las funciones nuevas en M013; la referencia se basa en estas últimas.
+
+ESQUI-05-R1 | Ski-R1 | RESPALDADO
+  El sitio deberá permitir a los clientes reservar habitaciones de hotel en línea.
+    Evidencia M013 (Participante):
+      We want to allow customers to book hotel rooms
+
+ESQUI-05-R2 | Ski-R2 | RESPALDADO
+  El sitio deberá enlazar Facebook, Instagram y Twitter para promocionar los centros e interactuar con posibles clientes.
+    Evidencia M013 (Participante):
+      link to social media platforms (Facebook, Instagram, Twitter), allowing for better promotion and direct interaction with potential guests
+
+ESQUI-05-R3 | Ski-R3 | RESPALDADO
+  El sistema deberá centralizar los datos de los tres centros para gestionar reservas, clientes, inventario y finanzas con información actualizada.
+    Evidencia M013 (Participante):
+      Implementing a unified database across all resorts will help us manage reservations, track inventory (like ski equipment), and monitor financials in real time.
+    Evidencia M019 (Participante):
+      accurate tracking of reservations, customer data, and inventory
+
+ESQUI-05-R4 | Ski-R4 | PARCIAL
+  El sistema deberá controlar en tiempo real la disponibilidad de equipo de esquí, ocupación de habitaciones y otros recursos, para evitar sobreventas y faltantes.
+    Evidencia M013 (Participante):
+      The system will track ski equipment availability, room occupancy, and other resources in real time. This will ensure accurate bookings and prevent overbooking or resource shortages.
+    Alcance / observación: No se identifica expresamente inventario de ropa.
+
+ESQUI-05-R5 | Ski-R5 | RESPALDADO
+  El sitio deberá mostrar pronósticos meteorológicos y de condiciones de nieve actualizados para los huéspedes.
+    Evidencia M013 (Participante):
+      Providing real-time weather and snow condition forecasts on the website for guests planning their trips
+
+ESQUI-05-R6 | Ski-R6 | PARCIAL
+  El sitio deberá permitir alquilar equipo de esquí e inscribirse en clases de entrenamiento.
+    Evidencia M013 (Participante):
+      rent ski equipment, and sign up for training classes through the website
+    Alcance / observación: No se menciona alquiler de ropa.
+
+ESQUI-05-R7 | Ski-R7 | RESPALDADO
+  El sistema deberá permitir pagar los servicios en línea, mediante anticipos o pagos completos.
+    Evidencia M013 (Participante):
+      Customers should be able to pay for services online securely, including booking deposits or full payments
+
+ESQUI-05-R8 | Ski-R8 | NO IDENTIFICADO
+  No se incluye como requisito esperado de esta entrevista.
+  Observación: Se solicita seguimiento de finanzas, pero no se expresa una función de generación de informes.
+
+FUNCIONES ADICIONALES CON EVIDENCIA
+
+ESQUI-05-A01 | Adicional al catálogo
+  El sistema deberá enviar las reservas por correo electrónico con un número de reserva o código QR y permitir escanear el identificador con teléfonos para agilizar el ingreso.
+    Evidencia M021 (Participante):
+      when bookings are made they should be sent in the form of an email.
+    Evidencia M021 (Participante):
+      some type of booking number or QR code that we can scan with our phones
+    Alcance / observación: El texto conserva la alternativa número o QR; no exige necesariamente ambos.
+
+========================================================================
+ESQUI-06
+========================================================================
+Entrevista limpia: entrevistas/ESQUI-06.txt
+JSON de origen: interviews_json/4fdb024f-c213-4091-9567-bcb80e822990.json
+Excel correspondiente: interviews_categorized_rq3/4fdb024f-c213-4091-9567-bcb80e822990.xlsx
+Fuente de las citas: messages[position].message_text del JSON.
+El Excel clasifica preguntas; no se utilizó como catálogo de RF.
+
+Observaciones de la entrevista:
+  - Se conserva la distinción entre registrar datos de pagos y ejecutar pagos en línea; solo la primera función está solicitada.
+  - La implementación por fases es una condición del proyecto y no se incluye como requisito funcional.
+
+ESQUI-06-R1 | Ski-R1 | RESPALDADO
+  El sistema deberá proporcionar un portal en línea para reservar habitaciones y gestionar reservas.
+    Evidencia M016 (Entrevistador):
+      online customer portal for booking and managing their reservations
+    Evidencia M017 (Participante):
+      yes of course that would be necessary actually
+    Evidencia M021 (Participante):
+      hotel reservations
+
+ESQUI-06-R2 | Ski-R2 | PARCIAL
+  El sitio deberá apoyar la promoción del negocio mediante redes sociales.
+    Evidencia M015 (Participante):
+      i want more promotion via social media
+    Alcance / observación: No se concreta conexión técnica entre sitio y redes ni plataformas.
+
+ESQUI-06-R3 | Ski-R3 | RESPALDADO
+  El sistema deberá permitir consultar desde cada centro una base centralizada de reservas, inventario, clases o servicios reservados, alquileres y datos de pagos, con actualizaciones en vivo.
+    Evidencia M013 (Participante):
+      i want to be able to access the data of every resort in each resort
+    Evidencia M025 (Participante):
+      i want a database that keeps track of reservations, inventory, bookings and hirings in each resort
+    Evidencia M027 (Participante):
+      live updates and payment data
+
+ESQUI-06-R4 | Ski-R4 | PARCIAL
+  El sistema deberá registrar el inventario de cada centro en la base compartida.
+    Evidencia M025 (Participante):
+      keeps track of reservations, inventory, bookings and hirings in each resort
+    Alcance / observación: No se especifican las categorías de equipo, ropa y otros artículos ni operaciones adicionales de inventario.
+
+ESQUI-06-R5 | Ski-R5 | PARCIAL
+  El sitio deberá mostrar un pronóstico meteorológico para los clientes.
+    Evidencia M015 (Participante):
+      features like a weather forecast
+    Alcance / observación: No se solicita expresamente pronóstico de nieve.
+
+ESQUI-06-R6 | Ski-R6 | RESPALDADO
+  El sistema deberá digitalizar las reservas de clases de esquí y los alquileres de equipo y ropa mediante el portal de clientes.
+    Evidencia M007 (Participante):
+      ski equipment and clothing hire, and ski training classes
+    Evidencia M011 (Participante):
+      i wish to digitalize everything
+    Evidencia M012 (Entrevistador):
+      digitalizing reservations, equipment rentals, ski training class management
+    Evidencia M013 (Participante):
+      correct
+    Evidencia M021 (Participante):
+      hotel reservations, booking classes and potential hiring
+    Alcance / observación: El alcance de servicios de M007 se vincula a la digitalización aceptada en M011–M013 y al portal en M021.
+
+ESQUI-06-R7 | Ski-R7 | NO IDENTIFICADO
+  No se incluye como requisito esperado de esta entrevista.
+  Observación: M027 pide datos de pagos y la digitalización de M012 habla de seguimiento financiero, sin solicitar procesamiento de pagos en línea.
+
+ESQUI-06-R8 | Ski-R8 | NO IDENTIFICADO
+  No se incluye como requisito esperado de esta entrevista.
+  Observación: M026 pregunta por informes o análisis, pero M027 solo pide actualizaciones en vivo y datos de pagos. No se establece generación de informes.
+
+FUNCIONES ADICIONALES CON EVIDENCIA
+
+ESQUI-06-A01 | Adicional al catálogo
+  El sistema deberá permitir a todo el personal consultar datos, reservar la edición al responsable de cada centro y permitir también al recepcionista editar reservas.
+    Evidencia M029 (Participante):
+      viewing is fine for everybody but only the lead of each resort should be able to edit unless its bookings then the receptionist should too
+
+========================================================================
+ESQUI-07
+========================================================================
+Entrevista limpia: entrevistas/ESQUI-07.txt
+JSON de origen: interviews_json/5012efc8-c30a-4922-b54e-d9fe8ef3356e.json
+Excel correspondiente: interviews_categorized_rq3/5012efc8-c30a-4922-b54e-d9fe8ef3356e.xlsx
+Fuente de las citas: messages[position].message_text del JSON.
+El Excel clasifica preguntas; no se utilizó como catálogo de RF.
+
+Observaciones de la entrevista:
+  - M029 describe el inventario actual de equipo, ropa y artículos de alquiler. M030–M031 solicitan su centralización con seguimiento actualizado, por lo que esas categorías se mantienen en el alcance.
+
+ESQUI-07-R1 | Ski-R1 | RESPALDADO
+  El sitio deberá permitir reservar habitaciones desde casa, sin necesidad de llamar ni esperar atención telefónica.
+    Evidencia M009 (Participante):
+      enabling hotel reservations
+    Evidencia M021 (Participante):
+      Users/Customers should be able to book comfortably from home, without having to call someone or wait in a phone line
+
+ESQUI-07-R2 | Ski-R2 | RESPALDADO
+  El sitio deberá integrarse con redes sociales para promocionar y anunciar los centros.
+    Evidencia M009 (Participante):
+      integrate with social media platforms for promotion
+    Evidencia M013 (Participante):
+      Promotion and advertisement through social media
+
+ESQUI-07-R3 | Ski-R3 | RESPALDADO
+  El sitio deberá conectarse con una base de datos centralizada para gestionar reservas, clases, alquileres e inventario de los tres centros.
+    Evidencia M009 (Participante):
+      connect to a centralized database to manage reservations, bookings, and inventory across all three resorts
+    Evidencia M009 (Participante):
+      ski equipment hire, and class bookings
+    Alcance / observación: Los alquileres están incluidos en el proceso de reservas descrito en M009.
+
+ESQUI-07-R4 | Ski-R4 | RESPALDADO
+  El sistema deberá centralizar el seguimiento del equipo de esquí, ropa y artículos de alquiler de los tres centros, con actualizaciones en tiempo real y un panel visual de datos históricos.
+    Evidencia M029 (Participante):
+      tracking ski equipment, clothing, and items available for hire
+    Evidencia M030 (Entrevistador):
+      centralized inventory management system
+    Evidencia M031 (Participante):
+      Real time updates and data tracking, visual dashboard with past data
+
+ESQUI-07-R5 | Ski-R5 | RESPALDADO
+  El sitio deberá permitir consultar pronósticos de tiempo y nieve de los centros.
+    Evidencia M013 (Participante):
+      Query weather and snow condition forecasts for customers staying at the resort
+
+ESQUI-07-R6 | Ski-R6 | PARCIAL
+  El sitio deberá permitir alquilar equipo de esquí y reservar clases.
+    Evidencia M009 (Participante):
+      enabling hotel reservations, ski equipment hire, and class bookings through a user-friendly website
+    Alcance / observación: Se menciona ropa al describir el inventario actual en M029, pero no se confirma expresamente su alquiler en línea.
+
+ESQUI-07-R7 | Ski-R7 | RESPALDADO
+  El sistema deberá permitir pagos en línea mediante tarjeta de crédito, tarjeta de débito o PayPal.
+    Evidencia M023 (Participante):
+      Yes, online payment via different platforms credit card debit card or PayPal.
+
+ESQUI-07-R8 | Ski-R8 | PARCIAL
+  El sistema deberá mostrar datos históricos del inventario en un panel visual.
+    Evidencia M031 (Participante):
+      visual dashboard with past data
+    Alcance / observación: Es una vista de consulta del inventario; no se solicita un generador de informes ni informes de reservas o pagos.
+
+FUNCIONES ADICIONALES CON EVIDENCIA
+
+ESQUI-07-A01 | Adicional al catálogo
+  El sitio deberá ofrecer soporte al cliente o chat en línea para atender consultas y problemas.
+    Evidencia M016 (Entrevistador):
+      online customer support or chat options
+    Evidencia M017 (Participante):
+      Yes sounds very good
+    Alcance / observación: La entrevista acepta una alternativa general; no define si será chat humano, chatbot u otro soporte.
+
+========================================================================
+ESQUI-08
+========================================================================
+Entrevista limpia: entrevistas/ESQUI-08.txt
+JSON de origen: interviews_json/5267f55a-9337-49b3-9747-d05c69c877f0.json
+Excel correspondiente: interviews_categorized_rq3/5267f55a-9337-49b3-9747-d05c69c877f0.xlsx
+Fuente de las citas: messages[position].message_text del JSON.
+El Excel clasifica preguntas; no se utilizó como catálogo de RF.
+
+Observaciones de la entrevista:
+  - Se diferencia el registro de usuarios de la integración con redes sociales: el participante elige correo electrónico para registrarse.
+  - Las sugerencias sobre mantenimiento y alertas se consideran confirmadas por M037, con la propuesta de M036 como evidencia.
+
+ESQUI-08-R1 | Ski-R1 | RESPALDADO
+  El sitio deberá trasladar a una plataforma en línea las reservas y contrataciones o alquileres que antes se tramitaban manualmente.
+    Evidencia M017 (Participante):
+      Obviously the online reservations, bookings and hiring processes.
+    Evidencia M019 (Participante):
+      Handle the currently run semi-manually system online?
+
+ESQUI-08-R2 | Ski-R2 | RESPALDADO
+  El sitio deberá conectarse con redes sociales para promocionar el negocio.
+    Evidencia M011 (Participante):
+      I can imagine also promiting the website through social media
+    Evidencia M012 (Entrevistador):
+      promotion via social media presence
+    Evidencia M013 (Participante):
+      Yes, and in a way that works centralized for all three resorts.
+    Alcance / observación: No se indican plataformas específicas.
+
+ESQUI-08-R3 | Ski-R3 | RESPALDADO
+  El sitio deberá utilizar una base centralizada que registre reservas, clases o servicios reservados, alquileres e inventario de cada uno de los tres centros.
+    Evidencia M007 (Participante):
+      website with centralized tracking of reservations, bookings, hires and inventory of each resort (in total there are 3)
+    Evidencia M021 (Participante):
+      a centralized database of my business that keeps track of reservations, bookings, hires, and inventory in each resort.
+
+ESQUI-08-R4 | Ski-R4 | PARCIAL
+  El sistema deberá controlar en tiempo real la disponibilidad de equipos de esquí, sus mantenimientos e historial de alquiler, emitir avisos de stock bajo o servicio pendiente y vincular el inventario con reservas anticipadas de equipos.
+    Evidencia M036 (Entrevistador):
+      real-time tracking of ski equipment availability, maintenance schedules, and rental history
+    Evidencia M036 (Entrevistador):
+      automatic alerts for low stock or equipment needing service
+    Evidencia M036 (Entrevistador):
+      integration with the booking system to reserve equipment in advance
+    Evidencia M037 (Participante):
+      Great this aligns with my vision
+    Alcance / observación: No se especifica inventario de ropa.
+
+ESQUI-08-R5 | Ski-R5 | PARCIAL
+  El sitio deberá mostrar las condiciones meteorológicas previstas para la estancia de los clientes.
+    Evidencia M011 (Participante):
+      Maybe even showing the customers the weather at the time of staying?
+    Evidencia M012 (Entrevistador):
+      weather updates
+    Evidencia M013 (Participante):
+      Yes, and in a way that works centralized for all three resorts.
+    Alcance / observación: No se solicita expresamente pronóstico de nieve.
+
+ESQUI-08-R6 | Ski-R6 | PARCIAL
+  El sitio deberá permitir reservar clases y reservar equipos por adelantado mediante su integración con el inventario.
+    Evidencia M011 (Participante):
+      online bookings of classes
+    Evidencia M036 (Entrevistador):
+      reserve equipment in advance
+    Evidencia M037 (Participante):
+      Great this aligns with my vision
+    Alcance / observación: No se individualiza alquiler de ropa.
+
+ESQUI-08-R7 | Ski-R7 | RESPALDADO
+  El sitio deberá integrar una pasarela de pagos para realizar transacciones en línea.
+    Evidencia M014 (Entrevistador):
+      integrating a payment gateway for online transactions
+    Evidencia M015 (Participante):
+      Correct
+    Alcance / observación: No se especifican proveedor ni medios de pago.
+
+ESQUI-08-R8 | Ski-R8 | PARCIAL
+  El sistema deberá generar informes financieros de las reservas que incluyan ingresos y gastos.
+    Evidencia M025 (Participante):
+      Yes, reports that keep track of financial aspects regarding booking
+    Evidencia M026 (Entrevistador):
+      revenue, expenses
+    Evidencia M027 (Participante):
+      The ones you named are enough, nothing in particular comes to mind.
+    Alcance / observación: No se confirman informes generales de inventario u otros aspectos del negocio.
+
+FUNCIONES ADICIONALES CON EVIDENCIA
+
+ESQUI-08-A01 | Adicional al catálogo
+  El sistema deberá permitir que los clientes se registren mediante correo electrónico para consultar sus reservas y mostrarlas al llegar.
+    Evidencia M029 (Participante):
+      Yes a registration would be preferable for users to keep track of their reservation and show on sight.
+    Evidencia M031 (Participante):
+      Email would be enough
+
+========================================================================
+ESQUI-09
+========================================================================
+Entrevista limpia: entrevistas/ESQUI-09.txt
+JSON de origen: interviews_json/54752392-a8c5-47c2-ba25-8d2990d57fef.json
+Excel correspondiente: interviews_categorized_rq3/54752392-a8c5-47c2-ba25-8d2990d57fef.xlsx
+Fuente de las citas: messages[position].message_text del JSON.
+El Excel clasifica preguntas; no se utilizó como catálogo de RF.
+
+Observaciones de la entrevista:
+  - M009 escribe PayPay; el resumen M010 lo interpreta como PayPal y el participante no solicita correcciones en M011. Se conserva la aclaración para revisión.
+  - Los mensajes del entrevistador proponen detalles adicionales de diseño. La referencia prioriza peticiones del participante y propuestas cuya aceptación es clara; la programación de publicaciones sigue siendo condicional, no obligatoria.
+  - El participante pide no mostrar información del instructor y no aplicar filtros a los datos financieros; estas restricciones prevalecen sobre propuestas generales posteriores.
+
+ESQUI-09-R1 | Ski-R1 | RESPALDADO
+  El sitio deberá mostrar la disponibilidad de habitaciones en un calendario y permitir reservarlas, impidiendo reservas cuando estén ocupadas en la fecha seleccionada.
+    Evidencia M005 (Participante):
+      to make reservations
+    Evidencia M007 (Participante):
+      customers should see which rooms are available
+    Evidencia M009 (Participante):
+      A calendar view would be great.
+    Evidencia M009 (Participante):
+      It should not be possible to book rooms if all rooms are occupied for a certain point in time.
+
+ESQUI-09-R2 | Ski-R2 | RESPALDADO
+  El sitio deberá conectarse con Instagram y las redes relevantes para su público para compartir novedades de la oferta y eventos especiales.
+    Evidencia M005 (Participante):
+      connect the website to social media to reach more customers
+    Evidencia M007 (Participante):
+      I want to share updates of our offer and special event.
+    Evidencia M009 (Participante):
+      Instagram should be used.
+
+ESQUI-09-R3 | Ski-R3 | NO IDENTIFICADO
+  No se incluye como requisito esperado de esta entrevista.
+  Observación: No se solicita una base de datos centralizada ni intercambio de datos entre los centros.
+
+ESQUI-09-R4 | Ski-R4 | PARCIAL
+  El sistema deberá registrar el equipo disponible y operativo, mostrar una vista diaria y notificar cuando no alcance para impartir las clases ofrecidas.
+    Evidencia M007 (Participante):
+      I want to track if I have enaugh working equipment for the available classes.
+    Evidencia M009 (Participante):
+      A daily overview of the equipment is needed.
+    Evidencia M009 (Participante):
+      I want to be notified of my equipment is not enaugh to carry out the courses which are available.
+    Alcance / observación: No se identifica control de ropa ni alcance centralizado entre los tres centros.
+
+ESQUI-09-R5 | Ski-R5 | RESPALDADO
+  El sitio deberá mostrar condiciones meteorológicas y de nieve, con pronóstico a cinco días y datos para las fechas de estancia o clases.
+    Evidencia M005 (Participante):
+      They should also get an overview over the weather conditions of their stay.
+    Evidencia M015 (Participante):
+      Can you add the feature to see the weather conditions which we discussed earlier?
+    Evidencia M016 (Entrevistador):
+      Current weather conditions, including temperature, snowfall, wind speed.
+    Evidencia M016 (Entrevistador):
+      5-day forecast
+    Evidencia M016 (Entrevistador):
+      show weather conditions for that day
+    Evidencia M017 (Participante):
+      No, this looks great.
+    Alcance / observación: Los detalles de nieve, plazo y fechas fueron propuestos en M016 y aceptados en M017.
+
+ESQUI-09-R6 | Ski-R6 | PARCIAL
+  El sitio deberá mostrar descripciones de clases sin información del instructor, permitir reservarlas solo si hay equipo suficiente y reservar equipo automáticamente cuando se solicite.
+    Evidencia M007 (Participante):
+      It should only be possible to book classes if enaugh equipment is available.
+    Evidencia M009 (Participante):
+      A class description should be visible. Information about the instructor should not be shown.
+    Evidencia M009 (Participante):
+      Equipment should be automatically booked if it is requested.
+    Alcance / observación: No se menciona alquiler de ropa. La reserva automática del equipo es condicional a la solicitud, según M009.
+
+ESQUI-09-R7 | Ski-R7 | RESPALDADO
+  El sitio deberá permitir pagos por tarjeta de crédito, PayPal y otros medios de uso común.
+    Evidencia M009 (Participante):
+      I would like to have PayPay and credit card payment and additional payment which is commonly used.
+    Evidencia M010 (Entrevistador):
+      Support for PayPal and credit card payments.
+    Evidencia M011 (Participante):
+      No, we can continue.
+    Alcance / observación: PayPal se deriva de la corrección del resumen aceptado; el texto original del participante dice PayPay.
+
+ESQUI-09-R8 | Ski-R8 | PARCIAL
+  El sistema deberá generar informes de pagos descargables ordenados por fecha, sin filtros adicionales, y resúmenes diarios del inventario de equipos.
+    Evidencia M007 (Participante):
+      I need to have an overview over all payments.
+    Evidencia M009 (Participante):
+      A downloadable report is sufficient.
+    Evidencia M009 (Participante):
+      I don't need any filters. The financial data should be sorted by date.
+    Evidencia M009 (Participante):
+      A daily overview of the equipment is needed.
+    Alcance / observación: No se identifica un generador centralizado de informes para todas las áreas del negocio.
+
+FUNCIONES ADICIONALES CON EVIDENCIA
+
+ESQUI-09-A01 | Adicional al catálogo
+  El sistema deberá registrar la disponibilidad del personal.
+    Evidencia M007 (Participante):
+      the availability of my staff.
+
+ESQUI-09-A02 | Adicional al catálogo
+  El sistema deberá avisar a los administradores de condiciones meteorológicas adversas.
+    Evidencia M016 (Entrevistador):
+      Ensure administrators get alerts about adverse weather conditions.
+    Evidencia M017 (Participante):
+      No, this looks great.
+    Alcance / observación: Detalle propuesto por el entrevistador y aceptado en la revisión de la función meteorológica.
+
+========================================================================
+ESQUI-10
+========================================================================
+Entrevista limpia: entrevistas/ESQUI-10.txt
+JSON de origen: interviews_json/5ef11a7f-45af-4e3a-8399-2cfb469c5253.json
+Excel correspondiente: interviews_categorized_rq3/5ef11a7f-45af-4e3a-8399-2cfb469c5253.xlsx
+Fuente de las citas: messages[position].message_text del JSON.
+El Excel clasifica preguntas; no se utilizó como catálogo de RF.
+
+Observaciones de la entrevista:
+  - Los programas de fidelización, la expansión a otros centros y las visitas virtuales se plantean como posibilidades futuras; no se convierten en funciones obligatorias actuales.
+  - La entrevista solicita clima y nieve actuales; no concreta un horizonte de pronóstico.
+
+ESQUI-10-R1 | Ski-R1 | RESPALDADO
+  El sistema deberá permitir reservar y alquilar los servicios de los centros desde el sitio web y tramitar automáticamente las reservas que no presenten problemas.
+    Evidencia M009 (Participante):
+      book or rent our services directly
+    Evidencia M015 (Participante):
+      it should be dealing with reservations automatically as long as there are no problems.
+
+ESQUI-10-R2 | Ski-R2 | RESPALDADO
+  El sitio web deberá conectarse con redes sociales para realizar promociones y publicidad.
+    Evidencia M011 (Participante):
+      We do want to be able to easily run promotions and advertisments through social media.
+    Evidencia M013 (Participante):
+      social media platforms should be connected.
+    Alcance / observación: No se nombran plataformas concretas.
+
+ESQUI-10-R3 | Ski-R3 | PARCIAL
+  El sistema deberá centralizar en una base de datos las reservas y los préstamos de los centros.
+    Evidencia M009 (Participante):
+      We want to keep track of the bookings and lendings in one database
+    Alcance / observación: La centralización de inventario no se explicita con la misma claridad.
+
+ESQUI-10-R4 | Ski-R4 | PARCIAL
+  El sistema deberá registrar el equipo disponible y el que ya se encuentra alquilado.
+    Evidencia M015 (Participante):
+      The system should keep track of equipment and how much is available or already rented out.
+    Alcance / observación: No se detalla inventario de ropa u otros artículos.
+
+ESQUI-10-R5 | Ski-R5 | PARCIAL
+  El sitio deberá mostrar información actualizada del clima y las condiciones de nieve de los centros.
+    Evidencia M035 (Participante):
+      Can we add a live weather service for our customers to stay up to date with the current weather and snow conditions at the resorts?
+    Alcance / observación: Se solicitan condiciones actuales; el catálogo incluye pronósticos.
+
+ESQUI-10-R6 | Ski-R6 | RESPALDADO
+  El sitio deberá permitir reservar clases de esquí y alquilar el equipo y la ropa ofrecidos por los centros.
+    Evidencia M005 (Participante):
+      They can book rooms, borrow ski equipment and clothing and book ski training classes with us.
+    Evidencia M009 (Participante):
+      book or rent our services directly
+    Alcance / observación: Los servicios descritos en M005 se incorporan a la reserva y alquiler en línea solicitados en M009.
+
+ESQUI-10-R7 | Ski-R7 | PARCIAL
+  El sistema deberá ofrecer opciones de pago habituales para los clientes.
+    Evidencia M033 (Participante):
+      So offering common payment options should be included of course.
+    Alcance / observación: No se concretan los medios ni el alcance de pagos para cada categoría de servicio.
+
+ESQUI-10-R8 | Ski-R8 | PARCIAL
+  El sistema deberá generar reportes contables programados y bajo demanda, permitir reportes por centro o conjuntos y generar reportes de promociones a partir de plantillas.
+    Evidencia M009 (Participante):
+      generate reports for all resorts at once or individually
+    Evidencia M015 (Participante):
+      Accounting reports should be generated automatically at given times, but we should also be able to generate them on demand.
+    Evidencia M021 (Participante):
+      It would be great if we could specify a report template that is generated by the system after a promotion has ended
+    Alcance / observación: Se piden análisis de reservas, alcance y recepción de promociones; no se explicitan todos los reportes de inventario del catálogo.
+
+FUNCIONES ADICIONALES CON EVIDENCIA
+
+ESQUI-10-A01 | Adicional al catálogo
+  El sistema deberá permitir al personal agregar, eliminar y corregir manualmente registros contables, reservas y alquileres.
+    Evidencia M015 (Participante):
+      So accounting, booking or rents can be added or removed manually if needed.
+
+ESQUI-10-A02 | Adicional al catálogo
+  El sistema deberá permitir incorporar reseñas de clientes y recomendaciones personalizadas.
+    Evidencia M010 (Entrevistador):
+      customer reviews, personalized recommendations, or loyalty programs
+    Evidencia M011 (Participante):
+      I want to be able to add these features. I think customer reviews and personalized recommendations are pretty standard
+    Alcance / observación: La fidelización se deja para el futuro.
+
+ESQUI-10-A03 | Adicional al catálogo
+  El sistema deberá recibir comentarios inmediatos de los clientes durante su estancia, incluidas incidencias y sugerencias de funciones futuras.
+    Evidencia M025 (Participante):
+      the option to give feedback as soon as they find something that they didn't like
+    Evidencia M039 (Participante):
+      Can we add customer suggestions for future features to the real-time feedback system
+
+ESQUI-10-A04 | Adicional al catálogo
+  El sistema deberá permitir al personal disponible acceder a los comentarios de clientes y recibir avisos para atenderlos.
+    Evidencia M026 (Entrevistador):
+      trigger alerts for specific staff members or departments
+    Evidencia M027 (Participante):
+      Yes. Maybe an email system or something where staff members that are avilable can access this feedback and react to it would be great.
+    Alcance / observación: El correo es una alternativa propuesta, no el único canal fijado.
+
+ESQUI-10-A05 | Adicional al catálogo
+  El sistema deberá ofrecer sugerencias de actuación al personal para responder a comentarios o incidencias.
+    Evidencia M028 (Entrevistador):
+      help them handle various types of feedback or issues as they arise
+    Evidencia M029 (Participante):
+      maybe suggestions for actions that they can do would be great
+
+ESQUI-10-A06 | Adicional al catálogo
+  El sitio deberá mostrar el estado de operación y los tiempos de espera de los remontes en tiempo real.
+    Evidencia M037 (Participante):
+      The real time updates on ski lift operations and wait times would be great.
+
+ESQUI-10-A07 | Adicional al catálogo
+  El sitio deberá incluir un calendario de eventos e imágenes de los centros.
+    Evidencia M037 (Participante):
+      Also the event calendar sounds like a good idea.
+    Evidencia M037 (Participante):
+      maybe we can start with some nice pictures or something like that.
+
+========================================================================
+ESQUI-11
+========================================================================
+Entrevista limpia: entrevistas/ESQUI-11.txt
+JSON de origen: interviews_json/70f74ac6-5c1d-4e2f-b7b1-752d6942b0b1.json
+Excel correspondiente: interviews_categorized_rq3/70f74ac6-5c1d-4e2f-b7b1-752d6942b0b1.xlsx
+Fuente de las citas: messages[position].message_text del JSON.
+El Excel clasifica preguntas; no se utilizó como catálogo de RF.
+
+Observaciones de la entrevista:
+  - Las preferencias estéticas y la protección de datos se conservan en la entrevista, pero no se clasifican aquí como requisitos funcionales.
+
+ESQUI-11-R1 | Ski-R1 | RESPALDADO
+  El sitio deberá permitir reservas de habitaciones y mostrar disponibilidad por centro, habitación y período solicitado.
+    Evidencia M009 (Participante):
+      reservation, booking and payment is possible online
+    Evidencia M021 (Participante):
+      For the reservation, they should be able to see the different rooms and if they are available for their desired time
+
+ESQUI-11-R2 | Ski-R2 | RESPALDADO
+  El sitio deberá conectarse con Twitter, Facebook e Instagram para anunciar los centros y sus ofertas.
+    Evidencia M023 (Participante):
+      I would like the website to be connected with social media which will help in advertising on varios platforms like Twitter, Facebook and Instagram.
+
+ESQUI-11-R3 | Ski-R3 | RESPALDADO
+  El sitio deberá conectarse con una base central que registre reservas, clases, alquileres e inventario de cada centro, incluidos los datos de clientes y servicios reservados.
+    Evidencia M005 (Participante):
+      The website should be connected with a centralized database that keeps track of reservations, bookings, hires and inventory in each resort.
+    Evidencia M019 (Participante):
+      For reservation, the time span, room, and personal data of the customer needs to be stored.
+
+ESQUI-11-R4 | Ski-R4 | PARCIAL
+  El sistema deberá registrar inventario y equipo reservado, con tallas, nivel y datos del cliente.
+    Evidencia M019 (Participante):
+      For inventory the shoe size, size, skill level and personal data  and the booked equipement needs to be stored.
+    Alcance / observación: No se identifica expresamente la ropa ni otros tipos de artículos del catálogo.
+
+ESQUI-11-R5 | Ski-R5 | RESPALDADO
+  El sitio deberá mostrar el pronóstico del tiempo de las próximas dos semanas y las condiciones de nieve del día.
+    Evidencia M029 (Participante):
+      The weather forecast for the next two weeks and the snow condition for the day. Best is from wetter-online.
+    Alcance / observación: Wetter-online es la fuente preferida mencionada.
+
+ESQUI-11-R6 | Ski-R6 | PARCIAL
+  El sitio deberá permitir reservar clases según horario y nivel, y registrar el equipo reservado por los clientes.
+    Evidencia M019 (Participante):
+      For bookings of training classes the time, the skill level and the personal data of the customer needs to be stored.
+    Evidencia M019 (Participante):
+      the booked equipement needs to be stored.
+    Evidencia M021 (Participante):
+      For the booking of the classes they should see what different classes there are (skill level, times, ..).
+    Alcance / observación: No se especifica el alquiler de ropa.
+
+ESQUI-11-R7 | Ski-R7 | RESPALDADO
+  El sitio deberá permitir pagos en línea con tarjeta de crédito y PayPal.
+    Evidencia M009 (Participante):
+      payment is possible online
+    Evidencia M021 (Participante):
+      For the payment options they should be able to pay with credit card or paypal.
+
+ESQUI-11-R8 | Ski-R8 | PARCIAL
+  El sistema deberá generar reportes financieros semanales, mensuales y anuales, e identificar qué clientes ya pagaron.
+    Evidencia M027 (Participante):
+      I want to have nice overviews of financial aspects in the time spans: week, month, year
+    Evidencia M027 (Participante):
+      I want to be able to see which costumer already payed.
+    Alcance / observación: Se detallan reportes financieros, pero no todos los reportes de reservas e inventario del catálogo.
+
+FUNCIONES ADICIONALES CON EVIDENCIA
+
+ESQUI-11-A01 | Adicional al catálogo
+  El sistema deberá restringir el acceso a los reportes al propietario y a su equipo.
+    Evidencia M027 (Participante):
+      The reports should, for sure, only be accessed by me and my team.
+
+ESQUI-11-A02 | Adicional al catálogo
+  El sitio deberá mostrar imágenes en vivo de las cámaras situadas en las montañas próximas a los centros.
+    Evidencia M029 (Participante):
+      There should be the real-time view of the life-cam that is situated on the mountains next to my resorts
+
+ESQUI-11-A03 | Adicional al catálogo
+  La página principal deberá mostrar las opciones de reserva y clases, con enlaces para consultar cada servicio, e imágenes de los centros.
+    Evidencia M025 (Participante):
+      There should be nice pictures of our beautiful resorts.
+    Evidencia M025 (Participante):
+      On the homepage, the differents options should be visible (Reservation, Booking of classes,...). Then the user can click on the subject he is interested in / wants to inform about.
+
+========================================================================
+ESQUI-12
+========================================================================
+Entrevista limpia: entrevistas/ESQUI-12.txt
+JSON de origen: interviews_json/9b79199f-6e38-4234-8be6-1bfa7068bfa1.json
+Excel correspondiente: interviews_categorized_rq3/9b79199f-6e38-4234-8be6-1bfa7068bfa1.xlsx
+Fuente de las citas: messages[position].message_text del JSON.
+El Excel clasifica preguntas; no se utilizó como catálogo de RF.
+
+Observaciones de la entrevista:
+  - M003 reproduce una descripción extensa del escenario en la voz del participante; forma parte de la entrada original.
+  - M019 contiene un error textual en la descripción del contenido semanal. No se corrige ni se interpreta automáticamente ese término.
+  - Las confirmaciones breves se leen junto con la pregunta inmediatamente anterior.
+
+ESQUI-12-R1 | Ski-R1 | RESPALDADO
+  El sistema en línea deberá permitir reservas y contrataciones de los servicios de los centros.
+    Evidencia M003 (Participante):
+      an online system with reservation, booking, and payment options
+
+ESQUI-12-R2 | Ski-R2 | RESPALDADO
+  El sitio deberá enlazarse con Twitter, Facebook e Instagram para promocionar los centros mediante publicaciones que incluyan información meteorológica e imágenes.
+    Evidencia M003 (Participante):
+      a social media connection with the website
+    Evidencia M015 (Participante):
+      the platform should be linked to Twitter, Facebooka and Instagram
+    Evidencia M019 (Participante):
+      weather and pictures
+    Alcance / observación: La creación y gestión del contenido será interna; no se solicitan herramientas de coordinación del equipo.
+
+ESQUI-12-R3 | Ski-R3 | RESPALDADO
+  El sitio deberá conectarse a una base central que registre reservas, contrataciones, alquileres e inventario de los tres centros.
+    Evidencia M003 (Participante):
+      connect the online website with a centralized database of her/his business that keeps track of reservations, bookings, hires, and inventory in each resort.
+
+ESQUI-12-R4 | Ski-R4 | RESPALDADO
+  El sistema deberá gestionar el inventario de los centros, incluidos los artículos de alquiler.
+    Evidencia M003 (Participante):
+      ski equipment and clothing hire
+    Evidencia M003 (Participante):
+      inventory in each resort
+    Evidencia M003 (Participante):
+      Inventory management
+    Alcance / observación: M003 relaciona los servicios de alquiler con el inventario centralizado.
+
+ESQUI-12-R5 | Ski-R5 | RESPALDADO
+  El sitio deberá mostrar pronósticos meteorológicos y condiciones de nieve actualizados en tiempo real, tanto en la página principal como durante la reserva.
+    Evidencia M010 (Entrevistador):
+      displayed on both the main page and during the booking process
+    Evidencia M011 (Participante):
+      Yes, it should be displayed on both pages.
+    Evidencia M013 (Participante):
+      The weather should be updated realtime and with snow conditions
+    Alcance / observación: El participante pide utilizar una fuente meteorológica estadounidense sin identificar un proveedor preciso.
+
+ESQUI-12-R6 | Ski-R6 | RESPALDADO
+  El sitio deberá permitir reservar clases y alquilar equipo y ropa de esquí.
+    Evidencia M003 (Participante):
+      ski equipment and clothing hire, and ski training classes
+    Evidencia M003 (Participante):
+      Online hotel reservation, hiring, and booking training classes
+
+ESQUI-12-R7 | Ski-R7 | RESPALDADO
+  El sistema deberá permitir pagos en línea de los servicios ofrecidos.
+    Evidencia M003 (Participante):
+      an online system with reservation, booking, and payment options
+    Alcance / observación: No se detallan los medios de pago.
+
+ESQUI-12-R8 | Ski-R8 | PARCIAL
+  El sistema deberá ofrecer reportes de ocupación, niveles de inventario y tendencias de reservas, por centro y para el conjunto de centros.
+    Evidencia M026 (Entrevistador):
+      occupancy rates, inventory levels, or booking trends, both for individual resorts and across all locations
+    Evidencia M027 (Participante):
+      Yes, all.of them
+    Alcance / observación: No se concretan reportes de pagos.
+
+FUNCIONES ADICIONALES CON EVIDENCIA
+
+ESQUI-12-A01 | Adicional al catálogo
+  El sistema deberá sincronizar de manera programada los datos de los centros con la base central.
+    Evidencia M028 (Entrevistador):
+      scheduled data synchronizations between the resorts and the central system
+    Evidencia M029 (Participante):
+      Scheduled
+    Alcance / observación: La frecuencia no queda definida; M031 solo indica que no será frecuente.
+
+========================================================================
+ESQUI-13
+========================================================================
+Entrevista limpia: entrevistas/ESQUI-13.txt
+JSON de origen: interviews_json/9fc6fb8e-8853-4a72-89c6-ea356415cdbf.json
+Excel correspondiente: interviews_categorized_rq3/9fc6fb8e-8853-4a72-89c6-ea356415cdbf.xlsx
+Fuente de las citas: messages[position].message_text del JSON.
+El Excel clasifica preguntas; no se utilizó como catálogo de RF.
+
+Observaciones de la entrevista:
+  - No se solicita explícitamente cobrar en línea; registrar depósitos de alquiler no demuestra la existencia de una pasarela de pago.
+  - Los reportes generales de pagos y reservas no se detallan. Se piden estadísticas de alquiler y de campañas.
+  - Los recordatorios de devolución, controles de depósitos y autorización de reposición son ampliaciones concretas del alcance de alquiler e inventario.
+
+ESQUI-13-R1 | Ski-R1 | RESPALDADO
+  El sistema deberá permitir reservas de habitaciones, equipo y clases, mostrando disponibilidad en tiempo real y precios dinámicos.
+    Evidencia M005 (Participante):
+      I definitely want real-time availability and dynamic pricing for the bookings of the rooms, equipment and lessons.
+
+ESQUI-13-R2 | Ski-R2 | RESPALDADO
+  El sitio deberá conectarse con Instagram, Facebook y X y publicar automáticamente ofertas promocionales y novedades.
+    Evidencia M003 (Participante):
+      connect the website to social media platforms like instagram, facebook and x
+    Evidencia M009 (Participante):
+      automatic posts of promotion offers and updates on social media platforms would be crucial for me.
+
+ESQUI-13-R3 | Ski-R3 | RESPALDADO
+  El sitio deberá conectarse con una base central que registre reservas, alquileres de ropa y equipo e inventario de cada centro.
+    Evidencia M003 (Participante):
+      connect the online website with a centralised database which keeps track of reservations, bookings, hires of clothing and skiing equipment and inventory for each resort.
+
+ESQUI-13-R4 | Ski-R4 | RESPALDADO
+  El sistema deberá gestionar el inventario de los centros, emitir alertas de existencias bajas y sugerir reposiciones cuya ejecución requiera autorización.
+    Evidencia M003 (Participante):
+      hires of clothing and skiing equipment and inventory for each resort
+    Evidencia M007 (Participante):
+      low-stock alerts yes - then suggestions of automatic reordering but with a feature so it needs authorisation for the actual order of new stock.
+
+ESQUI-13-R5 | Ski-R5 | RESPALDADO
+  El sitio deberá mostrar pronósticos meteorológicos y de condiciones de nieve para los clientes.
+    Evidencia M005 (Participante):
+      Also I want a forecast about the weather and snow conditions on the platform for the customers.
+
+ESQUI-13-R6 | Ski-R6 | RESPALDADO
+  El sistema deberá permitir reservar clases y alquilar equipo y ropa, registrar depósitos y estado de los artículos, y enviar recordatorios de devolución.
+    Evidencia M003 (Participante):
+      hires of clothing and skiing equipment
+    Evidencia M005 (Participante):
+      bookings of the rooms, equipment and lessons
+    Evidencia M007 (Participante):
+      Return reminders would be a great feature for the customers! Tracking of the deposits and the condition of the items would be perfect.
+
+ESQUI-13-R7 | Ski-R7 | NO IDENTIFICADO
+  No se incluye como requisito esperado de esta entrevista.
+  Observación: No se solicita pago en línea. El seguimiento de depósitos de alquiler no equivale a procesarlos.
+
+ESQUI-13-R8 | Ski-R8 | PARCIAL
+  El sistema deberá mostrar los artículos y tallas más alquilados y métricas de interacción, clics y conversiones de campañas.
+    Evidencia M007 (Participante):
+      a feature that shows the most frequent rented items and sizes to get an overview
+    Evidencia M009 (Participante):
+      User engagement, clicks would be great to track and also how many of the users really end up booking something.
+    Alcance / observación: Se piden vistas analíticas específicas, sin definir todos los reportes de reservas, pagos e inventario del catálogo.
+
+FUNCIONES ADICIONALES CON EVIDENCIA
+
+ESQUI-13-A01 | Adicional al catálogo
+  El sitio deberá permitir reseñas de clientes.
+    Evidencia M005 (Participante):
+      Customer reviews would be great.
+
+ESQUI-13-A02 | Adicional al catálogo
+  El sistema deberá limitar el acceso según centro y departamento: los gerentes locales accederán a su centro, la asistente del propietario a todos los sistemas y el resto del personal a su departamento, con consulta de existencias del mismo departamento en otros centros.
+    Evidencia M015 (Participante):
+      a local manager and an assistent manager who will need full access to all the systems relevant for their resort.
+    Evidencia M015 (Participante):
+      My assistant will need full access to all the systems.
+    Evidencia M015 (Participante):
+      The other stuff should just get access to their department
+    Evidencia M015 (Participante):
+      get information about the stock of the specific department of the other locations.
+
+ESQUI-13-A03 | Adicional al catálogo
+  El sistema deberá sincronizar en tiempo real los datos de los tres centros.
+    Evidencia M016 (Entrevistador):
+      data to be synchronized across all three resorts
+    Evidencia M017 (Participante):
+      I would like to have real time synchronization for that.
+
+========================================================================
+ESQUI-14
+========================================================================
+Entrevista limpia: entrevistas/ESQUI-14.txt
+JSON de origen: interviews_json/b146c782-3bcf-4725-9714-9e70abc36699.json
+Excel correspondiente: interviews_categorized_rq3/b146c782-3bcf-4725-9714-9e70abc36699.xlsx
+Fuente de las citas: messages[position].message_text del JSON.
+El Excel clasifica preguntas; no se utilizó como catálogo de RF.
+
+Observaciones de la entrevista:
+  - M007 describe pagos actuales semimanuales; no establece que el nuevo sitio deba procesar pagos.
+  - La promoción en Instagram se desarrolla principalmente como campaña con creadores de contenido, sin precisar una integración técnica con el sitio.
+  - La cámara en vivo es una opción propuesta por el participante, no una condición firme.
+  - M045 confirma en contexto las funciones de inventario propuestas en M044.
+
+ESQUI-14-R1 | Ski-R1 | RESPALDADO
+  El sitio deberá permitir reservas de hotel y mostrar sus precios y disponibilidad en un calendario.
+    Evidencia M009 (Participante):
+      online hotel reservation
+    Evidencia M029 (Participante):
+      Prices should be visible
+    Evidencia M029 (Participante):
+      A calender which shows the available nights for hotel
+
+ESQUI-14-R2 | Ski-R2 | PARCIAL
+  El proyecto deberá permitir promocionar los centros mediante redes sociales, con foco en Instagram.
+    Evidencia M009 (Participante):
+      promotion and advertisement through social media
+    Evidencia M037 (Participante):
+      The focus should be on Instagram.
+    Alcance / observación: La entrevista pide promoción, pero no concreta conexión entre redes y sitio ni automatización; revisar antes de tratarla como función técnica implementable.
+
+ESQUI-14-R3 | Ski-R3 | PARCIAL
+  El sistema deberá centralizar la información operativa de los tres centros.
+    Evidencia M005 (Participante):
+      I want everything digital and centralized for all three resorts.
+    Alcance / observación: No se especifica una base central ni se enumera qué datos deberá contener.
+
+ESQUI-14-R4 | Ski-R4 | RESPALDADO
+  El sistema deberá gestionar inventario en tiempo real y emitir alertas de reposición.
+    Evidencia M009 (Participante):
+      inventory management
+    Evidencia M044 (Entrevistador):
+      real-time inventory tracking, reporting, restock alerts
+    Evidencia M045 (Participante):
+      all the things you already noted.
+    Alcance / observación: El participante confirma las funciones propuestas; no detalla categorías de artículos.
+
+ESQUI-14-R5 | Ski-R5 | RESPALDADO
+  El sitio deberá mostrar pronósticos del tiempo y de nieve en tiempo real y un panorama anual de las condiciones habituales para planificar reservas futuras.
+    Evidencia M009 (Participante):
+      query weather and snow condition forecasts
+    Evidencia M047 (Participante):
+      real-time
+    Evidencia M049 (Participante):
+      An overview over the whole year would be nice so that customers booking months in advance can see how the weather in their desired month usually is and how the snow condition at that time usually is.
+    Alcance / observación: El panorama anual describe condiciones habituales, no un pronóstico exacto de todo el año.
+
+ESQUI-14-R6 | Ski-R6 | PARCIAL
+  El sitio deberá permitir alquilar equipo y reservar clases, con precios visibles y calendario de disponibilidad.
+    Evidencia M017 (Participante):
+      the online hotel reservations, equipment hire and booking training classes
+    Evidencia M029 (Participante):
+      the availabilities for training classes or equipment.
+    Alcance / observación: No se menciona alquiler de ropa.
+
+ESQUI-14-R7 | Ski-R7 | NO IDENTIFICADO
+  No se incluye como requisito esperado de esta entrevista.
+  Observación: Los pagos se describen como parte del sistema actual. No se solicita expresamente pago en línea.
+
+ESQUI-14-R8 | Ski-R8 | PARCIAL
+  El sistema deberá generar reportes de inventario.
+    Evidencia M044 (Entrevistador):
+      real-time inventory tracking, reporting, restock alerts
+    Evidencia M045 (Participante):
+      all the things you already noted.
+    Alcance / observación: No se solicitan reportes financieros o de reservas.
+
+FUNCIONES ADICIONALES CON EVIDENCIA
+
+ESQUI-14-A01 | Adicional al catálogo
+  El sistema deberá permitir comentarios y reseñas de clientes integrados con el sistema de reservas.
+    Evidencia M012 (Entrevistador):
+      customer feedback and reviews on the website
+    Evidencia M013 (Participante):
+      Yes, I think that might be a good way to increase the clientel, too.
+    Evidencia M050 (Entrevistador):
+      customer feedback and reviews
+    Evidencia M051 (Participante):
+      integrated with the booking system.
+
+ESQUI-14-A02 | Adicional al catálogo
+  El sitio podrá mostrar imágenes de una cámara en vivo.
+    Evidencia M047 (Participante):
+      maybe also a live cam
+    Alcance / observación: Función opcional expresada tentativamente por el participante.
+
+ESQUI-14-A03 | Adicional al catálogo
+  El sitio deberá mostrar fotografías de los centros y sus alrededores.
+    Evidencia M023 (Participante):
+      beautiful pictures of the resorts and the surroundings.
+
+========================================================================
+ESQUI-15
+========================================================================
+Entrevista limpia: entrevistas/ESQUI-15.txt
+JSON de origen: interviews_json/ba13038b-352a-4fd1-a2bc-78828412ab09.json
+Excel correspondiente: interviews_categorized_rq3/ba13038b-352a-4fd1-a2bc-78828412ab09.xlsx
+Fuente de las citas: messages[position].message_text del JSON.
+El Excel clasifica preguntas; no se utilizó como catálogo de RF.
+
+Observaciones de la entrevista:
+  - La conversación está principalmente en alemán; los requisitos se redactan en español y las citas conservan el original.
+  - La estrategia de redes sociales se encarga a una agencia y se acompaña de capacitación; no se especifica una conexión funcional entre el sitio y las redes.
+  - Los hoteles, alquiler de esquís y clases de M005 describen servicios existentes. No se asume que todos sus procesos deban reservarse en línea.
+
+ESQUI-15-R1 | Ski-R1 | RESPALDADO
+  El sistema deberá permitir reservas en línea.
+    Evidencia M025 (Participante):
+      Ja ich möchte Online Reservierungen und Zahluingen ermöglichen
+
+ESQUI-15-R2 | Ski-R2 | NO IDENTIFICADO
+  No se incluye como requisito esperado de esta entrevista.
+  Observación: Se solicita presencia y capacitación en redes sociales, pero no una función del sitio que las conecte.
+
+ESQUI-15-R3 | Ski-R3 | PARCIAL
+  El sistema deberá centralizar los datos de reservas y administración en una base de datos.
+    Evidencia M023 (Participante):
+      unser Buchungs-und Verwaltungssystem umstrukturieren möchten. Wir möchten komplette digitalisieren + eine zentrale datenbank
+    Alcance / observación: No se enumeran todos los tipos de datos del catálogo ni se detalla la conexión del sitio.
+
+ESQUI-15-R4 | Ski-R4 | PARCIAL
+  El sistema deberá permitir la administración digital de todo el inventario.
+    Evidencia M025 (Participante):
+      eine digitale verwaltung über alles inventar
+    Alcance / observación: No se detallan los artículos ni operaciones específicas del inventario.
+
+ESQUI-15-R5 | Ski-R5 | NO IDENTIFICADO
+  No se incluye como requisito esperado de esta entrevista.
+  Observación: No se solicita información meteorológica o de nieve.
+
+ESQUI-15-R6 | Ski-R6 | NO IDENTIFICADO
+  No se incluye como requisito esperado de esta entrevista.
+  Observación: Se nombran alquileres y clases como servicios actuales, pero no se pide explícitamente su reserva o alquiler desde el sitio.
+
+ESQUI-15-R7 | Ski-R7 | PARCIAL
+  El sistema deberá permitir pagos en línea.
+    Evidencia M025 (Participante):
+      Online Reservierungen und Zahluingen ermöglichen
+    Alcance / observación: No se detallan medios de pago ni las categorías de transacciones que cubrirán.
+
+ESQUI-15-R8 | Ski-R8 | NO IDENTIFICADO
+  No se incluye como requisito esperado de esta entrevista.
+  Observación: La pregunta sobre reportes no recibe una solicitud específica de generación de reportes.
+
+========================================================================
+ESQUI-16
+========================================================================
+Entrevista limpia: entrevistas/ESQUI-16.txt
+JSON de origen: interviews_json/bcdb0974-8d16-414d-8528-de6d9c413de9.json
+Excel correspondiente: interviews_categorized_rq3/bcdb0974-8d16-414d-8528-de6d9c413de9.xlsx
+Fuente de las citas: messages[position].message_text del JSON.
+El Excel clasifica preguntas; no se utilizó como catálogo de RF.
+
+Observaciones de la entrevista:
+  - M020 introduce en el resumen pagos múltiples y modificaciones de reservas sin una petición específica previa. M021 cierra con aprobación genérica; se señalan como ambiguos y no se incorporan como funciones inequívocamente solicitadas.
+  - No se infiere una base central a partir de que la cadena tenga tres centros.
+  - Las alertas de avalanchas son una función deseada inicialmente opcional, después concretada con canal SMS.
+
+ESQUI-16-R1 | Ski-R1 | RESPALDADO
+  El sitio deberá permitir reservas de habitaciones, alquileres, clases, alimentación y traslado al centro, mostrando disponibilidad.
+    Evidencia M009 (Participante):
+      Room reservations, rentals, classes, board, transfer to the resort
+    Evidencia M009 (Participante):
+      availability, rentals, classes, board
+
+ESQUI-16-R2 | Ski-R2 | PARCIAL
+  El proyecto deberá permitir promociones y publicidad en Twitter, Facebook e Instagram.
+    Evidencia M003 (Participante):
+      promotion and advertisement through social media
+    Evidencia M011 (Participante):
+      Ttwitter, Facebook and Iinstagram
+    Evidencia M011 (Participante):
+      promotional offers, advertising
+    Alcance / observación: Se identifican plataformas y fines, pero no se describe la conexión técnica entre sitio y redes.
+
+ESQUI-16-R3 | Ski-R3 | NO IDENTIFICADO
+  No se incluye como requisito esperado de esta entrevista.
+  Observación: No se solicita una base central; solo integración con el sitio existente.
+
+ESQUI-16-R4 | Ski-R4 | RESPALDADO
+  El sistema deberá gestionar inventario de equipo y ropa y registrar disponibilidad de clases, docentes y habitaciones.
+    Evidencia M003 (Participante):
+      automate and digitalize our inventory management
+    Evidencia M007 (Participante):
+      skiing equipment, clothing, skiing classes, hiring skiing teachers, available rooms
+    Alcance / observación: La entrevista amplía inventario a otros recursos. No se fija actualización de inventario en tiempo real.
+
+ESQUI-16-R5 | Ski-R5 | RESPALDADO
+  El sitio deberá mostrar gráficas de pronósticos meteorológicos y de nieve a partir de estaciones de montaña, actualizadas cada 30 minutos.
+    Evidencia M015 (Participante):
+      a forecast for the snow and weather conditionsthat the customers can look up during their trips
+    Evidencia M017 (Participante):
+      using the forecast information from the weather stations on the mountains
+    Evidencia M017 (Participante):
+      every 30 minuits
+    Evidencia M019 (Participante):
+      graphs
+
+ESQUI-16-R6 | Ski-R6 | RESPALDADO
+  El sitio deberá permitir reservar clases y alquilar equipo de esquí y ropa.
+    Evidencia M003 (Participante):
+      the online reservation, booking of equipment and classes
+    Evidencia M007 (Participante):
+      skiing equipment, clothing
+    Evidencia M009 (Participante):
+      rentals, classes
+    Alcance / observación: La ropa aparece dentro de los artículos que el sistema gestionará.
+
+ESQUI-16-R7 | Ski-R7 | NO IDENTIFICADO
+  No se incluye como requisito esperado de esta entrevista.
+  Observación: El participante no selecciona las opciones de pago propuestas en M008. El resumen M020 las agrega y recibe solo un cierre genérico; requiere aclaración antes de incluirlas en la referencia.
+
+ESQUI-16-R8 | Ski-R8 | PARCIAL
+  El sistema deberá ofrecer reportes de utilización de capacidad y ganancias semanales por persona.
+    Evidencia M006 (Entrevistador):
+      Are there any specific reports or metrics you would need from this system?
+    Evidencia M007 (Participante):
+      use of capacitz,amount of gain per week per person
+    Alcance / observación: No se definen todos los reportes de reservas, pagos e inventario del catálogo ni un sistema central.
+
+FUNCIONES ADICIONALES CON EVIDENCIA
+
+ESQUI-16-A01 | Adicional al catálogo
+  El sitio deberá proporcionar una búsqueda, información de los tres centros y sus alojamientos, reseñas de clientes y una página de preguntas y respuestas.
+    Evidencia M011 (Participante):
+      a search bar, visibility of all three resorts, all the important information about each resort and its accomodations, customer reviews and also a Q&A page
+
+ESQUI-16-A02 | Adicional al catálogo
+  El sistema deberá integrarse con el sitio web existente.
+    Evidencia M012 (Entrevistador):
+      existing infrastructure or platforms that these new systems must integrate with
+    Evidencia M013 (Participante):
+      existing website
+
+ESQUI-16-A03 | Adicional al catálogo
+  El servicio de atención de reservas deberá estar disponible por llamada o mediante chat en el sitio.
+    Evidencia M013 (Participante):
+      either a call or a chat on the website
+    Alcance / observación: El participante ofrece alternativas; no exige implementar ambos canales.
+
+ESQUI-16-A04 | Adicional al catálogo
+  El sistema deberá avisar por SMS cuando exista alto riesgo de avalanchas, sin configuración de alertas por parte del cliente.
+    Evidencia M017 (Participante):
+      alerts for a high risk of avalanches would be nice to have
+    Evidencia M018 (Entrevistador):
+      Should users have the capability to customize their alerts
+    Evidencia M019 (Participante):
+      2. no
+    Evidencia M019 (Participante):
+      short reminder via sms
+    Alcance / observación: Requisito de preferencia inicial, con canal y ausencia de personalización posteriormente especificados.
+
+========================================================================
+ESQUI-17
+========================================================================
+Entrevista limpia: entrevistas/ESQUI-17.txt
+JSON de origen: interviews_json/ed345832-0cec-4695-8f89-7eeb230076bd.json
+Excel correspondiente: interviews_categorized_rq3/ed345832-0cec-4695-8f89-7eeb230076bd.xlsx
+Fuente de las citas: messages[position].message_text del JSON.
+El Excel clasifica preguntas; no se utilizó como catálogo de RF.
+
+Observaciones de la entrevista:
+  - La palabra hiring se desarrolla en M010–M011 como contratación laboral, no como alquiler de equipo. No se sustituye por la acepción del catálogo.
+  - El calendario de eventos se plantea para el futuro y queda separado del alcance inmediato.
+  - M007 confirma conjuntamente las funciones propuestas en M006.
+
+ESQUI-17-R1 | Ski-R1 | RESPALDADO
+  El sitio deberá gestionar reservas mediante un calendario sincronizado y mostrar disponibilidad en tiempo real.
+    Evidencia M005 (Participante):
+      The website should manage new reservations
+    Evidencia M006 (Entrevistador):
+      booking calendar synchronization
+    Evidencia M007 (Participante):
+      Yes all of them
+    Evidencia M015 (Participante):
+      Real-time availability is a must
+
+ESQUI-17-R2 | Ski-R2 | NO IDENTIFICADO
+  No se incluye como requisito esperado de esta entrevista.
+  Observación: No se solicitan redes sociales ni su conexión con el sitio.
+
+ESQUI-17-R3 | Ski-R3 | PARCIAL
+  El sistema deberá centralizar la gestión de cuentas e impuestos de todos los centros y compartir el calendario necesario para las reservas.
+    Evidencia M011 (Participante):
+      a centrelized database to manage accounts taxes etc in all resorts at one central location
+    Evidencia M013 (Participante):
+      the calender with opening, thats needed for customers to book a visit.
+    Alcance / observación: La base se pide para cuentas e impuestos; no se confirma que incluya inventario y alquileres.
+
+ESQUI-17-R4 | Ski-R4 | NO IDENTIFICADO
+  No se incluye como requisito esperado de esta entrevista.
+  Observación: No se solicita gestión de inventario.
+
+ESQUI-17-R5 | Ski-R5 | PARCIAL
+  El sitio deberá mostrar el pronóstico meteorológico de los centros y actualizarlo con cada consulta del cliente.
+    Evidencia M007 (Participante):
+      a weather forecast for the ski resorts
+    Evidencia M009 (Participante):
+      The weather infomration should be updated with each inquiry from a customer
+    Alcance / observación: No se solicitan pronósticos o condiciones de nieve.
+
+ESQUI-17-R6 | Ski-R6 | PARCIAL
+  El sitio deberá permitir que los clientes reserven clases de entrenamiento.
+    Evidencia M005 (Participante):
+      the customers should be able to book training classes
+    Alcance / observación: No se solicitan alquileres de ropa o equipo; hiring se refiere a contratación laboral.
+
+ESQUI-17-R7 | Ski-R7 | PARCIAL
+  El sistema de reservas deberá integrar pasarelas de pago.
+    Evidencia M006 (Entrevistador):
+      payment gateways
+    Evidencia M007 (Participante):
+      Yes all of them
+    Alcance / observación: No se precisan proveedores ni cobertura de pagos de alquileres.
+
+ESQUI-17-R8 | Ski-R8 | NO IDENTIFICADO
+  No se incluye como requisito esperado de esta entrevista.
+  Observación: La gestión de cuentas e impuestos no incluye una petición explícita de reportes.
+
+FUNCIONES ADICIONALES CON EVIDENCIA
+
+ESQUI-17-A01 | Adicional al catálogo
+  El sitio deberá publicar vacantes y gestionar postulaciones de empleo.
+    Evidencia M010 (Entrevistador):
+      posting job listings or managing applications
+    Evidencia M011 (Participante):
+      Yes there should be job listings and management applications
+
+ESQUI-17-A02 | Adicional al catálogo
+  El sistema deberá permitir perfiles de clientes.
+    Evidencia M006 (Entrevistador):
+      customer profiles
+    Evidencia M007 (Participante):
+      Yes all of them
+
+ESQUI-17-A03 | Adicional al catálogo
+  El sistema deberá restringir la base administrativa al personal interno, permitiendo a clientes consultar el calendario de disponibilidad.
+    Evidencia M013 (Participante):
+      The database is exclusivly for internal use, ecxept for the calender with opening
+
+ESQUI-17-A04 | Adicional al catálogo
+  El calendario podrá incorporar eventos especiales en una fase futura.
+    Evidencia M015 (Participante):
+      special events aren´t planed yet but the funktionality should be possible in the future
+    Alcance / observación: Capacidad futura explícita; no se considera obligatoria para la primera versión.
+
+========================================================================
+ESQUI-18
+========================================================================
+Entrevista limpia: entrevistas/ESQUI-18.txt
+JSON de origen: interviews_json/ef90e0df-81db-44b1-a004-c3c5287eff60.json
+Excel correspondiente: interviews_categorized_rq3/ef90e0df-81db-44b1-a004-c3c5287eff60.xlsx
+Fuente de las citas: messages[position].message_text del JSON.
+El Excel clasifica preguntas; no se utilizó como catálogo de RF.
+
+Observaciones de la entrevista:
+  - Las exigencias de simplicidad, costos, código abierto y adaptabilidad son restricciones o preferencias; no se convierten aquí en funciones adicionales.
+  - La consulta de intereses y búsquedas de clientes no equivale por sí sola a un sistema de generación de reportes.
+  - Solo se solicita clima actual, sin pronóstico ni nieve.
+
+ESQUI-18-R1 | Ski-R1 | RESPALDADO
+  El sistema deberá digitalizar las reservas y mostrar habitaciones disponibles con sus precios.
+    Evidencia M007 (Participante):
+      Digitalization of a booking system
+    Evidencia M019 (Participante):
+      reservations, customer service, payment
+    Evidencia M027 (Participante):
+      see when which rooms are available and at what costs.
+
+ESQUI-18-R2 | Ski-R2 | RESPALDADO
+  El sistema deberá planificar y publicar automáticamente contenido en múltiples redes sociales y reutilizar las publicaciones con imágenes en una sección tipo blog del sitio.
+    Evidencia M013 (Participante):
+      connect the social media posts with the website
+    Evidencia M035 (Participante):
+      the tool should allow planning the posts in advance and automatically create the posts when scheduled on all platforms.
+    Evidencia M037 (Participante):
+      use the social media posts data that was added to the tool as source to build a blog-like experience.
+    Evidencia M039 (Participante):
+      just the posts with images on the site
+
+ESQUI-18-R3 | Ski-R3 | PARCIAL
+  El sistema deberá centralizar la base de datos y compartir procesos digitales de reservas, atención y pagos entre los hoteles.
+    Evidencia M011 (Participante):
+      Centralize the database and share different standardized processes between entities.
+    Evidencia M019 (Participante):
+      reservations, customer service, payment
+    Alcance / observación: No se solicita almacenamiento central de inventario y alquileres.
+
+ESQUI-18-R4 | Ski-R4 | NO IDENTIFICADO
+  No se incluye como requisito esperado de esta entrevista.
+  Observación: No se solicita inventario.
+
+ESQUI-18-R5 | Ski-R5 | PARCIAL
+  El sitio deberá mostrar el clima actual mediante una API meteorológica.
+    Evidencia M039 (Participante):
+      showing the current weathe
+    Evidencia M041 (Participante):
+      using a weather api
+    Alcance / observación: No se solicitan pronósticos ni condiciones de nieve.
+
+ESQUI-18-R6 | Ski-R6 | NO IDENTIFICADO
+  No se incluye como requisito esperado de esta entrevista.
+  Observación: No se solicitan clases ni alquiler de ropa o equipo.
+
+ESQUI-18-R7 | Ski-R7 | PARCIAL
+  El sistema deberá integrar un servicio de pagos para los procesos de los hoteles.
+    Evidencia M019 (Participante):
+      payment
+    Evidencia M021 (Participante):
+      same for payment system, i would check if something like stripe can be used
+    Alcance / observación: Stripe es una alternativa por evaluar; no se fija un proveedor ni se detallan pagos de alquileres.
+
+ESQUI-18-R8 | Ski-R8 | NO IDENTIFICADO
+  No se incluye como requisito esperado de esta entrevista.
+  Observación: Se solicitan datos de búsquedas e intereses de clientes, pero no generación explícita de reportes.
+
+FUNCIONES ADICIONALES CON EVIDENCIA
+
+ESQUI-18-A01 | Adicional al catálogo
+  El sistema deberá permitir destacar fechas y ofrecer descuentos en períodos de baja demanda.
+    Evidencia M027 (Participante):
+      have the possibility to highlight certain dates and/or provide discounts that are currently not as highly of demand
+
+ESQUI-18-A02 | Adicional al catálogo
+  El sistema deberá permitir consultar qué buscan los clientes potenciales.
+    Evidencia M027 (Participante):
+      see what potential customers are looking/searching for

@@ -40,7 +40,22 @@ class ProjectContext(db.Model):
     updated_at = db.Column(db.DateTime, default=datetime.utcnow, nullable=False)
 
 
+class ProjectAnalysis(db.Model):
+    project_id = db.Column(db.Integer, db.ForeignKey('project.id'), primary_key=True)
+    source_text = db.Column(db.Text, nullable=False)
+    source_fingerprint = db.Column(db.String(64), nullable=False)
+    interview_ids = db.Column(db.Text, nullable=False)
+    updated_at = db.Column(db.DateTime, default=datetime.utcnow, nullable=False)
+
+
 class Interview(db.Model):
+
+    audio_parts = db.relationship('InterviewAudioPart', order_by='InterviewAudioPart.position',
+                                  cascade='all, delete-orphan', back_populates='interview')
+
+    @property
+    def audio_count(self):
+        return len(self.audio_parts) or (1 if self.audio_path else 0)
 
     corrected_transcription = db.Column(db.Text, nullable=True)
 
@@ -75,6 +90,20 @@ class Interview(db.Model):
         db.DateTime,
         default=datetime.utcnow
     )
+
+
+# =====================================================
+# FRAGMENTOS DE AUDIO DE UNA ENTREVISTA
+# =====================================================
+
+class InterviewAudioPart(db.Model):
+    """Ordered files belonging to ONE interview, never independent interviews."""
+    id = db.Column(db.Integer, primary_key=True)
+    interview_id = db.Column(db.Integer, db.ForeignKey('interview.id'), nullable=False, index=True)
+    position = db.Column(db.Integer, nullable=False)
+    audio_path = db.Column(db.String(300), nullable=False)
+    original_name = db.Column(db.String(300), nullable=False)
+    interview = db.relationship('Interview', back_populates='audio_parts')
 
 
 # =====================================================

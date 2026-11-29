@@ -1,0 +1,90 @@
+REFERENCIA POR ENTREVISTA — PENDIENTE DE VALIDACIÓN HUMANA
+
+Extraída de salon/requisitos_funcionales.txt, sin modificar sus enunciados,
+clasificaciones ni citas. Esta referencia fue preparada con ayuda de IA;
+no constituye todavía un documento elaborado o validado manualmente.
+
+RESPALDADO: incluir el alcance confirmado tras revisar la evidencia.
+PARCIAL: considerar solo el enunciado limitado a lo expresado.
+NO IDENTIFICADO: se conserva para trazabilidad; NO es un RF esperado.
+ADICIONALES: revisar y considerar las funciones respaldadas por el diálogo.
+Las citas se mantienen en su idioma original. No se han traducido aquí.
+Las rutas JSON y Excel parten de la carpeta entrevistas del proyecto.
+
+========================================================================
+SALON-09
+========================================================================
+Entrevista limpia: entrevistas/SALON-09.txt
+JSON de origen: interviews_json/74b37870-ca20-4a98-b279-77d4c5f8e954.json
+Excel correspondiente: interviews_categorized_rq3/74b37870-ca20-4a98-b279-77d4c5f8e954.xlsx
+Fuente de las citas: messages[position].message_text del JSON.
+El Excel clasifica preguntas; no se utilizó como catálogo de RF.
+
+Observaciones de la entrevista:
+  - La reserva directa por clientes se plantea inicialmente como ampliación futura y después se concreta; conviene confirmar la fase de implementación.
+
+SALON-09-R1 | Salon-R1 | RESPALDADO
+  El sistema deberá permitir a los clientes reservar citas.
+    Evidencia M017 (Participante):
+      A website would be nice which also works well on the mobile phone. They should choose a day, if they want in an employee and which services they want took book
+
+SALON-09-R2 | Salon-R2 | RESPALDADO
+  El sistema deberá disponer de una agenda digital para registrar las citas y la demanda de los clientes.
+    Evidencia M011 (Participante):
+      I would like to get an overview which days of the month and week have been the busiest and moreover, which hours. This could help scheduling the staff. Furthermore, I need to see which services are booked the most. An overview of the amount of each supplie that has been used would also be good
+    Evidencia M019 (Participante):
+      So they should see their schedule. They should get a notification if this schedules changes. They should have the possibility to ask for a time frime for their vacation days which I need to allow then.
+    Evidencia M021 (Participante):
+      It would be nice if the system could make a suggestion for a schedule and I could adapt it. The rest should be as described before
+
+SALON-09-R3 | Salon-R3 | PARCIAL
+  El sistema deberá preparar un informe para el contador sin darle acceso al sistema.
+    Evidencia M015 (Participante):
+      I want to send the accountant only a report, so he does not need any access. For now, only I will need access. However, it would be nice if the customer could schedule their appointments themselves in the long run. And the employees should be able to use it too for scheduling their vacation days etc
+    Alcance / observación: No se especifica envío por correo electrónico.
+
+SALON-09-R4 | Salon-R4 | RESPALDADO
+  El sistema de reservas deberá recopilar datos para el análisis del negocio y presentarlos en informes.
+    Evidencia M011 (Participante):
+      I would like to get an overview which days of the month and week have been the busiest and moreover, which hours. This could help scheduling the staff. Furthermore, I need to see which services are booked the most. An overview of the amount of each supplie that has been used would also be good
+
+SALON-09-R5 | Salon-R5 | PARCIAL
+  El sistema deberá mostrar los suministros disponibles y cuáles se están agotando.
+    Evidencia M003 (Participante):
+      I have a hair dresser salon withe twelve employees and a lot of costumers. Due to the thriving business, I want to do certain processes digtial to become more efficient. These involve my booking systems for making appointments, recordings receipts, expenses and mor data related to book keeping and the tracking of my supplies. Moreover, the system should create reports so I can discover problems or sub processes which can be done more efficiently.
+    Evidencia M009 (Participante):
+      These are recorded into another book. And I need to keep an overview which supply is still available and which is running out and needs to be bought soon
+    Alcance / observación: No se solicita explícitamente una notificación automática.
+
+SALON-09-R6 | Salon-R6 | RESPALDADO
+  El sistema deberá gestionar los horarios y turnos del personal mediante una función integrada en la agenda digital.
+    Evidencia M019 (Participante):
+      So they should see their schedule. They should get a notification if this schedules changes. They should have the possibility to ask for a time frime for their vacation days which I need to allow then.
+    Evidencia M021 (Participante):
+      It would be nice if the system could make a suggestion for a schedule and I could adapt it. The rest should be as described before
+
+SALON-09-R7 | Salon-R7 | PARCIAL
+  El sistema deberá registrar recibos, gastos y otros datos contables.
+    Evidencia M003 (Participante):
+      I have a hair dresser salon withe twelve employees and a lot of costumers. Due to the thriving business, I want to do certain processes digtial to become more efficient. These involve my booking systems for making appointments, recordings receipts, expenses and mor data related to book keeping and the tracking of my supplies. Moreover, the system should create reports so I can discover problems or sub processes which can be done more efficiently.
+    Alcance / observación: No se precisan salarios ni GST.
+
+SALON-09-R8 | Salon-R8 | NO IDENTIFICADO
+  No se incluye como requisito esperado de esta entrevista.
+
+FUNCIONES ADICIONALES CON EVIDENCIA
+
+SALON-09-A01 | Adicional al catálogo
+  Notificar los cambios de horario a los empleados y permitirles solicitar vacaciones sujetas a aprobación de la persona propietaria.
+    Evidencia M019 (Participante):
+      So they should see their schedule. They should get a notification if this schedules changes. They should have the possibility to ask for a time frime for their vacation days which I need to allow then.
+
+SALON-09-A02 | Adicional al catálogo
+  Proponer horarios de personal que la persona propietaria pueda ajustar.
+    Evidencia M021 (Participante):
+      It would be nice if the system could make a suggestion for a schedule and I could adapt it. The rest should be as described before
+
+SALON-09-A03 | Adicional al catálogo
+  Restringir la consulta de datos para que los empleados no vean información de otros empleados ni de clientes.
+    Evidencia M027 (Participante):
+      It is important that only I see the data. The employees should not see any data from other employees or customers

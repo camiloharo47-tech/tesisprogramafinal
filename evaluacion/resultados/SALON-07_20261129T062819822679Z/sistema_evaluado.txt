@@ -1,0 +1,507 @@
+3.2 Requisitos funcionales
+Los RF se organizan mediante una ficha adaptada de identificación, comportamiento y criterios de aceptación. La estructura del documento permanece basada en IEEE 830-1998; la ficha no es una plantilla literal ni una declaración de cumplimiento de ISO/IEC/IEEE 29148. Los campos sin evidencia quedan pendientes de aclaración y los detalles se reproducen literalmente de la entrevista.
+RF-001
+Nombre: Incorporar los horarios de la universidad en las predicciones tiene mucho sentido, considerando la ubicación de tu negocio
+Origen: Entrevista 7
+Enunciado: Incorporar los horarios de la universidad en las predicciones tiene mucho sentido, considerando la ubicación de tu negocio.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Incorporar los horarios de la universidad en las predicciones tiene mucho sentido, considerando la ubicación de tu negocio.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-002
+Nombre: Automatizar el proceso de reservas podría reducir la carga de trabajo
+Origen: Entrevista 7
+Enunciado: El sistema deberá Automatizar el proceso de reservas podría reducir la carga de trabajo.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Automatizar el proceso de reservas podría reducir la carga de trabajo
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-003
+Nombre: Enviar confirmaciones y recordatorios a los clientes una vez que hayan reservado una cita
+Origen: Entrevista 7
+Enunciado: Enviar confirmaciones y recordatorios a los clientes una vez que hayan reservado una cita.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Te gustaría que enviar a confirmaciones y recordatorios a los clientes una vez que hayan reservado una cita.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+•	Te gustaría que enviar a confirmaciones y recordatorios a los clientes una vez que hayan reservado una cita.
+Criterios de aceptación:
+Pendiente de aclaración
+RF-004
+Nombre: integrarse de manera que facilite la gestión de la contabilidad
+Origen: Entrevista 7
+Enunciado: El sistema deberá integrarse de manera que facilite la gestión de la contabilidad.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Debería integrarse de manera que facilite la gestión de la contabilidad.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-005
+Nombre: Integrar el sistema de reservas con el proceso contable para agilizar la gestión financiera
+Origen: Entrevista 7
+Enunciado: Integrar el sistema de reservas con el proceso contable para agilizar la gestión financiera.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Integrar el sistema de reservas con el proceso contable puede ayudar a agilizar la gestión financiera.
+Comportamiento principal:
+•	Integrar el sistema de reservas con el proceso contable puede ayudar a agilizar la gestión financiera.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-006
+Nombre: seguir el seguimiento de los ingresos por servicio
+Origen: Entrevista 7
+Enunciado: El sistema deberá seguir el seguimiento de los ingresos por servicio
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Existen informes financieros específicos o información que te gustaría obtener mediante esta integración como el seguimiento de los ingresos por servicio, los hábitos de gasto de los clientes o los indicadores de rendimiento del personal.
+Comportamiento principal:
+•	Existen informes financieros específicos o información que te gustaría obtener mediante esta integración como el seguimiento de los ingresos por servicio, los hábitos de gasto de los clientes o los indicadores de rendimiento del personal.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-007
+Nombre: registrar los hábitos de gasto de los clientes
+Origen: Entrevista 7
+Enunciado: El sistema deberá registrar los hábitos de gasto de los clientes
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Existen informes financieros específicos o información que te gustaría obtener mediante esta integración como el seguimiento de los ingresos por servicio, los hábitos de gasto de los clientes o los indicadores de rendimiento del personal.
+Comportamiento principal:
+•	Existen informes financieros específicos o información que te gustaría obtener mediante esta integración como el seguimiento de los ingresos por servicio, los hábitos de gasto de los clientes o los indicadores de rendimiento del personal.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-008
+Nombre: mostrar indicadores de rendimiento del personal
+Origen: Entrevista 7
+Enunciado: El sistema deberá mostrar indicadores de rendimiento del personal
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Existen informes financieros específicos o información que te gustaría obtener mediante esta integración como el seguimiento de los ingresos por servicio, los hábitos de gasto de los clientes o los indicadores de rendimiento del personal.
+Comportamiento principal:
+•	Existen informes financieros específicos o información que te gustaría obtener mediante esta integración como el seguimiento de los ingresos por servicio, los hábitos de gasto de los clientes o los indicadores de rendimiento del personal.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-009
+Nombre: utilizar Fast Acquence
+Origen: Entrevista 7
+Enunciado: El sistema deberá utilizar Fast Acquence.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Quiero utilizar Fast Acquence.
+•	Excelente, la integración con Fast Acquence Peace puede facilitar una gestión financiera eficiente.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-010
+Nombre: automatizar la facturación
+Origen: Entrevista 7
+Enunciado: El sistema deberá automatizar la facturación
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+Pendiente de aclaración
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-011
+Nombre: automatizar el seguimiento de los gastos
+Origen: Entrevista 7
+Enunciado: El sistema deberá automatizar el seguimiento de los gastos
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+Pendiente de aclaración
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-012
+Nombre: aumentar la automatización en el marketing
+Origen: Entrevista 7
+Enunciado: El sistema deberá aumentar la automatización en el marketing.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Existen otras áreas de las operaciones de tu salón en las que te gustaría aumentar la automatización o implementar mejoras, como el marketing o la comunicación con los clientes.
+Comportamiento principal:
+Pendiente de aclaración
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-013
+Nombre: implementar mejoras en la comunicación con los clientes
+Origen: Entrevista 7
+Enunciado: El sistema deberá implementar mejoras en la comunicación con los clientes.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Existen otras áreas de las operaciones de tu salón en las que te gustaría aumentar la automatización o implementar mejoras, como el marketing o la comunicación con los clientes.
+Comportamiento principal:
+Pendiente de aclaración
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-014
+Nombre: Utilizar los datos de las reservas para mejorar la eficiencia operativa es un buen enfoque
+Origen: Entrevista 7
+Enunciado: Utilizar los datos de las reservas para mejorar la eficiencia operativa es un buen enfoque.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Utilizar los datos de las reservas para mejorar la eficiencia operativa es un buen enfoque.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-015
+Nombre: proporcionar horarios de mayor demanda
+Origen: Entrevista 7
+Enunciado: El sistema deberá proporcionar horarios de mayor demanda
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Existen tipos específicos de análisis o información que te gustaría que proporcionara el sistema como los horarios de mayor demanda, los servicios más populares o las características demográficas de los clientes que puedan ayudarte a tomar decisiones empresariales mejor fundamentadas.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-016
+Nombre: proporcionar servicios más populares
+Origen: Entrevista 7
+Enunciado: El sistema deberá proporcionar servicios más populares
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Existen tipos específicos de análisis o información que te gustaría que proporcionara el sistema como los horarios de mayor demanda, los servicios más populares o las características demográficas de los clientes que puedan ayudarte a tomar decisiones empresariales mejor fundamentadas.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-017
+Nombre: proporcionar características demográficas de los clientes
+Origen: Entrevista 7
+Enunciado: El sistema deberá proporcionar características demográficas de los clientes
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Existen tipos específicos de análisis o información que te gustaría que proporcionara el sistema como los horarios de mayor demanda, los servicios más populares o las características demográficas de los clientes que puedan ayudarte a tomar decisiones empresariales mejor fundamentadas.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-018
+Nombre: realizar un seguimiento de la demanda de los clientes
+Origen: Entrevista 7
+Enunciado: El sistema deberá realizar un seguimiento de la demanda de los clientes
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Quiero realizar un seguimiento de la demanda de los clientes
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-019
+Nombre: asignar suficiente personal
+Origen: Entrevista 7
+Enunciado: El sistema deberá asignar suficiente personal.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	asignar suficiente personal
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-020
+Nombre: planificar sus horarios
+Origen: Entrevista 7
+Enunciado: El sistema deberá planificar sus horarios.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	planificar sus horarios.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-021
+Nombre: permitir predecir la cantidad de clientes que llegarán sin cita previa y las citas programadas, considerando factores como los horarios de la universidad
+Origen: Entrevista 7
+Enunciado: El sistema deberá permitir predecir la cantidad de clientes que llegarán sin cita previa y las citas programadas, considerando factores como los horarios de la universidad.
+Actor: datos de las reservas para mejorar la ef
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Se utilizarán los datos de las reservas para mejorar la eficiencia del negocio al negocio mediante el seguimiento de la demanda de los clientes y la optimización de la planificación de los horarios del personal.
+Comportamiento principal:
+•	En primer lugar, la predicción del flujo de clientes, un sistema que permita predecir la cantidad de clientes que llegarán sin cita previa y las citas programadas, considerando factores como los horarios de la universidad.
+•	Este deberá gestionar las reservas en línea, enviar confirmaciones y recordatorios e integrarse con Fast Act Cunts para facilitar la gestión contable.
+Reglas de negocio:
+•	En primer lugar, la predicción del flujo de clientes, un sistema que permita predecir la cantidad de clientes que llegarán sin cita previa y las citas programadas, considerando factores como los horarios de la universidad.
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+•	Este deberá gestionar las reservas en línea, enviar confirmaciones y recordatorios e integrarse con Fast Act Cunts para facilitar la gestión contable.
+Criterios de aceptación:
+Pendiente de aclaración
+RF-022
+Nombre: Permitir realizar un seguimiento de los registros financieros del negocio, como los comprobantes de ingresos, los gastos, los salarios y el impuesto sobreviene y servicios, entre otros
+Origen: Entrevista 7
+Enunciado: Permitir realizar un seguimiento de los registros financieros del negocio, como los comprobantes de ingresos, los gastos, los salarios y el impuesto sobreviene y servicios, entre otros.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Permite realizar un seguimiento de los registros financieros del negocio, como los comprobantes de ingresos, los gastos, los salarios y el impuesto sobrevienes y servicios, entre otros.
+Comportamiento principal:
+•	Permite realizar un seguimiento de los registros financieros del negocio, como los comprobantes de ingresos, los gastos, los salarios y el impuesto sobrevienes y servicios, entre otros.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-023
+Nombre: Permite controlar los suministros
+Origen: Entrevista 7
+Enunciado: Permite controlar los suministros
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Permite controlar los suministros
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-024
+Nombre: notificar cuando estén por agotarse y sean necesarios realizar nuevos pedidos
+Origen: Entrevista 7
+Enunciado: El sistema deberá notificar cuando estén por agotarse y sean necesarios realizar nuevos pedidos.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	notificar cuando estén por agotarse y sean necesarios realizar nuevos pedidos.
+Comportamiento principal:
+•	notificar cuando estén por agotarse y sean necesarios realizar nuevos pedidos.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-025
+Nombre: permitir que los clientes programen citas en línea fácilmente con confirmaciones y recordatorios automáticos
+Origen: Entrevista 7
+Enunciado: El sistema deberá permitir que los clientes programen citas en línea fácilmente con confirmaciones y recordatorios automáticos.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	En primer lugar, un sistema de reservas para los clientes permitirá que los clientes programen citas en línea fácilmente con confirmaciones y recordatorios automáticos.
+Comportamiento principal:
+•	En primer lugar, un sistema de reservas para los clientes permitirá que los clientes programen citas en línea fácilmente con confirmaciones y recordatorios automáticos.
+•	En segundo lugar, la gestión de los registros del negocio.
+•	El sistema se integrará con Fast AcunTids para realizar un seguimiento de los registros financieros, como los comprobantes de ingresos, los gastos, los salarios y el impuesto sobrevienes y servicios.
+•	En cuarto lugar, la generación de informes para mejorar la eficiencia del negocio.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+•	En primer lugar, un sistema de reservas para los clientes permitirá que los clientes programen citas en línea fácilmente con confirmaciones y recordatorios automáticos.
+Criterios de aceptación:
+Pendiente de aclaración

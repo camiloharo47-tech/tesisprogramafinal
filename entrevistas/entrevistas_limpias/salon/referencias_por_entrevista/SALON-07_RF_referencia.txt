@@ -1,0 +1,89 @@
+REFERENCIA POR ENTREVISTA 
+Extraída de salon/requisitos_funcionales.txt, sin modificar sus enunciados,
+clasificaciones ni citas. Esta referencia fue preparada con ayuda de IA;
+no constituye todavía un documento elaborado o validado manualmente.
+
+RESPALDADO: incluir el alcance confirmado tras revisar la evidencia.
+PARCIAL: considerar solo el enunciado limitado a lo expresado.
+NO IDENTIFICADO: se conserva para trazabilidad; NO es un RF esperado.
+ADICIONALES: revisar y considerar las funciones respaldadas por el diálogo.
+Las citas se mantienen en su idioma original. No se han traducido aquí.
+Las rutas JSON y Excel parten de la carpeta entrevistas del proyecto.
+
+========================================================================
+SALON-07
+========================================================================
+Entrevista limpia: entrevistas/SALON-07.txt
+JSON de origen: interviews_json/5ef30849-40da-4787-aea5-6ce30d8316b0.json
+Excel correspondiente: interviews_categorized_rq3/5ef30849-40da-4787-aea5-6ce30d8316b0.xlsx
+Fuente de las citas: messages[position].message_text del JSON.
+El Excel clasifica preguntas; no se utilizó como catálogo de RF.
+
+SALON-07-R1 | Salon-R1 | RESPALDADO
+  El sistema deberá permitir a los clientes reservar citas.
+    Evidencia M015 (Participante):
+      yes, i want the booking system to be automated. Doing it per hand is tiring
+    Evidencia M035 (Participante):
+      so does the system Offer a booking system for clients to make appointments Keep track of her/his business records (receipts, expenses, wages, GST, etc.) Keep track of supplies and notify her/him when supplies are running out and should be ordered Provide data in form of reports to run the business more efficiently
+
+SALON-07-R2 | Salon-R2 | RESPALDADO
+  El sistema deberá disponer de una agenda digital para registrar las citas y la demanda de los clientes.
+    Evidencia M009 (Participante):
+      I want something to track or predict how many customers might be walk in and how many appointments we are expecting.
+    Evidencia M025 (Participante):
+      i want to keep track of customer demands and allocate sufficient staff and schedule it
+
+SALON-07-R3 | Salon-R3 | NO IDENTIFICADO
+  No se incluye como requisito esperado de esta entrevista.
+
+SALON-07-R4 | Salon-R4 | RESPALDADO
+  El sistema de reservas deberá recopilar datos para el análisis del negocio y presentarlos en informes.
+    Evidencia M023 (Participante):
+      we dont need marketing or such, but we would like to use the booking system's data to run the business more efficiently
+    Evidencia M035 (Participante):
+      so does the system Offer a booking system for clients to make appointments Keep track of her/his business records (receipts, expenses, wages, GST, etc.) Keep track of supplies and notify her/him when supplies are running out and should be ordered Provide data in form of reports to run the business more efficiently
+
+SALON-07-R5 | Salon-R5 | RESPALDADO
+  El sistema deberá controlar las existencias de suministros y notificar cuando se estén agotando.
+    Evidencia M035 (Participante):
+      so does the system Offer a booking system for clients to make appointments Keep track of her/his business records (receipts, expenses, wages, GST, etc.) Keep track of supplies and notify her/him when supplies are running out and should be ordered Provide data in form of reports to run the business more efficiently
+
+SALON-07-R6 | Salon-R6 | RESPALDADO
+  El sistema deberá gestionar los horarios y turnos del personal mediante una función integrada en la agenda digital.
+    Evidencia M025 (Participante):
+      i want to keep track of customer demands and allocate sufficient staff and schedule it
+
+SALON-07-R7 | Salon-R7 | RESPALDADO
+  El sistema contable deberá registrar recibos, gastos, salarios, GST y otros movimientos contables.
+    Evidencia M035 (Participante):
+      so does the system Offer a booking system for clients to make appointments Keep track of her/his business records (receipts, expenses, wages, GST, etc.) Keep track of supplies and notify her/him when supplies are running out and should be ordered Provide data in form of reports to run the business more efficiently
+
+SALON-07-R8 | Salon-R8 | RESPALDADO
+  El sistema deberá automatizar la contabilidad utilizando FAST ACCOUNTS.
+    Evidencia M019 (Participante):
+      i want to do Fast Accounts
+    Evidencia M021 (Participante):
+      yes as much as possible should be automated
+
+FUNCIONES ADICIONALES CON EVIDENCIA
+
+SALON-07-A01 | Adicional al catálogo
+  Predecir o seguir la demanda de clientes sin reserva y con cita, teniendo en cuenta la actividad universitaria.
+    Evidencia M009 (Participante):
+      I want something to track or predict how many customers might be walk in and how many appointments we are expecting.
+    Evidencia M011 (Participante):
+      Yes, but it should also consider the university's influence. Obviously we have more customers when they dont have classes
+
+SALON-07-A02 | Adicional al catálogo
+  Recomendar o ajustar horarios según la demanda prevista y notificar los turnos al personal; concretar el grado de automatización.
+    Evidencia M026 (Entrevistador):
+      Understood. Would you like the system to provide recommendations for staff scheduling based on predicted customer demand patterns, or perhaps even automatically adjust schedules and notify staff of their shifts?
+    Evidencia M027 (Participante):
+      yes
+
+SALON-07-A03 | Adicional al catálogo
+  Incluir comentarios de clientes y seguimiento del rendimiento del personal, excluyendo programas de fidelización.
+    Evidencia M028 (Entrevistador):
+      That sounds like a comprehensive solution to improve operational efficiency. Are there any other features or functionalities you'd like this system to include, such as customer feedback integration, loyalty programs, or staff performance tracking?
+    Evidencia M029 (Participante):
+      Yes but no loyalty programs

@@ -1,0 +1,80 @@
+REFERENCIA POR ENTREVISTA — PENDIENTE DE VALIDACIÓN HUMANA
+
+Extraída de salon/requisitos_funcionales.txt, sin modificar sus enunciados,
+clasificaciones ni citas. Esta referencia fue preparada con ayuda de IA;
+no constituye todavía un documento elaborado o validado manualmente.
+
+RESPALDADO: incluir el alcance confirmado tras revisar la evidencia.
+PARCIAL: considerar solo el enunciado limitado a lo expresado.
+NO IDENTIFICADO: se conserva para trazabilidad; NO es un RF esperado.
+ADICIONALES: revisar y considerar las funciones respaldadas por el diálogo.
+Las citas se mantienen en su idioma original. No se han traducido aquí.
+Las rutas JSON y Excel parten de la carpeta entrevistas del proyecto.
+
+========================================================================
+SALON-10
+========================================================================
+Entrevista limpia: entrevistas/SALON-10.txt
+JSON de origen: interviews_json/77b8b3ae-8c49-4ef3-9cc7-81965d1ab986.json
+Excel correspondiente: interviews_categorized_rq3/77b8b3ae-8c49-4ef3-9cc7-81965d1ab986.xlsx
+Fuente de las citas: messages[position].message_text del JSON.
+El Excel clasifica preguntas; no se utilizó como catálogo de RF.
+
+Observaciones de la entrevista:
+  - Conversación en alemán; se conservan los caracteres del archivo original. La redacción española es una interpretación para revisión.
+
+SALON-10-R1 | Salon-R1 | PARCIAL
+  El sistema deberá digitalizar la asignación de citas.
+    Evidencia M009 (Participante):
+      Mit dem Projekt möchte ich bisher manuell und analog laufende Prozesse wie die Schichteinteilung, Terminvergabe oder Buchhaltung digitalisieren. Dabei ist es wichtig, dass die Abläufe dadurch effizienter gestaltet werden können.#
+    Alcance / observación: No se establece reserva directa por los clientes.
+
+SALON-10-R2 | Salon-R2 | RESPALDADO
+  El sistema deberá disponer de una agenda digital para registrar las citas y la demanda de los clientes.
+    Evidencia M015 (Participante):
+      Ja genau. Ich möchte durch das digitale Buchungssystem erfahren können, zu welchen Zeiten besonders viel los ist und welche Dienstleistungen wann häufig nachgefragt werden. Auf Basis dieser Daten kann ich die Schichten anschließend leichter einteilen.
+
+SALON-10-R3 | Salon-R3 | PARCIAL
+  El sistema deberá facilitar la comunicación digital con el asesor fiscal.
+    Evidencia M013 (Participante):
+      Ich möchte zum einen die Buchhaltung digitalisieren. Dadurch möchte ich zum einen Zeit sparen und zum anderen die Möglichkeit erhalten, mit meinem Steuerberater digital kommunizieren zu können. Bei der Schichteinteilung hoffe ich, dass durch die neue Software die Zeiten effizienter und mehr nach Kundenbedürfnissen ausgerichtet verteilt werden können.
+    Alcance / observación: No se precisa envío de registros por correo electrónico.
+
+SALON-10-R4 | Salon-R4 | RESPALDADO
+  El sistema de reservas deberá recopilar datos para el análisis del negocio y presentarlos en informes.
+    Evidencia M015 (Participante):
+      Ja genau. Ich möchte durch das digitale Buchungssystem erfahren können, zu welchen Zeiten besonders viel los ist und welche Dienstleistungen wann häufig nachgefragt werden. Auf Basis dieser Daten kann ich die Schichten anschließend leichter einteilen.
+    Evidencia M017 (Participante):
+      Das System soll gerne bereits Berichte erstellen.
+    Evidencia M023 (Participante):
+      Diagramme und Grafiken sind denke ich am besten. Gibt es sonst noch wichtige Informationen die Sie von mir benötigen?
+
+SALON-10-R5 | Salon-R5 | NO IDENTIFICADO
+  No se incluye como requisito esperado de esta entrevista.
+
+SALON-10-R6 | Salon-R6 | RESPALDADO
+  El sistema deberá gestionar los horarios y turnos del personal mediante una función integrada en la agenda digital.
+    Evidencia M009 (Participante):
+      Mit dem Projekt möchte ich bisher manuell und analog laufende Prozesse wie die Schichteinteilung, Terminvergabe oder Buchhaltung digitalisieren. Dabei ist es wichtig, dass die Abläufe dadurch effizienter gestaltet werden können.#
+    Evidencia M013 (Participante):
+      Ich möchte zum einen die Buchhaltung digitalisieren. Dadurch möchte ich zum einen Zeit sparen und zum anderen die Möglichkeit erhalten, mit meinem Steuerberater digital kommunizieren zu können. Bei der Schichteinteilung hoffe ich, dass durch die neue Software die Zeiten effizienter und mehr nach Kundenbedürfnissen ausgerichtet verteilt werden können.
+    Evidencia M015 (Participante):
+      Ja genau. Ich möchte durch das digitale Buchungssystem erfahren können, zu welchen Zeiten besonders viel los ist und welche Dienstleistungen wann häufig nachgefragt werden. Auf Basis dieser Daten kann ich die Schichten anschließend leichter einteilen.
+
+SALON-10-R7 | Salon-R7 | PARCIAL
+  El sistema deberá digitalizar la contabilidad.
+    Evidencia M009 (Participante):
+      Mit dem Projekt möchte ich bisher manuell und analog laufende Prozesse wie die Schichteinteilung, Terminvergabe oder Buchhaltung digitalisieren. Dabei ist es wichtig, dass die Abläufe dadurch effizienter gestaltet werden können.#
+    Evidencia M013 (Participante):
+      Ich möchte zum einen die Buchhaltung digitalisieren. Dadurch möchte ich zum einen Zeit sparen und zum anderen die Möglichkeit erhalten, mit meinem Steuerberater digital kommunizieren zu können. Bei der Schichteinteilung hoffe ich, dass durch die neue Software die Zeiten effizienter und mehr nach Kundenbedürfnissen ausgerichtet verteilt werden können.
+    Alcance / observación: No se detallan todos los conceptos contables del catálogo.
+
+SALON-10-R8 | Salon-R8 | NO IDENTIFICADO
+  No se incluye como requisito esperado de esta entrevista.
+
+FUNCIONES ADICIONALES CON EVIDENCIA
+
+SALON-10-A01 | Adicional al catálogo
+  Presentar mediante diagramas y gráficos la información sobre horarios y demanda.
+    Evidencia M023 (Participante):
+      Diagramme und Grafiken sind denke ich am besten. Gibt es sonst noch wichtige Informationen die Sie von mir benötigen?

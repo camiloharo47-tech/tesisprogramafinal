@@ -1,0 +1,237 @@
+ÍNDICE DE ENTREVISTAS Y ARCHIVOS DE ORIGEN
+========================================================================
+
+Las rutas de entrada son relativas a entrevistas_limpias.
+Las rutas JSON/Excel son relativas a la carpeta original entrevistas.
+Busca el código corto en requisitos_funcionales.txt de su escenario.
+
+SALON-01
+  Entrada: salon/entrevistas/SALON-01.txt
+  Referencia: salon/requisitos_funcionales.txt
+  JSON: interviews_json/1fa79326-df01-46c6-b09a-582a6f7396a9.json
+  Excel: interviews_categorized_rq3/1fa79326-df01-46c6-b09a-582a6f7396a9.xlsx
+  Intervenciones: 50
+
+SALON-02
+  Entrada: salon/entrevistas/SALON-02.txt
+  Referencia: salon/requisitos_funcionales.txt
+  JSON: interviews_json/23c85728-ca9f-47fb-992b-c5ab668d7a78.json
+  Excel: interviews_categorized_rq3/23c85728-ca9f-47fb-992b-c5ab668d7a78.xlsx
+  Intervenciones: 35
+
+SALON-03
+  Entrada: salon/entrevistas/SALON-03.txt
+  Referencia: salon/requisitos_funcionales.txt
+  JSON: interviews_json/39630887-bafe-4e03-9a9f-94726908c570.json
+  Excel: interviews_categorized_rq3/39630887-bafe-4e03-9a9f-94726908c570.xlsx
+  Intervenciones: 45
+
+SALON-04
+  Entrada: salon/entrevistas/SALON-04.txt
+  Referencia: salon/requisitos_funcionales.txt
+  JSON: interviews_json/4c37098d-1f3e-468f-b8c3-4649cc30f550.json
+  Excel: interviews_categorized_rq3/4c37098d-1f3e-468f-b8c3-4649cc30f550.xlsx
+  Intervenciones: 31
+
+SALON-05
+  Entrada: salon/entrevistas/SALON-05.txt
+  Referencia: salon/requisitos_funcionales.txt
+  JSON: interviews_json/55e47141-6c67-4f76-a5fc-0593b1d04d44.json
+  Excel: interviews_categorized_rq3/55e47141-6c67-4f76-a5fc-0593b1d04d44.xlsx
+  Intervenciones: 47
+
+SALON-06
+  Entrada: salon/entrevistas/SALON-06.txt
+  Referencia: salon/requisitos_funcionales.txt
+  JSON: interviews_json/55e944c3-0821-491c-be8c-daccf374e827.json
+  Excel: interviews_categorized_rq3/55e944c3-0821-491c-be8c-daccf374e827.xlsx
+  Intervenciones: 28
+
+SALON-07
+  Entrada: salon/entrevistas/SALON-07.txt
+  Referencia: salon/requisitos_funcionales.txt
+  JSON: interviews_json/5ef30849-40da-4787-aea5-6ce30d8316b0.json
+  Excel: interviews_categorized_rq3/5ef30849-40da-4787-aea5-6ce30d8316b0.xlsx
+  Intervenciones: 38
+
+SALON-08
+  Entrada: salon/entrevistas/SALON-08.txt
+  Referencia: salon/requisitos_funcionales.txt
+  JSON: interviews_json/62eae299-e773-4cb1-8873-915c1b853e58.json
+  Excel: interviews_categorized_rq3/62eae299-e773-4cb1-8873-915c1b853e58.xlsx
+  Intervenciones: 24
+
+SALON-09
+  Entrada: salon/entrevistas/SALON-09.txt
+  Referencia: salon/requisitos_funcionales.txt
+  JSON: interviews_json/74b37870-ca20-4a98-b279-77d4c5f8e954.json
+  Excel: interviews_categorized_rq3/74b37870-ca20-4a98-b279-77d4c5f8e954.xlsx
+  Intervenciones: 31
+
+SALON-10
+  Entrada: salon/entrevistas/SALON-10.txt
+  Referencia: salon/requisitos_funcionales.txt
+  JSON: interviews_json/77b8b3ae-8c49-4ef3-9cc7-81965d1ab986.json
+  Excel: interviews_categorized_rq3/77b8b3ae-8c49-4ef3-9cc7-81965d1ab986.xlsx
+  Intervenciones: 26
+
+SALON-11
+  Entrada: salon/entrevistas/SALON-11.txt
+  Referencia: salon/requisitos_funcionales.txt
+  JSON: interviews_json/959a0116-b74b-40bb-93a5-2e302ebe719b.json
+  Excel: interviews_categorized_rq3/959a0116-b74b-40bb-93a5-2e302ebe719b.xlsx
+  Intervenciones: 22
+
+SALON-12
+  Entrada: salon/entrevistas/SALON-12.txt
+  Referencia: salon/requisitos_funcionales.txt
+  JSON: interviews_json/abca193f-b324-42a0-aa59-597188be62b3.json
+  Excel: interviews_categorized_rq3/abca193f-b324-42a0-aa59-597188be62b3.xlsx
+  Intervenciones: 13
+
+SALON-13
+  Entrada: salon/entrevistas/SALON-13.txt
+  Referencia: salon/requisitos_funcionales.txt
+  JSON: interviews_json/d08c455a-35cc-43ce-aaf2-ddae7520e4ff.json
+  Excel: interviews_categorized_rq3/d08c455a-35cc-43ce-aaf2-ddae7520e4ff.xlsx
+  Intervenciones: 36
+
+SALON-14
+  Entrada: salon/entrevistas/SALON-14.txt
+  Referencia: salon/requisitos_funcionales.txt
+  JSON: interviews_json/e1edb050-9f6a-489e-9bb5-250273d9bd1d.json
+  Excel: interviews_categorized_rq3/e1edb050-9f6a-489e-9bb5-250273d9bd1d.xlsx
+  Intervenciones: 40
+
+SALON-15
+  Entrada: salon/entrevistas/SALON-15.txt
+  Referencia: salon/requisitos_funcionales.txt
+  JSON: interviews_json/fdd53def-9dcc-4ccf-9890-ab3ebef859e1.json
+  Excel: interviews_categorized_rq3/fdd53def-9dcc-4ccf-9890-ab3ebef859e1.xlsx
+  Intervenciones: 32
+
+ESQUI-01
+  Entrada: esqui/entrevistas/ESQUI-01.txt
+  Referencia: esqui/requisitos_funcionales.txt
+  JSON: interviews_json/1b305218-1222-41cb-a0f2-68655305da56.json
+  Excel: interviews_categorized_rq3/1b305218-1222-41cb-a0f2-68655305da56.xlsx
+  Intervenciones: 69
+
+ESQUI-02
+  Entrada: esqui/entrevistas/ESQUI-02.txt
+  Referencia: esqui/requisitos_funcionales.txt
+  JSON: interviews_json/3a6077fa-20e9-4eb9-b590-00e5dde74ca3.json
+  Excel: interviews_categorized_rq3/3a6077fa-20e9-4eb9-b590-00e5dde74ca3.xlsx
+  Intervenciones: 48
+
+ESQUI-03
+  Entrada: esqui/entrevistas/ESQUI-03.txt
+  Referencia: esqui/requisitos_funcionales.txt
+  JSON: interviews_json/3cca3e81-59a7-4543-97dc-5b4f945d3326.json
+  Excel: interviews_categorized_rq3/3cca3e81-59a7-4543-97dc-5b4f945d3326.xlsx
+  Intervenciones: 48
+
+ESQUI-04
+  Entrada: esqui/entrevistas/ESQUI-04.txt
+  Referencia: esqui/requisitos_funcionales.txt
+  JSON: interviews_json/447f8927-ecf4-4fe5-8396-f3ed2cf84f75.json
+  Excel: interviews_categorized_rq3/447f8927-ecf4-4fe5-8396-f3ed2cf84f75.xlsx
+  Intervenciones: 36
+
+ESQUI-05
+  Entrada: esqui/entrevistas/ESQUI-05.txt
+  Referencia: esqui/requisitos_funcionales.txt
+  JSON: interviews_json/46515d9e-58ad-487d-9eb9-23584a9c987b.json
+  Excel: interviews_categorized_rq3/46515d9e-58ad-487d-9eb9-23584a9c987b.xlsx
+  Intervenciones: 24
+
+ESQUI-06
+  Entrada: esqui/entrevistas/ESQUI-06.txt
+  Referencia: esqui/requisitos_funcionales.txt
+  JSON: interviews_json/4fdb024f-c213-4091-9567-bcb80e822990.json
+  Excel: interviews_categorized_rq3/4fdb024f-c213-4091-9567-bcb80e822990.xlsx
+  Intervenciones: 40
+
+ESQUI-07
+  Entrada: esqui/entrevistas/ESQUI-07.txt
+  Referencia: esqui/requisitos_funcionales.txt
+  JSON: interviews_json/5012efc8-c30a-4922-b54e-d9fe8ef3356e.json
+  Excel: interviews_categorized_rq3/5012efc8-c30a-4922-b54e-d9fe8ef3356e.xlsx
+  Intervenciones: 34
+
+ESQUI-08
+  Entrada: esqui/entrevistas/ESQUI-08.txt
+  Referencia: esqui/requisitos_funcionales.txt
+  JSON: interviews_json/5267f55a-9337-49b3-9747-d05c69c877f0.json
+  Excel: interviews_categorized_rq3/5267f55a-9337-49b3-9747-d05c69c877f0.xlsx
+  Intervenciones: 52
+
+ESQUI-09
+  Entrada: esqui/entrevistas/ESQUI-09.txt
+  Referencia: esqui/requisitos_funcionales.txt
+  JSON: interviews_json/54752392-a8c5-47c2-ba25-8d2990d57fef.json
+  Excel: interviews_categorized_rq3/54752392-a8c5-47c2-ba25-8d2990d57fef.xlsx
+  Intervenciones: 19
+
+ESQUI-10
+  Entrada: esqui/entrevistas/ESQUI-10.txt
+  Referencia: esqui/requisitos_funcionales.txt
+  JSON: interviews_json/5ef11a7f-45af-4e3a-8399-2cfb469c5253.json
+  Excel: interviews_categorized_rq3/5ef11a7f-45af-4e3a-8399-2cfb469c5253.xlsx
+  Intervenciones: 44
+
+ESQUI-11
+  Entrada: esqui/entrevistas/ESQUI-11.txt
+  Referencia: esqui/requisitos_funcionales.txt
+  JSON: interviews_json/70f74ac6-5c1d-4e2f-b7b1-752d6942b0b1.json
+  Excel: interviews_categorized_rq3/70f74ac6-5c1d-4e2f-b7b1-752d6942b0b1.xlsx
+  Intervenciones: 35
+
+ESQUI-12
+  Entrada: esqui/entrevistas/ESQUI-12.txt
+  Referencia: esqui/requisitos_funcionales.txt
+  JSON: interviews_json/9b79199f-6e38-4234-8be6-1bfa7068bfa1.json
+  Excel: interviews_categorized_rq3/9b79199f-6e38-4234-8be6-1bfa7068bfa1.xlsx
+  Intervenciones: 32
+
+ESQUI-13
+  Entrada: esqui/entrevistas/ESQUI-13.txt
+  Referencia: esqui/requisitos_funcionales.txt
+  JSON: interviews_json/9fc6fb8e-8853-4a72-89c6-ea356415cdbf.json
+  Excel: interviews_categorized_rq3/9fc6fb8e-8853-4a72-89c6-ea356415cdbf.xlsx
+  Intervenciones: 29
+
+ESQUI-14
+  Entrada: esqui/entrevistas/ESQUI-14.txt
+  Referencia: esqui/requisitos_funcionales.txt
+  JSON: interviews_json/b146c782-3bcf-4725-9714-9e70abc36699.json
+  Excel: interviews_categorized_rq3/b146c782-3bcf-4725-9714-9e70abc36699.xlsx
+  Intervenciones: 57
+
+ESQUI-15
+  Entrada: esqui/entrevistas/ESQUI-15.txt
+  Referencia: esqui/requisitos_funcionales.txt
+  JSON: interviews_json/ba13038b-352a-4fd1-a2bc-78828412ab09.json
+  Excel: interviews_categorized_rq3/ba13038b-352a-4fd1-a2bc-78828412ab09.xlsx
+  Intervenciones: 38
+
+ESQUI-16
+  Entrada: esqui/entrevistas/ESQUI-16.txt
+  Referencia: esqui/requisitos_funcionales.txt
+  JSON: interviews_json/bcdb0974-8d16-414d-8528-de6d9c413de9.json
+  Excel: interviews_categorized_rq3/bcdb0974-8d16-414d-8528-de6d9c413de9.xlsx
+  Intervenciones: 23
+
+ESQUI-17
+  Entrada: esqui/entrevistas/ESQUI-17.txt
+  Referencia: esqui/requisitos_funcionales.txt
+  JSON: interviews_json/ed345832-0cec-4695-8f89-7eeb230076bd.json
+  Excel: interviews_categorized_rq3/ed345832-0cec-4695-8f89-7eeb230076bd.xlsx
+  Intervenciones: 20
+
+ESQUI-18
+  Entrada: esqui/entrevistas/ESQUI-18.txt
+  Referencia: esqui/requisitos_funcionales.txt
+  JSON: interviews_json/ef90e0df-81db-44b1-a004-c3c5287eff60.json
+  Excel: interviews_categorized_rq3/ef90e0df-81db-44b1-a004-c3c5287eff60.xlsx
+  Intervenciones: 48
