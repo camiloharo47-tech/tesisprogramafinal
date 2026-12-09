@@ -1,0 +1,11 @@
+JUICIO DE EXPERTOS SOBRE REQUISITOS FUNCIONALES
+
+1. Lea y firme 00_Consentimiento_informado si acepta participar.
+2. Lea 01_Guia_evaluacion y 02_Condiciones_y_rubrica.
+3. Complete Perfil en 05_Matriz_juicio_expertos.xlsx.
+4. Revise los tres casos: entrevista, documento A y documento B. PDF, Word y TXT tienen el mismo contenido de origen.
+5. Complete las cuatro dimensiones de cada documento: 24 notas en total. Use NE solo si no puede valorar y explique el motivo.
+6. Devuelva el Excel con su código y el consentimiento firmado por separado.
+
+Investigador: Andrés Sebastian Haro Osnayo
+Consultas: asharoo@utn.edu.ec

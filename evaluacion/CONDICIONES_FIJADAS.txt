@@ -9,6 +9,13 @@ la reordenación del prompt puede afectar las respuestas, aunque la rúbrica sea
 Se registran también las duraciones de lectura, generación y carga del modelo.
 No hay garantía de 15 minutos por entrevista en CPU. medir_cache.py es una prueba
 de rendimiento, con salida limitada deliberadamente, y no genera notas utilizables.
+Medición guardada en medicion_cache.json sobre el documento generado SALON-05:
+primera llamada 863,77 segundos; segunda 15,60 segundos, con 8 tokens de salida
+en ambas. Lectura del prompt: 853,35 y 9,78 segundos, respectivamente. Esto
+demuestra reutilización de entrada, no ese tiempo por evaluación completa.
+La generación de las ocho justificaciones añade tiempo; no extrapolar estos
+datos como una garantía de 15 minutos para todos los casos. Evitar otras
+consultas a Ollama entre las métricas porque pueden desplazar la caché.
 El comando ejecutar_caso.py acepta --contexto 40960 para entradas que excedan
 el presupuesto de 32768. El límite declarado del Gemma instalado es 131072;
 el contexto efectivo sigue limitado por memoria y rendimiento del equipo.

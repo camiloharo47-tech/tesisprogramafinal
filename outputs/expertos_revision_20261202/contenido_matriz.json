@@ -1,0 +1,53 @@
+{
+  "title": "Generación automática de requisitos funcionales de software mediante inteligencia artificial generativa y arquitectura Multi-agente",
+  "author": "Andrés Sebastian Haro Osnayo",
+  "email": "asharoo@utn.edu.ec",
+  "criterios": {
+    "Completitud": "Evalúa la cobertura del contenido funcional confirmado en INPUT: funciones, actores y condiciones expresadas. Identifica cobertura completa, parcial u omitida por significado. No exijas igual cantidad de RF, identificadores ni la misma división de funciones. No exijas información que no está en la entrevista. Un campo pendiente no es una omisión del extractor si esa información nunca se proporcionó. Sí es omisión cuando estaba expresada y se perdió. No premies la longitud, repetición o cantidad de campos.",
+    "Coherencia": "Evalúa la compatibilidad lógica entre enunciado, actor, condiciones, comportamiento, resultado y criterios del RF, entre RF relacionados y con la entrevista. Comprueba negaciones, permisos, cantidades y reglas. Señala contradicciones con ambas citas. Señala funcionalidades o decisiones afirmadas sin respaldo como desviaciones del alcance. Una omisión se valora en completitud y no es por sí sola contradicción. Una pregunta o sugerencia del entrevistador no confirmada no es un requisito aprobado.",
+    "Claridad": "Evalúa si los RF se entienden sin interpretaciones incompatibles: acción, objeto, actor cuando está documentado y referencias inequívocas. Identifica términos vagos, errores de redacción y mezcla de acciones que impidan comprender el comportamiento. No exijas la expresión literal El sistema deberá ni una plantilla fija. Distingue ambigüedad heredada de la entrevista y ambigüedad introducida por el documento. Marcar un pendiente comunica una limitación, pero no completa el contenido que falta. No sugieras inventar datos para obtener una puntuación alta.",
+    "Verificabilidad": "Evalúa si se pueden derivar comprobaciones con resultados observables a partir de los RF y sus condiciones documentadas. No exijas una sección llamada criterios de aceptación si el comportamiento y resultado permiten probar la función. Señala promesas subjetivas o comportamientos sin resultado comprobable. Distingue lo que falta ya en la entrevista de lo perdido al documentar. No exijas números, límites o escenarios no acordados. Los pendientes impiden considerar verificable ese aspecto, aunque su declaración sea honesta; explica esta limitación sin atribuirla a invención o contradicción. No premies criterios inventados, aunque parezcan comprobables."
+  },
+  "anclajes": [
+    {
+      "score_range": [
+        0,
+        2
+      ],
+      "expected_outcome": "El criterio se satisface de forma mínima o no se satisface; fallos graves y generalizados evidenciados."
+    },
+    {
+      "score_range": [
+        3,
+        4
+      ],
+      "expected_outcome": "Cumplimiento limitado; problemas importantes afectan buena parte del contenido aplicable."
+    },
+    {
+      "score_range": [
+        5,
+        6
+      ],
+      "expected_outcome": "Cumplimiento parcial; existen elementos correctos y problemas sustantivos demostrados."
+    },
+    {
+      "score_range": [
+        7,
+        8
+      ],
+      "expected_outcome": "Cumplimiento mayoritario; los problemas demostrados son localizados."
+    },
+    {
+      "score_range": [
+        9,
+        10
+      ],
+      "expected_outcome": "Cumplimiento sólido: defectos menores evidenciados (9) o ninguno identificado tras revisar lo aplicable (10). No garantiza perfección."
+    }
+  ],
+  "casos": [
+    "ESQUI-05",
+    "SALON-13",
+    "SALON-11"
+  ]
+}

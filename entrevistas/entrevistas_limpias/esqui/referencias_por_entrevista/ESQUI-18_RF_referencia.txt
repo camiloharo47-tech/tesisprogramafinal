@@ -1,0 +1,94 @@
+REFERENCIA POR ENTREVISTA — PENDIENTE DE VALIDACIÓN HUMANA
+
+Extraída de esqui/requisitos_funcionales.txt, sin modificar sus enunciados,
+clasificaciones ni citas. Esta referencia fue preparada con ayuda de IA;
+no constituye todavía un documento elaborado o validado manualmente.
+
+RESPALDADO: incluir el alcance confirmado tras revisar la evidencia.
+PARCIAL: considerar solo el enunciado limitado a lo expresado.
+NO IDENTIFICADO: se conserva para trazabilidad; NO es un RF esperado.
+ADICIONALES: revisar y considerar las funciones respaldadas por el diálogo.
+Las citas se mantienen en su idioma original. No se han traducido aquí.
+Las rutas JSON y Excel parten de la carpeta entrevistas del proyecto.
+
+========================================================================
+ESQUI-18
+========================================================================
+Entrevista limpia: entrevistas/ESQUI-18.txt
+JSON de origen: interviews_json/ef90e0df-81db-44b1-a004-c3c5287eff60.json
+Excel correspondiente: interviews_categorized_rq3/ef90e0df-81db-44b1-a004-c3c5287eff60.xlsx
+Fuente de las citas: messages[position].message_text del JSON.
+El Excel clasifica preguntas; no se utilizó como catálogo de RF.
+
+Observaciones de la entrevista:
+  - Las exigencias de simplicidad, costos, código abierto y adaptabilidad son restricciones o preferencias; no se convierten aquí en funciones adicionales.
+  - La consulta de intereses y búsquedas de clientes no equivale por sí sola a un sistema de generación de reportes.
+  - Solo se solicita clima actual, sin pronóstico ni nieve.
+
+ESQUI-18-R1 | Ski-R1 | RESPALDADO
+  El sistema deberá digitalizar las reservas y mostrar habitaciones disponibles con sus precios.
+    Evidencia M007 (Participante):
+      Digitalization of a booking system
+    Evidencia M019 (Participante):
+      reservations, customer service, payment
+    Evidencia M027 (Participante):
+      see when which rooms are available and at what costs.
+
+ESQUI-18-R2 | Ski-R2 | RESPALDADO
+  El sistema deberá planificar y publicar automáticamente contenido en múltiples redes sociales y reutilizar las publicaciones con imágenes en una sección tipo blog del sitio.
+    Evidencia M013 (Participante):
+      connect the social media posts with the website
+    Evidencia M035 (Participante):
+      the tool should allow planning the posts in advance and automatically create the posts when scheduled on all platforms.
+    Evidencia M037 (Participante):
+      use the social media posts data that was added to the tool as source to build a blog-like experience.
+    Evidencia M039 (Participante):
+      just the posts with images on the site
+
+ESQUI-18-R3 | Ski-R3 | PARCIAL
+  El sistema deberá centralizar la base de datos y compartir procesos digitales de reservas, atención y pagos entre los hoteles.
+    Evidencia M011 (Participante):
+      Centralize the database and share different standardized processes between entities.
+    Evidencia M019 (Participante):
+      reservations, customer service, payment
+    Alcance / observación: No se solicita almacenamiento central de inventario y alquileres.
+
+ESQUI-18-R4 | Ski-R4 | NO IDENTIFICADO
+  No se incluye como requisito esperado de esta entrevista.
+  Observación: No se solicita inventario.
+
+ESQUI-18-R5 | Ski-R5 | PARCIAL
+  El sitio deberá mostrar el clima actual mediante una API meteorológica.
+    Evidencia M039 (Participante):
+      showing the current weathe
+    Evidencia M041 (Participante):
+      using a weather api
+    Alcance / observación: No se solicitan pronósticos ni condiciones de nieve.
+
+ESQUI-18-R6 | Ski-R6 | NO IDENTIFICADO
+  No se incluye como requisito esperado de esta entrevista.
+  Observación: No se solicitan clases ni alquiler de ropa o equipo.
+
+ESQUI-18-R7 | Ski-R7 | PARCIAL
+  El sistema deberá integrar un servicio de pagos para los procesos de los hoteles.
+    Evidencia M019 (Participante):
+      payment
+    Evidencia M021 (Participante):
+      same for payment system, i would check if something like stripe can be used
+    Alcance / observación: Stripe es una alternativa por evaluar; no se fija un proveedor ni se detallan pagos de alquileres.
+
+ESQUI-18-R8 | Ski-R8 | NO IDENTIFICADO
+  No se incluye como requisito esperado de esta entrevista.
+  Observación: Se solicitan datos de búsquedas e intereses de clientes, pero no generación explícita de reportes.
+
+FUNCIONES ADICIONALES CON EVIDENCIA
+
+ESQUI-18-A01 | Adicional al catálogo
+  El sistema deberá permitir destacar fechas y ofrecer descuentos en períodos de baja demanda.
+    Evidencia M027 (Participante):
+      have the possibility to highlight certain dates and/or provide discounts that are currently not as highly of demand
+
+ESQUI-18-A02 | Adicional al catálogo
+  El sistema deberá permitir consultar qué buscan los clientes potenciales.
+    Evidencia M027 (Participante):
+      see what potential customers are looking/searching for

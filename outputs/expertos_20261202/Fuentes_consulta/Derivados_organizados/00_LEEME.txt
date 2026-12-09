@@ -1,0 +1,88 @@
+ENTREVISTAS LIMPIAS PARA EVALUAR EXTRACCIÓN DE REQUISITOS
+======================================================================
+
+1. QUÉ CARGAR EN TU SISTEMA
+
+Abre salon/entrevistas o esqui/entrevistas y carga UN archivo TXT por prueba.
+También puedes copiar y pegar todo su texto. Hay 15 entrevistas del salón
+y 18 de centros de esquí. Son 33 conversaciones de dos escenarios.
+
+Cada archivo contiene únicamente el diálogo, con el rol de quien habla
+y la marca de mensaje M. Las preguntas y respuestas mantienen el orden
+original indicado por position. M009 significa position = 9 en el JSON.
+
+2. DÓNDE VER LOS REQUISITOS PARA COMPARAR
+
+salon/requisitos_funcionales.txt
+esqui/requisitos_funcionales.txt
+
+Cada archivo presenta primero los ocho requisitos funcionales del catálogo
+del escenario, con texto original y traducción española. Después contiene
+una sección por entrevista: requisitos respaldados, parciales, no
+identificados y funciones adicionales, con citas y mensajes de origen.
+
+Reserva estos archivos para evaluar la salida de tu sistema. La entrada
+del extractor es solo la entrevista. Busca el código corto, por ejemplo
+SALON-01, para localizar la referencia que corresponde a esa entrada.
+
+La referencia por entrevista es una revisión asistida por IA preparada para
+esta entrega; requiere validación humana antes de usarla como referencia
+definitiva de tesis. No sustituye las etiquetas publicadas por los autores.
+
+3. DE DÓNDE SALIÓ CADA CONTENIDO
+
+- Diálogo: interviews_json/<identificador>.json, campo messages.
+- Roles: message_type 1 = entrevistador; 2 = participante.
+- Orden y citas: campo position del mensaje original.
+- Catálogo: requirements.csv, columna Salon o Ski, filas R1 a R8.
+- Excel relacionado: interviews_categorized_rq3/<mismo identificador>.xlsx.
+  Su columna Category clasifica preguntas, no requisitos funcionales.
+- INDICE.txt vincula cada nombre corto con los archivos originales.
+- fuentes_y_verificacion.json guarda identificadores, conteos y huellas
+  SHA-256 para identificar exactamente las fuentes y las entradas.
+
+Los archivos originales permanecen en la carpeta entrevistas. Las rutas
+JSON/Excel citadas en las referencias parten de esa carpeta original.
+
+4. QUÉ PREPARACIÓN SE REALIZÓ
+
+Se ordenaron todos los mensajes por position (11 JSON tenían el arreglo
+desordenado). Se excluyeron 21 mensajes de tipo 0, que son instrucciones
+internas del entrevistador. Se conservaron las 1.194 intervenciones de
+tipos 1 y 2. Se recortó únicamente el espacio en blanco al principio y al
+final de cada intervención y se añadieron separadores y etiquetas de rol.
+
+El idioma, las erratas y los caracteres presentes en las fuentes se
+conservaron. Hay conversaciones en inglés y algunas en alemán o con
+mezcla de idiomas. Los requisitos de apoyo se redactaron en español y
+las citas conservan el idioma original. La transcripción incluye los
+resúmenes y propuestas del entrevistador que forman parte del diálogo;
+la referencia distingue su respaldo por parte del participante.
+
+5. CÓMO COMPARAR
+
+Para cada prueba guarda el código de entrevista y la salida de tu sistema.
+Compara las funciones por significado y alcance, usando la evidencia de
+la conversación. Un requisito parcial exige solo lo expresado. Uno no
+identificado no debe contarse como omisión del extractor. Revisa también
+funciones válidas que aparezcan en la entrevista y no estén en el catálogo.
+
+Una fila del catálogo puede contener varias funciones y tu sistema puede
+separarlas en varias filas. Define una misma unidad de comparación para
+referencia y salida antes de calcular precisión, exhaustividad o F1.
+
+6. FUENTE ACADÉMICA
+
+Korn, A., Gorsch, S. y Vogelsang, A. LLMREI: Automating Requirements
+Elicitation Interviews with LLMs. Paquete de replicación, versión 2.
+https://zenodo.org/records/15016930
+DOI: 10.5281/zenodo.15016930
+Artículo: https://arxiv.org/html/2507.02564v1
+
+El requirements.csv local coincide con el MD5 publicado:
+0eb848d74512e39e055e0132546322c1.
+
+El paquete completo publica también RQ2_data.csv, ausente de la carpeta
+original recibida. Ese archivo no se utilizó para producir las etiquetas
+de respaldo de esta entrega. El estudio analiza entrevistas simuladas;
+la evaluación de tu extractor debe describir esa procedencia.

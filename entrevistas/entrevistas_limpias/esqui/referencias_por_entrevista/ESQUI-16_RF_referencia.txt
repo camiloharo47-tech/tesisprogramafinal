@@ -1,0 +1,121 @@
+REFERENCIA POR ENTREVISTA — PENDIENTE DE VALIDACIÓN HUMANA
+
+Extraída de esqui/requisitos_funcionales.txt, sin modificar sus enunciados,
+clasificaciones ni citas. Esta referencia fue preparada con ayuda de IA;
+no constituye todavía un documento elaborado o validado manualmente.
+
+RESPALDADO: incluir el alcance confirmado tras revisar la evidencia.
+PARCIAL: considerar solo el enunciado limitado a lo expresado.
+NO IDENTIFICADO: se conserva para trazabilidad; NO es un RF esperado.
+ADICIONALES: revisar y considerar las funciones respaldadas por el diálogo.
+Las citas se mantienen en su idioma original. No se han traducido aquí.
+Las rutas JSON y Excel parten de la carpeta entrevistas del proyecto.
+
+========================================================================
+ESQUI-16
+========================================================================
+Entrevista limpia: entrevistas/ESQUI-16.txt
+JSON de origen: interviews_json/bcdb0974-8d16-414d-8528-de6d9c413de9.json
+Excel correspondiente: interviews_categorized_rq3/bcdb0974-8d16-414d-8528-de6d9c413de9.xlsx
+Fuente de las citas: messages[position].message_text del JSON.
+El Excel clasifica preguntas; no se utilizó como catálogo de RF.
+
+Observaciones de la entrevista:
+  - M020 introduce en el resumen pagos múltiples y modificaciones de reservas sin una petición específica previa. M021 cierra con aprobación genérica; se señalan como ambiguos y no se incorporan como funciones inequívocamente solicitadas.
+  - No se infiere una base central a partir de que la cadena tenga tres centros.
+  - Las alertas de avalanchas son una función deseada inicialmente opcional, después concretada con canal SMS.
+
+ESQUI-16-R1 | Ski-R1 | RESPALDADO
+  El sitio deberá permitir reservas de habitaciones, alquileres, clases, alimentación y traslado al centro, mostrando disponibilidad.
+    Evidencia M009 (Participante):
+      Room reservations, rentals, classes, board, transfer to the resort
+    Evidencia M009 (Participante):
+      availability, rentals, classes, board
+
+ESQUI-16-R2 | Ski-R2 | PARCIAL
+  El proyecto deberá permitir promociones y publicidad en Twitter, Facebook e Instagram.
+    Evidencia M003 (Participante):
+      promotion and advertisement through social media
+    Evidencia M011 (Participante):
+      Ttwitter, Facebook and Iinstagram
+    Evidencia M011 (Participante):
+      promotional offers, advertising
+    Alcance / observación: Se identifican plataformas y fines, pero no se describe la conexión técnica entre sitio y redes.
+
+ESQUI-16-R3 | Ski-R3 | NO IDENTIFICADO
+  No se incluye como requisito esperado de esta entrevista.
+  Observación: No se solicita una base central; solo integración con el sitio existente.
+
+ESQUI-16-R4 | Ski-R4 | RESPALDADO
+  El sistema deberá gestionar inventario de equipo y ropa y registrar disponibilidad de clases, docentes y habitaciones.
+    Evidencia M003 (Participante):
+      automate and digitalize our inventory management
+    Evidencia M007 (Participante):
+      skiing equipment, clothing, skiing classes, hiring skiing teachers, available rooms
+    Alcance / observación: La entrevista amplía inventario a otros recursos. No se fija actualización de inventario en tiempo real.
+
+ESQUI-16-R5 | Ski-R5 | RESPALDADO
+  El sitio deberá mostrar gráficas de pronósticos meteorológicos y de nieve a partir de estaciones de montaña, actualizadas cada 30 minutos.
+    Evidencia M015 (Participante):
+      a forecast for the snow and weather conditionsthat the customers can look up during their trips
+    Evidencia M017 (Participante):
+      using the forecast information from the weather stations on the mountains
+    Evidencia M017 (Participante):
+      every 30 minuits
+    Evidencia M019 (Participante):
+      graphs
+
+ESQUI-16-R6 | Ski-R6 | RESPALDADO
+  El sitio deberá permitir reservar clases y alquilar equipo de esquí y ropa.
+    Evidencia M003 (Participante):
+      the online reservation, booking of equipment and classes
+    Evidencia M007 (Participante):
+      skiing equipment, clothing
+    Evidencia M009 (Participante):
+      rentals, classes
+    Alcance / observación: La ropa aparece dentro de los artículos que el sistema gestionará.
+
+ESQUI-16-R7 | Ski-R7 | NO IDENTIFICADO
+  No se incluye como requisito esperado de esta entrevista.
+  Observación: El participante no selecciona las opciones de pago propuestas en M008. El resumen M020 las agrega y recibe solo un cierre genérico; requiere aclaración antes de incluirlas en la referencia.
+
+ESQUI-16-R8 | Ski-R8 | PARCIAL
+  El sistema deberá ofrecer reportes de utilización de capacidad y ganancias semanales por persona.
+    Evidencia M006 (Entrevistador):
+      Are there any specific reports or metrics you would need from this system?
+    Evidencia M007 (Participante):
+      use of capacitz,amount of gain per week per person
+    Alcance / observación: No se definen todos los reportes de reservas, pagos e inventario del catálogo ni un sistema central.
+
+FUNCIONES ADICIONALES CON EVIDENCIA
+
+ESQUI-16-A01 | Adicional al catálogo
+  El sitio deberá proporcionar una búsqueda, información de los tres centros y sus alojamientos, reseñas de clientes y una página de preguntas y respuestas.
+    Evidencia M011 (Participante):
+      a search bar, visibility of all three resorts, all the important information about each resort and its accomodations, customer reviews and also a Q&A page
+
+ESQUI-16-A02 | Adicional al catálogo
+  El sistema deberá integrarse con el sitio web existente.
+    Evidencia M012 (Entrevistador):
+      existing infrastructure or platforms that these new systems must integrate with
+    Evidencia M013 (Participante):
+      existing website
+
+ESQUI-16-A03 | Adicional al catálogo
+  El servicio de atención de reservas deberá estar disponible por llamada o mediante chat en el sitio.
+    Evidencia M013 (Participante):
+      either a call or a chat on the website
+    Alcance / observación: El participante ofrece alternativas; no exige implementar ambos canales.
+
+ESQUI-16-A04 | Adicional al catálogo
+  El sistema deberá avisar por SMS cuando exista alto riesgo de avalanchas, sin configuración de alertas por parte del cliente.
+    Evidencia M017 (Participante):
+      alerts for a high risk of avalanches would be nice to have
+    Evidencia M018 (Entrevistador):
+      Should users have the capability to customize their alerts
+    Evidencia M019 (Participante):
+      2. no
+    Evidencia M019 (Participante):
+      short reminder via sms
+    Alcance / observación: Requisito de preferencia inicial, con canal y ausencia de personalización posteriormente especificados.
+

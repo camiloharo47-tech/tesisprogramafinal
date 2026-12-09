@@ -1,0 +1,97 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex.fmt)
+ restricted \write18 enabled.
+entering extended mode
+(vista_capitulo04.tex
+LaTeX2e <2026-06-01>
+L3 programming layer <2026-07-20>
+(C:\Users\sebastian\AppData\Local\Programs\MiKTeX\tex/latex/base\report.cls
+Document Class: report 2025/01/22 v1.4n Standard LaTeX document class
+(C:\Users\sebastian\AppData\Local\Programs\MiKTeX\tex/latex/base\size12.clo))
+(C:\Users\sebastian\AppData\Local\Programs\MiKTeX\tex/latex/base\inputenc.sty)
+(C:\Users\sebastian\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty)
+(C:\Users\sebastian\AppData\Local\Programs\MiKTeX\tex/generic/babel\babel.sty
+(C:\Users\sebastian\AppData\Local\Programs\MiKTeX\tex/generic/babel\txtbabel.de
+f)
+*************************************
+* Local config file bblopts.cfg used
+*
+(C:\Users\sebastian\AppData\Local\Programs\MiKTeX\tex/latex/arabi\bblopts.cfg)
+(C:\Users\sebastian\AppData\Local\Programs\MiKTeX\tex/generic/babel/locale/es\b
+abel-spanish.tex)
+(C:\Users\sebastian\AppData\Local\Programs\MiKTeX\tex/latex/babel-spanish\spani
+sh.ldf))
+(C:\Users\sebastian\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.s
+ty
+(C:\Users\sebastian\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty
+)
+(C:\Users\sebastian\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty
+(C:\Users\sebastian\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty))
+
+(C:\Users\sebastian\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.c
+fg))
+(C:\Users\sebastian\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.s
+ty)
+(C:\Users\sebastian\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.s
+ty
+(C:\Users\sebastian\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.s
+ty
+(C:\Users\sebastian\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty)
+(C:\Users\sebastian\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphi
+cs.cfg)
+(C:\Users\sebastian\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdftex
+.def)))
+(C:\Users\sebastian\AppData\Local\Programs\MiKTeX\tex/latex/tools\longtable.sty
+) (C:\Users\sebastian\AppData\Local\Programs\MiKTeX\tex/latex/tools\array.sty)
+(C:\Users\sebastian\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.sty
+For additional information on amsmath, use the `?' option.
+
+(C:\Users\sebastian\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.sty
+(C:\Users\sebastian\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty)
+)
+(C:\Users\sebastian\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty)
+ (C:\Users\sebastian\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty
+)) (C:\Users\sebastian\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty)
+(C:\Users\sebastian\AppData\Local\Programs\MiKTeX\tex/latex/setspace\setspace.s
+ty)
+(C:\Users\sebastian\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend
+-pdftex.def) (vista_capitulo04.aux)
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+
+(C:\Users\sebastian\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pd
+f.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+)
+(C:\Users\sebastian\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstop
+df-base.sty
+(C:\Users\sebastian\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-s
+ys.cfg)) (capitulo04_deepeval.tex
+Cap\'{\i }tulo 4.
+
+Underfull \hbox (badness 1117) in paragraph at lines 19--19
+[][]\T1/cmr/m/n/10 Depósito iden-ti-fi-ca-do en el re-gis-tro de fuen-tes del p
+ro-yec-to: $\T1/cmtt/m/n/10 https : / / zenodo . org / records /
+[1{C:/Users/sebastian/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}]
+[2] [3] [4] [5] [6 <./medias_25.png (PNG copy)>] [7] [8] [9]) [10]
+(vista_capitulo04.aux) )
+(see the transcript file for additional information) <C:\Users\sebastian\AppDat
+a\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecti1200.pk> <C:\Users\sebast
+ian\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ectt1200.pk> <C:\Us
+ers\sebastian\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ectt1095.
+pk> <C:\Users\sebastian\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600
+\ecrm1095.pk> <C:\Users\sebastian\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen
+/ec/dpi600\ectt1000.pk> <C:\Users\sebastian\AppData\Local\MiKTeX\fonts/pk/ljfou
+r/jknappen/ec/dpi600\ecrm1000.pk> <C:\Users\sebastian\AppData\Local\MiKTeX\font
+s/pk/ljfour/jknappen/ec/dpi600\ecrm0700.pk> <C:\Users\sebastian\AppData\Local\M
+iKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm0800.pk> <C:\Users\sebastian\AppDa
+ta\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1440.pk> <C:\Users\sebas
+tian\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1200.pk> <C:\U
+sers\sebastian\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1728
+.pk> <C:\Users\sebastian\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi60
+0\ecbx2488.pk><C:/Users/sebastian/AppData/Local/Programs/MiKTeX/fonts/type1/pub
+lic/amsfonts/cm/cmmi12.pfb><C:/Users/sebastian/AppData/Local/Programs/MiKTeX/fo
+nts/type1/public/amsfonts/cm/cmmi8.pfb><C:/Users/sebastian/AppData/Local/Progra
+ms/MiKTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb><C:/Users/sebastian/AppData/
+Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb>
+Output written on vista_capitulo04.pdf (10 pages, 230142 bytes).
+Transcript written on vista_capitulo04.log.

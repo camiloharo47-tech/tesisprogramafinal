@@ -1,0 +1,107 @@
+REFERENCIA POR ENTREVISTA — PENDIENTE DE VALIDACIÓN HUMANA
+
+Extraída de esqui/requisitos_funcionales.txt, sin modificar sus enunciados,
+clasificaciones ni citas. Esta referencia fue preparada con ayuda de IA;
+no constituye todavía un documento elaborado o validado manualmente.
+
+RESPALDADO: incluir el alcance confirmado tras revisar la evidencia.
+PARCIAL: considerar solo el enunciado limitado a lo expresado.
+NO IDENTIFICADO: se conserva para trazabilidad; NO es un RF esperado.
+ADICIONALES: revisar y considerar las funciones respaldadas por el diálogo.
+Las citas se mantienen en su idioma original. No se han traducido aquí.
+Las rutas JSON y Excel parten de la carpeta entrevistas del proyecto.
+
+========================================================================
+ESQUI-17
+========================================================================
+Entrevista limpia: entrevistas/ESQUI-17.txt
+JSON de origen: interviews_json/ed345832-0cec-4695-8f89-7eeb230076bd.json
+Excel correspondiente: interviews_categorized_rq3/ed345832-0cec-4695-8f89-7eeb230076bd.xlsx
+Fuente de las citas: messages[position].message_text del JSON.
+El Excel clasifica preguntas; no se utilizó como catálogo de RF.
+
+Observaciones de la entrevista:
+  - La palabra hiring se desarrolla en M010–M011 como contratación laboral, no como alquiler de equipo. No se sustituye por la acepción del catálogo.
+  - El calendario de eventos se plantea para el futuro y queda separado del alcance inmediato.
+  - M007 confirma conjuntamente las funciones propuestas en M006.
+
+ESQUI-17-R1 | Ski-R1 | RESPALDADO
+  El sitio deberá gestionar reservas mediante un calendario sincronizado y mostrar disponibilidad en tiempo real.
+    Evidencia M005 (Participante):
+      The website should manage new reservations
+    Evidencia M006 (Entrevistador):
+      booking calendar synchronization
+    Evidencia M007 (Participante):
+      Yes all of them
+    Evidencia M015 (Participante):
+      Real-time availability is a must
+
+ESQUI-17-R2 | Ski-R2 | NO IDENTIFICADO
+  No se incluye como requisito esperado de esta entrevista.
+  Observación: No se solicitan redes sociales ni su conexión con el sitio.
+
+ESQUI-17-R3 | Ski-R3 | PARCIAL
+  El sistema deberá centralizar la gestión de cuentas e impuestos de todos los centros y compartir el calendario necesario para las reservas.
+    Evidencia M011 (Participante):
+      a centrelized database to manage accounts taxes etc in all resorts at one central location
+    Evidencia M013 (Participante):
+      the calender with opening, thats needed for customers to book a visit.
+    Alcance / observación: La base se pide para cuentas e impuestos; no se confirma que incluya inventario y alquileres.
+
+ESQUI-17-R4 | Ski-R4 | NO IDENTIFICADO
+  No se incluye como requisito esperado de esta entrevista.
+  Observación: No se solicita gestión de inventario.
+
+ESQUI-17-R5 | Ski-R5 | PARCIAL
+  El sitio deberá mostrar el pronóstico meteorológico de los centros y actualizarlo con cada consulta del cliente.
+    Evidencia M007 (Participante):
+      a weather forecast for the ski resorts
+    Evidencia M009 (Participante):
+      The weather infomration should be updated with each inquiry from a customer
+    Alcance / observación: No se solicitan pronósticos o condiciones de nieve.
+
+ESQUI-17-R6 | Ski-R6 | PARCIAL
+  El sitio deberá permitir que los clientes reserven clases de entrenamiento.
+    Evidencia M005 (Participante):
+      the customers should be able to book training classes
+    Alcance / observación: No se solicitan alquileres de ropa o equipo; hiring se refiere a contratación laboral.
+
+ESQUI-17-R7 | Ski-R7 | PARCIAL
+  El sistema de reservas deberá integrar pasarelas de pago.
+    Evidencia M006 (Entrevistador):
+      payment gateways
+    Evidencia M007 (Participante):
+      Yes all of them
+    Alcance / observación: No se precisan proveedores ni cobertura de pagos de alquileres.
+
+ESQUI-17-R8 | Ski-R8 | NO IDENTIFICADO
+  No se incluye como requisito esperado de esta entrevista.
+  Observación: La gestión de cuentas e impuestos no incluye una petición explícita de reportes.
+
+FUNCIONES ADICIONALES CON EVIDENCIA
+
+ESQUI-17-A01 | Adicional al catálogo
+  El sitio deberá publicar vacantes y gestionar postulaciones de empleo.
+    Evidencia M010 (Entrevistador):
+      posting job listings or managing applications
+    Evidencia M011 (Participante):
+      Yes there should be job listings and management applications
+
+ESQUI-17-A02 | Adicional al catálogo
+  El sistema deberá permitir perfiles de clientes.
+    Evidencia M006 (Entrevistador):
+      customer profiles
+    Evidencia M007 (Participante):
+      Yes all of them
+
+ESQUI-17-A03 | Adicional al catálogo
+  El sistema deberá restringir la base administrativa al personal interno, permitiendo a clientes consultar el calendario de disponibilidad.
+    Evidencia M013 (Participante):
+      The database is exclusivly for internal use, ecxept for the calender with opening
+
+ESQUI-17-A04 | Adicional al catálogo
+  El calendario podrá incorporar eventos especiales en una fase futura.
+    Evidencia M015 (Participante):
+      special events aren´t planed yet but the funktionality should be possible in the future
+    Alcance / observación: Capacidad futura explícita; no se considera obligatoria para la primera versión.
+

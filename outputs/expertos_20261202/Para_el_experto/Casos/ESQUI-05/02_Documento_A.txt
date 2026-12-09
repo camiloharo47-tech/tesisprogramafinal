@@ -1,0 +1,23 @@
+Resumen de las funciones identificadas, sin añadir funciones nuevas:
+•	RF-001: El sistema deberá ampliar nuestro alcance de clientes.
+•	RF-002: El sistema deberá permitir a los clientes realizar reservas
+•	RF-003: El sistema deberá contratar servicios.
+•	RF-004: El sistema deberá efectuar pagos en línea.
+•	RF-005: El sistema deberá gestionar el inventario de los clientes
+•	RF-006: El sistema deberá permitir que los clientes reserven habitaciones de hotel
+•	RF-007: El sistema deberá permitir que los clientes se inscriban en clases de formación
+•	RF-008: El sistema deberá Implementar una base de datos unificada para todas las estaciones nos ayudará a gestionar las reservas.
+•	RF-009: El sistema deberá realizar un seguimiento del inventario como los equipos de SKY.
+•	RF-010: El sistema deberá supervisar las finanzas en tiempo real.
+•	RF-011: El sistema deberá permitir que los clientes paguen los servicios en línea de manera segura, incluyendo depósitos para las reservas o pagos completos.
+•	RF-012: Proporcionar pronósticos del tiempo y de las condiciones de la nieve en tiempo real mediante el sitio web para los huéspedes que planifican sus viajes mejorará la experiencia general de los clientes, ofreciéndoles toda la información que necesitan en un solo lugar.
+•	RF-013: El sistema deberá adaptarse a dispositivos móviles
+•	RF-014: El sistema deberá ser fácil de utilizar desde dispositivos móviles
+•	RF-015: El sistema deberá implementar un sistema de reservas de alojamiento y de servicios en línea.
+•	RF-016: El sistema deberá permitir a los clientes reservar habitaciones
+•	RF-017: El sistema deberá alquilar equipos e inscribirse en clases en línea, agilizando todo el proceso.
+•	RF-018: El sistema deberá contar con un nivel de usabilidad muy alto.
+•	RF-019: Incluir algún tipo de número de reserva o código-curre en el correo electrónico de la reserva para evitar que los clientes tengan que pasar por todo el proceso de ingreso.
+•	RF-020: Enviar correos electrónicos de confirmación de las reservas a los clientes.
+•	RF-021: Incluyendo un número de reserva o código-curre en lugar de obligarlos a realizar un proceso prolongado
+•	RF-022: El sistema deberá permitir que el personal escanee los códigos córrero utilizando teléfonos en los puntos de acceso de las estaciones para agilizar el proceso de registro de entrada.

@@ -1,0 +1,24 @@
+2.2 Funciones del producto
+(Fuera del alcance de la tesis)
+Resumen de las funciones identificadas, sin añadir funciones nuevas:
+•	RF-001: El sistema deberá reestructurar todo el negocio mediante soluciones digitales sin generar demasiadas interrupciones en sus operaciones actuales.
+•	RF-002: Consultar los pronósticos meteorológicos de la región.
+•	RF-003: Integrar pronósticos meteorológicos en tiempo real, al sistema
+•	RF-004: El sistema deberá mostrar los pronósticos meteorológicos actuales
+•	RF-005: El sistema deberá permitir a los usuarios buscar pronósticos meteorológicos por fecha
+•	RF-006: El sistema deberá mostrar los pronósticos meteorológicos para la ciudad de Estados Unidos
+•	RF-007: El sistema deberá incluir detalles adicionales relacionados con el clima, como las condiciones de la nieve, alertas o pronósticos específicos de temperatura.
+•	RF-008: El sistema deberá actualizar la información meteorológica en tiempo real.
+•	RF-009: El sistema deberá incluir las condiciones de la nieve en la información meteorológica.
+•	RF-010: El sistema deberá captar una audiencia más amplia a través de la vinculación con Twitter, Facebook e Instagram.
+•	RF-011: El sistema deberá compartir promociones automáticamente
+•	RF-012: El sistema deberá compartir contenido generado por los usuarios de las estaciones
+•	RF-013: El sistema deberá compartir reseñas y testimonios de clientes
+•	RF-014: El sistema deberá Incorporar esos elementos puede mejorar significativamente la participación de los clientes.
+•	RF-015: El sistema deberá generar confianza mediante las experiencias de otros usuarios.
+•	RF-016: El sistema deberá publicar cada semana una publicación sobre las novedades de la estación, el clima y fotografías.
+•	RF-017: El sistema deberá generar informes o paneles de visualizaciones específicos para supervisar las operaciones del negocio.
+•	RF-018: Utilizar una base de datos escuelle puede unificar tus datos de manera eficiente.
+•	RF-019: El sistema deberá acceder a la base de datos para realizar actualizaciones en tiempo real o realizar sincronizaciones programadas de datos entre las estaciones y el sistema central.
+•	RF-020: El sistema deberá mantener la consistencia de los datos sin sobrecargar el sistema.
+•	RF-021: El sistema deberá notificar cuando se produzca una sincronización o se detecten discrepancias.

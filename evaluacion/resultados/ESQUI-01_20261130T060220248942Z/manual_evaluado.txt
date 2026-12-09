@@ -1,0 +1,201 @@
+REFERENCIA POR ENTREVISTA
+
+Extraída de esqui/requisitos_funcionales.txt, sin modificar sus enunciados,
+clasificaciones ni citas. Esta referencia fue preparada con ayuda de IA;
+no constituye todavía un documento elaborado o validado manualmente.
+
+RESPALDADO: incluir el alcance confirmado tras revisar la evidencia.
+PARCIAL: considerar solo el enunciado limitado a lo expresado.
+NO IDENTIFICADO: se conserva para trazabilidad; NO es un RF esperado.
+ADICIONALES: revisar y considerar las funciones respaldadas por el diálogo.
+Las citas se mantienen en su idioma original. No se han traducido aquí.
+Las rutas JSON y Excel parten de la carpeta entrevistas del proyecto.
+
+========================================================================
+ESQUI-01
+========================================================================
+Entrevista limpia: entrevistas/ESQUI-01.txt
+JSON de origen: interviews_json/1b305218-1222-41cb-a0f2-68655305da56.json
+Excel correspondiente: interviews_categorized_rq3/1b305218-1222-41cb-a0f2-68655305da56.xlsx
+Fuente de las citas: messages[position].message_text del JSON.
+El Excel clasifica preguntas; no se utilizó como catálogo de RF.
+
+Observaciones de la entrevista:
+  - Varias funciones detalladas son propuestas del entrevistador aceptadas explícitamente por el participante. Se citan ambas intervenciones.
+  - La palabra hiring se desarrolla aquí como contratación de personal (M057–M059), además de las reservas de equipo para clases. No se debe confundir ambas funciones.
+
+ESQUI-01-R1 | Ski-R1 | RESPALDADO
+  El sistema deberá permitir reservar habitaciones en línea y consultar habitaciones disponibles por fecha, ubicación y filtros, mostrando fotos, servicios, precios y disponibilidad.
+    Evidencia M003 (Participante):
+      Quiero un nuevo sitio web con un portal de reservas en línea para realizar reservas de hoteles.
+    Evidencia M028 (Entrevistador):
+      Funcionalidad de búsqueda.
+    Evidencia M028 (Entrevistador):
+      Información detallada de las habitaciones.
+    Evidencia M029 (Participante):
+      ¡Perfecto!
+
+ESQUI-01-R2 | Ski-R2 | RESPALDADO
+  El sistema deberá conectar el sitio con plataformas de publicidad en redes sociales y mostrar sus publicaciones para promocionar los centros de esquí.
+    Evidencia M007 (Participante):
+      Conexión de las redes sociales con el sitio web para realizar publicidad.
+    Evidencia M053 (Participante):
+      La idea de integrar plataformas publicitarias y mostrar las publicaciones de las redes sociales es lo más importante para mí.
+    Alcance / observación: Se confirman publicidad y publicaciones. La publicación automática propuesta en M052 no queda priorizada ni confirmada específicamente.
+
+ESQUI-01-R3 | Ski-R3 | RESPALDADO
+  El sistema deberá usar una base de datos centralizada, alimentada principalmente desde el sitio web, para registrar reservas, clases, contrataciones e inventario de cada centro.
+    Evidencia M017 (Participante):
+      Debería almacenar las reservas de alojamiento, las reservas de clases, las contrataciones y el inventario de cada estación. Deberá obtener los datos principalmente del sitio web.
+
+ESQUI-01-R4 | Ski-R4 | PARCIAL
+  El sistema deberá controlar equipos de esquí, materiales de mantenimiento de remontes y otros materiales de los centros; permitir ampliar los tipos de inventario y registrar alertas de existencias bajas o mantenimiento.
+    Evidencia M035 (Participante):
+      Debería realizar un seguimiento de los equipos de esquí, los equipos de mantenimiento de los remontes y, en general, de todos los materiales necesarios para las estaciones de esquí.
+    Evidencia M036 (Entrevistador):
+      Alertas y notificaciones.
+    Evidencia M037 (Participante):
+      ¡Suena bien! Un aspecto adicional: quiero tener flexibilidad respecto a los tipos de inventario, es decir, la lista de tipos de inventario deberá poder ampliarse.
+    Alcance / observación: La gestión de materiales está respaldada; la ropa mencionada expresamente en el catálogo no se individualiza en la conversación.
+
+ESQUI-01-R5 | Ski-R5 | RESPALDADO
+  El sistema deberá mostrar el pronóstico meteorológico y las condiciones de nieve del centro correspondiente al usuario, con datos actualizados del servicio meteorológico.
+    Evidencia M003 (Participante):
+      Los clientes también deberían poder consultar el pronóstico del tiempo de las estaciones.
+    Evidencia M009 (Participante):
+      El sitio web debería proporcionar información sobre el clima y las condiciones de la nieve a los clientes que se alojan en alguna de las estaciones.
+    Evidencia M061 (Participante):
+      El sistema debería detectar en qué estación se encuentra el usuario y mostrar la información correspondiente.
+    Evidencia M062 (Entrevistador):
+      Integrarse con un servicio meteorológico confiable.
+    Evidencia M063 (Participante):
+      Perfecto.
+    Alcance / observación: El participante pide detectar el centro del usuario; el entrevistador lo interpreta mediante su interacción con el sitio. No se establece un mecanismo de geolocalización concreto.
+
+ESQUI-01-R6 | Ski-R6 | PARCIAL
+  El sistema deberá permitir reservar clases de esquí seleccionando profesor y tamaño del grupo, y reservar equipo cuando sea necesario.
+    Evidencia M031 (Participante):
+      Los usuarios podrán seleccionar al instructor, el tamaño del grupo y reservar equipos si los necesitan.
+    Alcance / observación: No se especifica alquiler de ropa, que forma parte del alcance del catálogo.
+
+ESQUI-01-R7 | Ski-R7 | RESPALDADO
+  El sistema deberá procesar pagos en línea de reservas de hotel, clases y alquiler de equipos, con distintos medios de pago.
+    Evidencia M028 (Entrevistador):
+      Procesamiento de pagos.
+    Evidencia M028 (Entrevistador):
+      Diferentes métodos de pago.
+    Evidencia M029 (Participante):
+      ¡Perfecto!
+    Evidencia M032 (Entrevistador):
+      Procesamiento de pagos.
+    Evidencia M032 (Entrevistador):
+      Tarifas de las clases y alquiler de equipos.
+    Evidencia M033 (Participante):
+      ¡Suena bien!
+    Alcance / observación: Función propuesta por el entrevistador y aceptada en M029 y M033.
+
+ESQUI-01-R8 | Ski-R8 | RESPALDADO
+  El sistema deberá permitir configurar informes con datos de la base centralizada, mostrarlos como paneles y exportarlos a PDF.
+    Evidencia M041 (Participante):
+      Quiero poder configurar los informes de manera flexible, basándome en los datos almacenados en la base de datos. Los informes deberán presentarse mediante paneles de control que puedan exportarse a archivos PDF.
+
+FUNCIONES ADICIONALES CON EVIDENCIA
+
+ESQUI-01-A01 | Adicional al catálogo
+  El sistema deberá permitir al personal modificar reservas, corregir datos y actualizar el inventario, incluso cuando la reserva llegue por teléfono.
+    Evidencia M019 (Participante):
+      Las reservas de alojamiento, las reservas de clases, etc., también deberían poder ser modificadas por los empleados en caso de que un cliente llame por teléfono y no realice la reserva mediante el sitio web.
+    Evidencia M019 (Participante):
+      En caso de que existan datos dañados o se incorporen nuevos artículos al inventario, deberán poder realizar modificaciones.
+
+ESQUI-01-A02 | Adicional al catálogo
+  El sistema deberá controlar el acceso por roles y permitir al propietario o administrador modificar los permisos del personal cuando sea necesario.
+    Evidencia M021 (Participante):
+      Dependiendo de sus funciones.
+    Evidencia M023 (Participante):
+      Quiero un sistema en el que pueda modificar los permisos de los empleados en cualquier momento.
+    Evidencia M024 (Entrevistador):
+      Por ti o por un administrador.
+    Evidencia M025 (Participante):
+      ¡Suena perfecto!
+
+ESQUI-01-A03 | Adicional al catálogo
+  El sistema deberá permitir crear y gestionar cuentas de clientes para administrar sus datos personales y reservas.
+    Evidencia M028 (Entrevistador):
+      Creación y gestión de cuentas de usuario.
+    Evidencia M029 (Participante):
+      ¡Perfecto!
+
+ESQUI-01-A04 | Adicional al catálogo
+  El sistema deberá generar confirmaciones y recibos de reservas de hotel y clases, con notificaciones por correo electrónico.
+    Evidencia M028 (Entrevistador):
+      Confirmación de reservas y generación de comprobantes.
+    Evidencia M028 (Entrevistador):
+      Notificaciones por correo electrónico.
+    Evidencia M029 (Participante):
+      ¡Perfecto!
+    Evidencia M032 (Entrevistador):
+      Confirmación de reservas y generación de comprobantes.
+    Evidencia M033 (Participante):
+      ¡Suena bien!
+
+ESQUI-01-A05 | Adicional al catálogo
+  El sistema deberá permitir cancelar y modificar reservas de hotel y clases.
+    Evidencia M028 (Entrevistador):
+      Opciones de cancelación y modificación.
+    Evidencia M029 (Participante):
+      ¡Perfecto!
+    Evidencia M032 (Entrevistador):
+      Opciones de cancelación y modificación.
+    Evidencia M033 (Participante):
+      ¡Suena bien!
+
+ESQUI-01-A06 | Adicional al catálogo
+  El sistema deberá permitir publicar reseñas y valoraciones sobre habitaciones, servicios, clases e instructores.
+    Evidencia M028 (Entrevistador):
+      Opiniones de los usuarios.
+    Evidencia M028 (Entrevistador):
+      Valoraciones de las habitaciones y los servicios.
+    Evidencia M029 (Participante):
+      ¡Perfecto!
+    Evidencia M032 (Entrevistador):
+      Opiniones y valoraciones de los usuarios.
+    Evidencia M032 (Entrevistador):
+      Clases e instructores.
+    Evidencia M033 (Participante):
+      ¡Suena bien!
+
+ESQUI-01-A07 | Adicional al catálogo
+  El sistema deberá mostrar ofertas y promociones de habitaciones y clases.
+    Evidencia M028 (Entrevistador):
+      Ofertas especiales y promociones.
+    Evidencia M029 (Participante):
+      ¡Perfecto!
+    Evidencia M032 (Entrevistador):
+      Ofertas especiales y promociones.
+    Evidencia M033 (Participante):
+      ¡Suena bien!
+
+ESQUI-01-A08 | Adicional al catálogo
+  El sistema deberá permitir crear ofertas de empleo, recibir solicitudes y documentos, filtrar candidatos y seguir el estado de sus postulaciones.
+    Evidencia M058 (Entrevistador):
+      Publicación de ofertas de empleo.
+    Evidencia M058 (Entrevistador):
+      Presentación de solicitudes.
+    Evidencia M058 (Entrevistador):
+      Selección y filtrado de candidatos.
+    Evidencia M058 (Entrevistador):
+      Seguimiento de solicitudes.
+    Evidencia M059 (Participante):
+      Sí, perfecto.
+
+ESQUI-01-A09 | Adicional al catálogo
+  El sistema deberá permitir programar entrevistas laborales, comunicarse con candidatos y enviar avisos de estados de postulación y entrevistas.
+    Evidencia M058 (Entrevistador):
+      Programación de entrevistas.
+    Evidencia M058 (Entrevistador):
+      Herramientas de comunicación.
+    Evidencia M058 (Entrevistador):
+      Notificaciones y alertas.
+    Evidencia M059 (Participante):
+      Sí, perfecto.

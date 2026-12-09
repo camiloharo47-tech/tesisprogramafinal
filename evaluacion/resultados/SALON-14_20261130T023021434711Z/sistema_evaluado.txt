@@ -1,0 +1,25 @@
+•	RF-001: El sistema deberá ofrecer un sistema de reservas para que los clientes puedan programar citas.
+•	RF-002: El sistema deberá realizar un seguimiento de los registros del negocio, como recibo gastos salarios, impuesto sobre bienes y servicios, entre otros.
+•	RF-003: El sistema deberá Ser un seguimiento de los suministros.
+•	RF-004: El sistema deberá notificar cuando es tempo para gocharse y sea necesario realizar nuevos pedidos.
+•	RF-005: Proporcionar información mediante informes para administrar el negocio de manera más eficiente.
+•	RF-006: El sistema deberá permitir a los clientes reservar citas en línea.
+•	RF-007: Utilizar un sistema de papel y bolígrafo para gestionar las citas puede resultar complicado a medida que el negocio crece.
+•	RF-008: El sistema deberá integrar el calendario con algún calendario existente, como Google Calendar o Outlook, tanto para ti como para tus empleados.
+•	RF-009: El sistema deberá facilitar la planificación de las citas tanto para ti como para tus clientes.
+•	RF-010: El sistema deberá enviar notificaciones o recordatorios a los estilistas sobre sus horarios o cualquier cambio.
+•	RF-011: No se necesitan notificaciones adicionales y realizaré la rotación de turnos manualmente.
+•	RF-012: El sistema deberá mostrar a los datos financieros.
+•	RF-013: El sistema deberá generar informes automáticamente de manera periódica.
+•	RF-014: El sistema deberá generar informes preferiblemente de manera periódica.
+•	RF-015: El sistema deberá personalizar los informes según sea necesario.
+•	RF-016: El sistema deberá generar formatos específicos para facilitar el intercambio de información como archivos PDE u hojas de cálculo que puedan enviarse directamente por correo electrónico a tu contador.
+•	RF-017: Contar con información sobre los periodos de mayor demanda de los clientes puede ayudar considerablemente a realizar una asignación eficiente del personal.
+•	RF-018: El sistema deberá representar la información de manera visual única
+•	RF-019: El sistema deberá generar automáticamente solicitudes de reposición
+•	RF-020: El sistema deberá proporcionar notificaciones solo cuando sea necesario reponer las existencias
+•	RF-021: El sistema deberá establecer un seguimiento básico del inventario y notificaciones cuando las existencias sean bajas deberías ser un buen comienzo.
+•	RF-022: El sistema deberá monitorear los suministros esenciales
+•	RF-023: Administrar el negocio de manera más eficiente
+•	RF-024: El sistema deberá obtener automáticamente datos de fuentes externas para realizar las comparaciones entre ciudades.
+•	RF-025: El sistema deberá gestionar manualmente el ingreso de los datos.

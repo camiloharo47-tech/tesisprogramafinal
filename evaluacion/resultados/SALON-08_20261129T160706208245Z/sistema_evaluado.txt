@@ -1,0 +1,197 @@
+3.2 Requisitos funcionales
+Los RF se organizan mediante una ficha adaptada de identificación, comportamiento y criterios de aceptación. La estructura del documento permanece basada en IEEE 830-1998; la ficha no es una plantilla literal ni una declaración de cumplimiento de ISO/IEC/IEEE 29148. Los campos sin evidencia quedan pendientes de aclaración y los detalles se reproducen literalmente de la entrevista.
+RF-001
+Nombre: permitir a los clientes programar citas
+Origen: Entrevista 8
+Enunciado: El sistema deberá permitir a los clientes programar citas
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Me gustaría contar con un sistema para mi salón que ofrezca un sistema de reservas para que los clientes puedan programar citas, que realice un seguimiento de los registros de mi negocio, controle los suministros y me notifique cuando estén por agotarse y sea necesario realizar nuevos pedidos.
+Comportamiento principal:
+•	Me gustaría contar con un sistema para mi salón que ofrezca un sistema de reservas para que los clientes puedan programar citas, que realice un seguimiento de los registros de mi negocio, controle los suministros y me notifique cuando estén por agotarse y sea necesario realizar nuevos pedidos.
+•	Además, debería proporcionar información mediante informes para administrar el negocio de manera más eficiente.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-002
+Nombre: realizar un seguimiento de los registros de mi negocio
+Origen: Entrevista 8
+Enunciado: El sistema deberá realizar un seguimiento de los registros de mi negocio
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Me gustaría contar con un sistema para mi salón que ofrezca un sistema de reservas para que los clientes puedan programar citas, que realice un seguimiento de los registros de mi negocio, controle los suministros y me notifique cuando estén por agotarse y sea necesario realizar nuevos pedidos.
+Comportamiento principal:
+•	Me gustaría contar con un sistema para mi salón que ofrezca un sistema de reservas para que los clientes puedan programar citas, que realice un seguimiento de los registros de mi negocio, controle los suministros y me notifique cuando estén por agotarse y sea necesario realizar nuevos pedidos.
+•	Además, debería proporcionar información mediante informes para administrar el negocio de manera más eficiente.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-003
+Nombre: controlar los suministros
+Origen: Entrevista 8
+Enunciado: El sistema deberá controlar los suministros
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Me gustaría contar con un sistema para mi salón que ofrezca un sistema de reservas para que los clientes puedan programar citas, que realice un seguimiento de los registros de mi negocio, controle los suministros y me notifique cuando estén por agotarse y sea necesario realizar nuevos pedidos.
+Comportamiento principal:
+•	Me gustaría contar con un sistema para mi salón que ofrezca un sistema de reservas para que los clientes puedan programar citas, que realice un seguimiento de los registros de mi negocio, controle los suministros y me notifique cuando estén por agotarse y sea necesario realizar nuevos pedidos.
+•	Además, debería proporcionar información mediante informes para administrar el negocio de manera más eficiente.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-004
+Nombre: realizar nuevos pedidos
+Origen: Entrevista 8
+Enunciado: El sistema deberá realizar nuevos pedidos
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Me gustaría contar con un sistema para mi salón que ofrezca un sistema de reservas para que los clientes puedan programar citas, que realice un seguimiento de los registros de mi negocio, controle los suministros y me notifique cuando estén por agotarse y sea necesario realizar nuevos pedidos.
+Comportamiento principal:
+•	Me gustaría contar con un sistema para mi salón que ofrezca un sistema de reservas para que los clientes puedan programar citas, que realice un seguimiento de los registros de mi negocio, controle los suministros y me notifique cuando estén por agotarse y sea necesario realizar nuevos pedidos.
+•	Además, debería proporcionar información mediante informes para administrar el negocio de manera más eficiente.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-005
+Nombre: realizar nuevos pedidos cuando sea necesario
+Origen: Entrevista 8
+Enunciado: El sistema deberá realizar nuevos pedidos cuando sea necesario
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Como mencioné anteriormente, me gustaría contar con un sistema para mi salón que ofrezca un sistema de reservas para que los clientes puedan programar citas, que realice un seguimiento de los registros de mi negocio, controle los suministros y me notifique cuando estén por agotarse y sean necesarios realizar nuevos pedidos.
+•	Además, debería proporcionar información mediante informes para administrar el negocio de manera más eficiente.
+•	Para confirmar, las funcionalidades que buscas en este sistema para el salón son un sistema de reservas de citas, un sistema de gestión de los registros del negocio, un sistema de seguimiento del inventario con notificaciones sobre los suministros y un sistema de generación de informes con datos del negocio.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+•	Para confirmar, las funcionalidades que buscas en este sistema para el salón son un sistema de reservas de citas, un sistema de gestión de los registros del negocio, un sistema de seguimiento del inventario con notificaciones sobre los suministros y un sistema de generación de informes con datos del negocio.
+Criterios de aceptación:
+Pendiente de aclaración
+RF-006
+Nombre: permitir a los clientes reservar citas
+Origen: Entrevista 8
+Enunciado: El sistema deberá permitir a los clientes reservar citas.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	También quiero ofrecer una solución conveniente para que los clientes puedan reservar citas.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-007
+Nombre: ayudar a planificar los horarios
+Origen: Entrevista 8
+Enunciado: El sistema deberá ayudar a planificar los horarios
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Parece que el sistema de reservas debería ayudar a planificar los horarios
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-008
+Nombre: asignar al personal de manera eficiente
+Origen: Entrevista 8
+Enunciado: El sistema deberá asignar al personal de manera eficiente.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+•	Después de seleccionar un horario, el cliente ingresa sus datos personales si es un cliente nuevo o inicia sesión, si ya ha utilizado el sistema anteriormente.
+Datos de entrada y validaciones:
+•	En segundo lugar, la selección de servicios.
+•	Al seleccionar esta opción, el cliente es dirigido a una página que muestra todos los servicios disponibles.
+•	Allí puede seleccionar uno o varios servicios de su interés.
+•	En tercer lugar, la selección del empleado y del horario.
+Comportamiento principal:
+•	asignar al personal de manera eficiente.
+•	En segundo lugar, la selección de servicios.
+•	Al seleccionar esta opción, el cliente es dirigido a una página que muestra todos los servicios disponibles.
+•	Allí puede seleccionar uno o varios servicios de su interés.
+•	En tercer lugar, la selección del empleado y del horario.
+•	A continuación, el cliente visualiza los empleados y los horarios disponibles según los servicios seleccionados.
+•	Puede elegir al peluquero de su preferencia y un horario disponible.
+Reglas de negocio:
+•	Cuando un cliente accede a la aplicación o al sitio web, visualiza una página de inicio que ofrece la opción de reservar una cita.
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+•	En quinto lugar, la confirmación, finalmente, el cliente recibe un mensaje de confirmación que resume los detalles de su reserva.
+Criterios de aceptación:
+Pendiente de aclaración
+RF-009
+Nombre: No dudes en ponerte en contacto si tienes más preguntas o necesitas asistencia adicional en el futuro
+Origen: Entrevista 8
+Enunciado: No dudes en ponerte en contacto si tienes más preguntas o necesitas asistencia adicional en el futuro.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+•	Espero con interés nuestra próxima sesión.
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+Pendiente de aclaración
+Reglas de negocio:
+•	No dudes en ponerte en contacto si tienes más preguntas o necesitas asistencia adicional en el futuro.
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración

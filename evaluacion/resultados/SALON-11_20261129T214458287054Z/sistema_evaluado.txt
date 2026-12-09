@@ -1,0 +1,594 @@
+3.2 Requisitos funcionales
+Los RF se organizan mediante una ficha adaptada de identificación, comportamiento y criterios de aceptación. La estructura del documento permanece basada en IEEE 830-1998; la ficha no es una plantilla literal ni una declaración de cumplimiento de ISO/IEC/IEEE 29148. Los campos sin evidencia quedan pendientes de aclaración y los detalles se reproducen literalmente de la entrevista.
+RF-001
+Nombre: Implementar un sistema informático para automatizar las reservas
+Origen: Entrevista 11
+Enunciado: Implementar un sistema informático para automatizar las reservas
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Queremos implementar un nuevo sistema informático para automatizar las reservas
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-002
+Nombre: realizar un seguimiento de los registros del negocio
+Origen: Entrevista 11
+Enunciado: El sistema deberá realizar un seguimiento de los registros del negocio.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	realizar un seguimiento de los registros del negocio
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-003
+Nombre: gestionar el inventario
+Origen: Entrevista 11
+Enunciado: El sistema deberá gestionar el inventario.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	gestionar el inventario
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-004
+Nombre: generar informes
+Origen: Entrevista 11
+Enunciado: El sistema deberá generar informes.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Los clientes acuden personalmente al salón o llaman por teléfono para programar sus citas y registramos sus datos de manera manual.
+Comportamiento principal:
+•	generar informes.
+•	Esto nos ayudará a mejorar la planificación de los horarios del personal y aumentar la eficiencia general de nuestro salón.
+•	Con el nuevo sistema, imagino una plataforma de reservas en línea donde los clientes puedan programar citas fácilmente.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+•	Este proceso dificulta el seguimiento de la disponibilidad y puede provocar reservas duplicadas.
+•	Esto nos permitiría consultar la disponibilidad en tiempo real, reducir los errores y ayudarnos a signar al personal de manera más eficiente según la demanda prevista de los clientes.
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-005
+Nombre: Confirmación automáticas de reservas mediante correo electrónico o mensajes de texto
+Origen: Entrevista 11
+Enunciado: Confirmación automáticas de reservas mediante correo electrónico o mensajes de texto
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	En primer lugar, me gustaría contar con confirmación automáticas de las reservas mediante correo electrónico o mensajes de texto para mantener informados a los clientes.
+Comportamiento principal:
+•	Además, envía recordatorios de citas un día antes ayudaría a reducir las inascistencias.
+•	Finalmente, integrar la plataforma con FastAcumis agilizaría nuestros procesos contables mediante la actualización automática de los registros después de cada cita.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+•	Es importante que los clientes puedan consultar la disponibilidad en tiempo real de cada peluquero, así como contar con opciones sencillas para cancelar o reprogramar sus citas en línea.
+Resultado esperado:
+•	En primer lugar, me gustaría contar con confirmación automáticas de las reservas mediante correo electrónico o mensajes de texto para mantener informados a los clientes.
+Criterios de aceptación:
+Pendiente de aclaración
+RF-006
+Nombre: gestionar el inventario actualmente
+Origen: Entrevista 11
+Enunciado: El sistema deberá gestionar el inventario actualmente.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Podrías contarme qué método utiliza actualmente para gestionar el inventario y qué mejoras esperas obtener con el nuevo sistema.
+•	Una vez por semana revisó este registro y realizó los pedidos a los proveedores.
+Comportamiento principal:
+•	Una vez por semana revisó este registro y realizó los pedidos a los proveedores.
+•	Este proceso puede provocar retrasos y escasez ocasional de suministros.
+Reglas de negocio:
+•	Con el nuevo sistema, espero contar con un seguimiento automatizado del inventario que me alerte cuando los suministros estén por agotarse.
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+•	RF-006-CA-01: Con el nuevo sistema, espero contar con un seguimiento automatizado del inventario que me alerte cuando los suministros estén por agotarse.
+RF-007
+Nombre: mejorar el inventario actualmente
+Origen: Entrevista 11
+Enunciado: El sistema deberá mejorar el inventario actualmente.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Podrías contarme qué método utiliza actualmente para gestionar el inventario y qué mejoras esperas obtener con el nuevo sistema.
+•	Con el nuevo sistema, espero contar con un seguimiento automatizado del inventario que me alerte cuando los suministros estén por agotarse.
+Comportamiento principal:
+•	Una vez por semana revisó este registro y realizó los pedidos a los proveedores.
+•	Este proceso puede provocar retrasos y escasez ocasional de suministros.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+•	RF-007-CA-01: Con el nuevo sistema, espero contar con un seguimiento automatizado del inventario que me alerte cuando los suministros estén por agotarse.
+RF-008
+Nombre: utilizar un nuevo sistema de gestión de inventario
+Origen: Entrevista 11
+Enunciado: El sistema deberá utilizar un nuevo sistema de gestión de inventario.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Podrías contarme qué método utiliza actualmente para gestionar el inventario y qué mejoras esperas obtener con el nuevo sistema.
+•	Una vez por semana revisó este registro y realizó los pedidos a los proveedores.
+Comportamiento principal:
+•	Una vez por semana revisó este registro y realizó los pedidos a los proveedores.
+•	Este proceso puede provocar retrasos y escasez ocasional de suministros.
+Reglas de negocio:
+•	Con el nuevo sistema, espero contar con un seguimiento automatizado del inventario que me alerte cuando los suministros estén por agotarse.
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+•	RF-008-CA-01: Con el nuevo sistema, espero contar con un seguimiento automatizado del inventario que me alerte cuando los suministros estén por agotarse.
+RF-009
+Nombre: tener disponibles los productos necesarios
+Origen: Entrevista 11
+Enunciado: El sistema deberá tener disponibles los productos necesarios
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+•	Esto ayudará a garantizar que siempre tengamos disponibles los productos necesarios
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+Pendiente de aclaración
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-010
+Nombre: permitir agilizar el proceso de pedidos
+Origen: Entrevista 11
+Enunciado: El sistema deberá permitir agilizar el proceso de pedidos.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	permitir agilizar el proceso de pedidos.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-011
+Nombre: Automatizar la gestión del inventario
+Origen: Entrevista 11
+Enunciado: Automatizar la gestión del inventario
+Actor: Pendiente de aclaración
+Prioridad: Esencial
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Automatizar la gestión del inventario parece un paso fundamental para evitar interrupciones en tus servicios.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-012
+Nombre: generar varios informes y registros importantes del negocio
+Origen: Entrevista 11
+Enunciado: El sistema deberá generar varios informes y registros importantes del negocio.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Específicamente, quiero contar con resúmenes de ventas diarios y semanales para realizar un seguimiento de las tendencias de ingresos, así como información sobre los patrones de citas de los clientes, para identificar los horarios de mayor demanda y los servicios más populares.
+Comportamiento principal:
+•	Me gustaría que el nuevo sistema generara varios informes y registros importantes del negocio.
+•	Específicamente, quiero contar con resúmenes de ventas diarios y semanales para realizar un seguimiento de las tendencias de ingresos, así como información sobre los patrones de citas de los clientes, para identificar los horarios de mayor demanda y los servicios más populares.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-013
+Nombre: monitorear los niveles de suministros
+Origen: Entrevista 11
+Enunciado: monitorear los niveles de suministros
+Actor: Pendiente de aclaración
+Prioridad: Esencial
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Además, necesito informes de inventario para monitorear los niveles de suministros y las tasas de consumo, junto con alertas cuando las existencias sean bajas.
+Comportamiento principal:
+•	Estos informes nos ayudarán a identificar patrones, tomar decisiones fundamentadas sobre la asignación del personal y la gestión del inventario y en última instancia, mejorar nuestra eficiencia y rentabilidad generales.
+Reglas de negocio:
+•	Además, necesito informes de inventario para monitorear los niveles de suministros y las tasas de consumo, junto con alertas cuando las existencias sean bajas.
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+•	RF-013-CA-01: Además, necesito informes de inventario para monitorear los niveles de suministros y las tasas de consumo, junto con alertas cuando las existencias sean bajas.
+RF-014
+Nombre: alertas cuando las existencias sean bajas
+Origen: Entrevista 11
+Enunciado: alertas cuando las existencias sean bajas
+Actor: Pendiente de aclaración
+Prioridad: Esencial
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Además, necesito informes de inventario para monitorear los niveles de suministros y las tasas de consumo, junto con alertas cuando las existencias sean bajas.
+Comportamiento principal:
+•	Estos informes nos ayudarán a identificar patrones, tomar decisiones fundamentadas sobre la asignación del personal y la gestión del inventario y en última instancia, mejorar nuestra eficiencia y rentabilidad generales.
+Reglas de negocio:
+•	Además, necesito informes de inventario para monitorear los niveles de suministros y las tasas de consumo, junto con alertas cuando las existencias sean bajas.
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+•	RF-014-CA-01: Además, necesito informes de inventario para monitorear los niveles de suministros y las tasas de consumo, junto con alertas cuando las existencias sean bajas.
+RF-015
+Nombre: mostrar un calendario de horarios para el personal
+Origen: Entrevista 11
+Enunciado: El sistema deberá mostrar un calendario de horarios para el personal
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Con el nuevo sistema, imagino una funcionalidad automatizada de planificación de horarios que me permita asignar turnos fácilmente según las reservas y la disponibilidad del personal.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-016
+Nombre: permitir a los usuarios gestionar sus horarios
+Origen: Entrevista 11
+Enunciado: El sistema deberá permitir a los usuarios gestionar sus horarios
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Con el nuevo sistema, imagino una funcionalidad automatizada de planificación de horarios que me permita asignar turnos fácilmente según las reservas y la disponibilidad del personal.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-017
+Nombre: enviar notificaciones a los usuarios cuando cambien sus horarios
+Origen: Entrevista 11
+Enunciado: El sistema deberá enviar notificaciones a los usuarios cuando cambien sus horarios
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Con el nuevo sistema, imagino una funcionalidad automatizada de planificación de horarios que me permita asignar turnos fácilmente según las reservas y la disponibilidad del personal.
+Comportamiento principal:
+•	Con el nuevo sistema, imagino una funcionalidad automatizada de planificación de horarios que me permita asignar turnos fácilmente según las reservas y la disponibilidad del personal.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-018
+Nombre: proporcionar acceso limitado para consultar los horarios y detalles de las citas
+Origen: Entrevista 11
+Enunciado: El sistema deberá proporcionar acceso limitado para consultar los horarios y detalles de las citas.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	En cuanto al acceso del personal, me gustaría proporcionar a los empleados un acceso limitado para consultar sus horarios y los detalles de las citas, sin embargo, únicamente yo debería tener la capacidad de modificar el horario general
+Reglas de negocio:
+•	En cuanto al acceso del personal, me gustaría proporcionar a los empleados un acceso limitado para consultar sus horarios y los detalles de las citas, sin embargo, únicamente yo debería tener la capacidad de modificar el horario general
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-019
+Nombre: permitir que el personal consulte sus horarios y detalles de las citas
+Origen: Entrevista 11
+Enunciado: El sistema deberá permitir que el personal consulte sus horarios y detalles de las citas.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	En cuanto al acceso del personal, me gustaría proporcionar a los empleados un acceso limitado para consultar sus horarios y los detalles de las citas, sin embargo, únicamente yo debería tener la capacidad de modificar el horario general
+Reglas de negocio:
+•	En cuanto al acceso del personal, me gustaría proporcionar a los empleados un acceso limitado para consultar sus horarios y los detalles de las citas, sin embargo, únicamente yo debería tener la capacidad de modificar el horario general
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-020
+Nombre: permitir que el personal modifique sus horarios y detalles de las citas
+Origen: Entrevista 11
+Enunciado: El sistema deberá permitir que el personal modifique sus horarios y detalles de las citas.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	En cuanto al acceso del personal, me gustaría proporcionar a los empleados un acceso limitado para consultar sus horarios y los detalles de las citas, sin embargo, únicamente yo debería tener la capacidad de modificar el horario general
+Reglas de negocio:
+•	En cuanto al acceso del personal, me gustaría proporcionar a los empleados un acceso limitado para consultar sus horarios y los detalles de las citas, sin embargo, únicamente yo debería tener la capacidad de modificar el horario general
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-021
+Nombre: permitir que el administrador modifique el horario general
+Origen: Entrevista 11
+Enunciado: El sistema deberá permitir que el administrador modifique el horario general.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	En cuanto al acceso del personal, me gustaría proporcionar a los empleados un acceso limitado para consultar sus horarios y los detalles de las citas, sin embargo, únicamente yo debería tener la capacidad de modificar el horario general
+Reglas de negocio:
+•	En cuanto al acceso del personal, me gustaría proporcionar a los empleados un acceso limitado para consultar sus horarios y los detalles de las citas, sin embargo, únicamente yo debería tener la capacidad de modificar el horario general
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-022
+Nombre: gestionar las asignaciones del personal
+Origen: Entrevista 11
+Enunciado: El sistema deberá gestionar las asignaciones del personal.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	gestionar las asignaciones del personal.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-023
+Nombre: Implementar un sistema automatizado de planificación de horarios con niveles de acceso adecuados
+Origen: Entrevista 11
+Enunciado: Implementar un sistema automatizado de planificación de horarios con niveles de acceso adecuados
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Considerando el sistema que tienes en mente, has pensado en cómo se gestionarán la seguridad de los datos y el control de acceso, especialmente teniendo en cuenta la naturaleza sensible de la información de los clientes y del negocio.
+Comportamiento principal:
+•	Implementar un sistema automatizado de planificación de horarios con niveles de acceso adecuados parece una solución práctica para los desafíos actuales.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-024
+Nombre: integrar con herramientas existentes como el software de contabilidad y los procesadores de pagos
+Origen: Entrevista 11
+Enunciado: El sistema deberá integrar con herramientas existentes como el software de contabilidad y los procesadores de pagos.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Necesitamos considerar la integración con herramientas existentes como el software de contabilidad y los procesadores de pagos.
+Comportamiento principal:
+•	Necesitamos considerar la integración con herramientas existentes como el software de contabilidad y los procesadores de pagos.
+•	Finalmente debemos garantizar que el sistema sea escalable para adaptarse al crecimiento futuro.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-025
+Nombre: integrar herramientas existentes
+Origen: Entrevista 11
+Enunciado: El sistema deberá integrar herramientas existentes
+Actor: Pendiente de aclaración
+Prioridad: Esencial
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	La integración con herramientas existentes, la incorporación de las opiniones de los clientes y la garantía de escalabilidad desempeñarán un papel fundamental en el éxito de tu nuevo sistema.
+Comportamiento principal:
+Pendiente de aclaración
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-026
+Nombre: incorporar las opiniones de los clientes
+Origen: Entrevista 11
+Enunciado: El sistema deberá incorporar las opiniones de los clientes
+Actor: Pendiente de aclaración
+Prioridad: Esencial
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	La integración con herramientas existentes, la incorporación de las opiniones de los clientes y la garantía de escalabilidad desempeñarán un papel fundamental en el éxito de tu nuevo sistema.
+Comportamiento principal:
+Pendiente de aclaración
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-027
+Nombre: garantizar la escalabilidad
+Origen: Entrevista 11
+Enunciado: El sistema deberá garantizar la escalabilidad
+Actor: Pendiente de aclaración
+Prioridad: Esencial
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	La integración con herramientas existentes, la incorporación de las opiniones de los clientes y la garantía de escalabilidad desempeñarán un papel fundamental en el éxito de tu nuevo sistema.
+Comportamiento principal:
+Pendiente de aclaración
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-028
+Nombre: mantener el presupuesto dentro de un rango razonable, idealmente por debajo de los 10 mil dólares, garantizando que obtengamos las funcionalidades y el soporte adecuados
+Origen: Entrevista 11
+Enunciado: El sistema deberá mantener el presupuesto dentro de un rango razonable, idealmente por debajo de los 10 mil dólares, garantizando que obtengamos las funcionalidades y el soporte adecuados.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Respecto al presupuesto, me gustaría mantenerlo dentro de un rango razonable, idealmente por debajo de los 10 mil dólares, garantizando que obtengamos las funcionalidades y el soporte adecuados.
+Comportamiento principal:
+Pendiente de aclaración
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-029
+Nombre: capacitar al personal para garantizar que todos se sientan cómodos utilizando el nuevo sistema desde el primer día
+Origen: Entrevista 11
+Enunciado: El sistema deberá capacitar al personal para garantizar que todos se sientan cómodos utilizando el nuevo sistema desde el primer día.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Un aspecto que debemos considerar es la importancia de capacitar al personal para garantizar que todos se sientan cómodos utilizando el nuevo sistema desde el primer día.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración

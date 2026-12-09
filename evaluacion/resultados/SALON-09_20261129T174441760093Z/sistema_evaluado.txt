@@ -1,0 +1,286 @@
+3.2 Requisitos funcionales
+Los RF se organizan mediante una ficha adaptada de identificación, comportamiento y criterios de aceptación. La estructura del documento permanece basada en IEEE 830-1998; la ficha no es una plantilla literal ni una declaración de cumplimiento de ISO/IEC/IEEE 29148. Los campos sin evidencia quedan pendientes de aclaración y los detalles se reproducen literalmente de la entrevista.
+RF-001
+Nombre: Generar informes que permitan identificar problemas o sus procesos que podrían realizarse de manera más eficiente
+Origen: Entrevista 9
+Enunciado: Generar informes que permitan identificar problemas o sus procesos que podrían realizarse de manera más eficiente.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Si reservan una cita con mucha anticipación, debo tener en cuenta esa cita con el empleado correspondiente al momento de elaborar su horario para esa semana.
+Comportamiento principal:
+•	Además, el sistema debería generar informes que me permitan identificar problemas o sus procesos que podrían realizarse de manera más eficiente.
+•	También tenemos empleados que trabajan a tiempo parcial y no todos los empleados pueden realizar todos los servicios que ofrecemos.
+•	Registro esa información en un libro que posteriormente entregó a mi contador.
+•	Los suministros se registran en otro libro.
+Reglas de negocio:
+•	Si reservan una cita con mucha anticipación, debo tener en cuenta esa cita con el empleado correspondiente al momento de elaborar su horario para esa semana.
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-002
+Nombre: tener una visión general de los suministros disponibles y los que están por agotarse y deben comprarse pronto
+Origen: Entrevista 9
+Enunciado: El sistema deberá tener una visión general de los suministros disponibles y los que están por agotarse y deben comprarse pronto.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Necesito tener una visión general de cuales suministros todavía están disponibles y cuales están por agotarse y deben comprarse pronto.
+Comportamiento principal:
+•	Necesito tener una visión general de cuales suministros todavía están disponibles y cuales están por agotarse y deben comprarse pronto.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-003
+Nombre: permitir a los empleados planificar sus días de vacaciones entre otras actividades
+Origen: Entrevista 9
+Enunciado: El sistema deberá permitir a los empleados planificar sus días de vacaciones entre otras actividades.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Los empleados también deberían poder utilizar el sistema para planificar sus días de vacaciones entre otras actividades.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-004
+Nombre: tener una interfaz de reservas para los clientes
+Origen: Entrevista 9
+Enunciado: El sistema deberá tener una interfaz de reservas para los clientes.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Sería conveniente contar con un sitio web que también funcione correctamente en los teléfonos móviles.
+Comportamiento principal:
+Pendiente de aclaración
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-005
+Nombre: permitir a los clientes seleccionar un día
+Origen: Entrevista 9
+Enunciado: El sistema deberá permitir a los clientes seleccionar un día
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Los clientes deberían poder seleccionar un día
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-006
+Nombre: elegir un empleado si así lo desean
+Origen: Entrevista 9
+Enunciado: El sistema deberá elegir un empleado si así lo desean.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	elegir un empleado si así lo desean
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-007
+Nombre: seleccionar los servicios que quieren reservar
+Origen: Entrevista 9
+Enunciado: El sistema deberá seleccionar los servicios que quieren reservar.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	seleccionar los servicios que quieren reservar.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-008
+Nombre: permitir a los usuarios consultar sus horarios de trabajo
+Origen: Entrevista 9
+Enunciado: El sistema deberá permitir a los usuarios consultar sus horarios de trabajo.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Deberían poder consultar sus horarios de trabajo.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-009
+Nombre: notificar a los usuarios si sus horarios cambian
+Origen: Entrevista 9
+Enunciado: El sistema deberá notificar a los usuarios si sus horarios cambian.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	También deberían recibir una notificación si sus horarios cambian.
+Reglas de negocio:
+•	También deberían recibir una notificación si sus horarios cambian.
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-010
+Nombre: tener la posibilidad de solicitar un periodo de tiempo para sus vacaciones, el cual posteriormente tendría que aprobar
+Origen: Entrevista 9
+Enunciado: El sistema deberá tener la posibilidad de solicitar un periodo de tiempo para sus vacaciones, el cual posteriormente tendría que aprobar.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Además, deberían tener la posibilidad de solicitar un periodo de tiempo para sus vacaciones, el cual posteriormente tendría que aprobar.
+•	Sería conveniente que el sistema pudiera generar una propuesta de horarios de trabajo y que yo pudiera modificarla.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-011
+Nombre: tener más empleados
+Origen: Entrevista 9
+Enunciado: El sistema deberá tener más empleados
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Es importante que únicamente yo pueda visualizar todos los datos.
+Comportamiento principal:
+•	También sería conveniente que en el futuro los empleados pudieran consultar todos sus datos mediante el sistema.
+Reglas de negocio:
+•	Para finalizar, podrías contarme si tienes alguna preocupación o prioridad específica respecto a la seguridad y privacidad de los datos, especialmente considerando que este sistema gestionará información sensible de los clientes y los empleados.
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+•	RF-011-CA-01: Para finalizar, podrías contarme si tienes alguna preocupación o prioridad específica respecto a la seguridad y privacidad de los datos, especialmente considerando que este sistema gestionará información sensible de los clientes y los empleados.
+RF-012
+Nombre: tener más salones de belleza
+Origen: Entrevista 9
+Enunciado: El sistema deberá tener más salones de belleza
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Es importante que únicamente yo pueda visualizar todos los datos.
+Comportamiento principal:
+•	También sería conveniente que en el futuro los empleados pudieran consultar todos sus datos mediante el sistema.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+•	RF-012-CA-01: Para finalizar, podrías contarme si tienes alguna preocupación o prioridad específica respecto a la seguridad y privacidad de los datos, especialmente considerando que este sistema gestionará información sensible de los clientes y los empleados.
+RF-013
+Nombre: Los empleados no deberían poder visualizar ningún dato de otros empleados ni de los clientes
+Origen: Entrevista 9
+Enunciado: Los empleados no deberían poder visualizar ningún dato de otros empleados ni de los clientes.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Los empleados no deberían poder visualizar ningún dato de otros empleados ni de los clientes.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-014
+Nombre: Existe algo más que te gustaría agregar o algún requisito o funcionalidad específica que consideres que no hemos abordado
+Origen: Entrevista 9
+Enunciado: Existe algo más que te gustaría agregar o algún requisito o funcionalidad específica que consideres que no hemos abordado.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+Pendiente de aclaración
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración

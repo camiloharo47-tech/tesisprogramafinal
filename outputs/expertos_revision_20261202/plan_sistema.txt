@@ -1,0 +1,541 @@
+Sistema web para el control de proyectos de construcciones en INNOVA-EP
+1 Descripción del proyecto
+
+2 Requisitos funcionales
+
+3 Roles del equipo Scrum
+
+4 Definition of Done
+
+5 Product Backlog
+
+
+6 Historias de usuario y criterios de aceptación
+HU-01 Registro de Convenio y Cronograma
+
+
+HU-02 Asignación de Recursos para Inspecciones
+
+
+HU-03 Registro Digital de Inspecciones por Fase
+
+
+HU-04 Geolocalización de Obras y Rutas
+
+
+HU-05 Cálculo de Pagos por Metros Cuadrados
+
+
+HU-06 Control de Paralizaciones y Ampliaciones
+
+
+HU-07 Reportes Ejecutivos y Dashboard
+
+
+7 Validación INVEST
+
+
+HU-01
+
+
+HU-02
+
+
+HU-03
+
+
+HU-04
+
+
+HU-05
+
+
+HU-06
+
+
+HU-07
+
+
+8 Planificación de Sprints
+
+
+9 Sprint Backlog
+Sprint 0
+
+
+
+Sprint 1
+
+
+
+Sprint 2
+
+
+
+Sprint 3
+
+
+
+Sprint 4
+
+
+
+Sprint 5
+
+
+
+Sprint 6
+
+
+
+10 Contexto y fuentes consultadas
+
+Campo | Contenido
+Objetivo del producto | Construir un sistema de gestión de inspecciones de obras que permita registrar convenios y cronogramas, asignar recursos, documentar avances por fase, calcular pagos, gestionar excepciones y visualizar indicadores de gestión, habilitando el control y la liquidación financiera de los proyectos.
+Fecha de generación | 24/11/2026
+Requisitos ingresados | RF1 — Gestión de Convenios y Cronogramas
+Prioridad: Alta.
+Descripción: El sistema debe permitir registrar el convenio firmado y el cronograma de la obra presentado por el propietario, estableciendo las fechas para las futuras inspecciones.
+
+RF2 — Asignación de Recursos
+Prioridad: Alta.
+Descripción: El sistema debe gestionar la asignación de inspectores y vehículos disponibles para cada visita programada.
+
+RF3 — Registro de Inspecciones por Fase
+Prioridad: Alta.
+Descripción: El inspector debe poder registrar mediante un formulario digital los resultados de las fases del 10 %, 30 %, 70 % y 100 %, adjuntando certificados de cumplimiento.
+
+RF4 — Geolocalización de Obras
+Prioridad: Media.
+Descripción: El sistema debe capturar las coordenadas geográficas (latitud/longitud) del proyecto para visualizar su ubicación en un mapa interactivo y planificar rutas.
+
+RF5 — Gestión de Pagos
+Prioridad: Alta.
+Descripción: El sistema debe calcular la cantidad a pagar según los metros cuadrados de la obra.
+
+RF6 — Control de Paralizaciones de Obras
+Prioridad: Baja.
+Descripción: El sistema debe permitir el registro de paralizaciones de obra y gestionar la ampliación de plazos, actualizando el cronograma si es aprobado.
+
+RF7 — Reportes Ejecutivos
+Prioridad: Media.
+Descripción: El sistema debe generar informes en formato PDF con el historial de inspecciones y mostrar un Dashboard con indicadores de gestión.
+ID | Categoría | Descripción
+RF-01 | Gestión de Convenios y Planificación | RF1 — Gestión de Convenios y Cronogramas. Prioridad: Alta. Descripción: El sistema debe permitir registrar el convenio firmado y el cronograma de la obra presentado por el propietario, estableciendo las fechas para las futuras inspecciones.
+RF-02 | Gestión de Recursos | RF2 — Asignación de Recursos. Prioridad: Alta. Descripción: El sistema debe gestionar la asignación de inspectores y vehículos disponibles para cada visita programada.
+RF-03 | Gestión de Inspecciones | RF3 — Registro de Inspecciones por Fase. Prioridad: Alta. Descripción: El inspector debe poder registrar mediante un formulario digital los resultados de las fases del 10 %, 30 %, 70 % y 100 %, adjuntando certificados de cumplimiento.
+RF-04 | Geolocalización y Cartografía | RF4 — Geolocalización de Obras. Prioridad: Media. Descripción: El sistema debe capturar las coordenadas geográficas (latitud/longitud) del proyecto para visualizar su ubicación en un mapa interactivo y planificar rutas.
+RF-05 | Gestión de Pagos | RF5 — Gestión de Pagos. Prioridad: Alta. Descripción: El sistema debe calcular la cantidad a pagar según los metros cuadrados de la obra.
+RF-06 | Gestión de Obras | RF6 — Control de Paralizaciones de Obras. Prioridad: Baja. Descripción: El sistema debe permitir el registro de paralizaciones de obra y gestionar la ampliación de plazos, actualizando el cronograma si es aprobado.
+RF-07 | Reportes y Dashboard | RF7 — Reportes Ejecutivos. Prioridad: Media. Descripción: El sistema debe generar informes en formato PDF con el historial de inspecciones y mostrar un Dashboard con indicadores de gestión.
+Integrante | Rol Scrum | Horas semanales | Especialidad
+Richard Guerrero | Product Owner | 2 | Ingeniero
+Diego Trejo | Scrum Master | 2 | Magister
+Juan Sebastian Ulcuango Andrimba | Desarrollador | 10 | No especificada
+ID | Condición de calidad
+DOD-01 | Los criterios de aceptación acordados se cumplen y las decisiones que afectan al trabajo están resueltas.
+DOD-02 | Los cambios están integrados y revisados mediante el mecanismo que acuerde el equipo.
+DOD-03 | Las pruebas funcionales, de integración y de permisos aplicables se ejecutan satisfactoriamente; no quedan defectos que impidan utilizar el incremento.
+DOD-04 | La documentación necesaria para utilizar y mantener los cambios está actualizada.
+DOD-05 | El incremento es utilizable y cumple los estándares de calidad acordados para el producto.
+Orden | ID | Historia de usuario | Prioridad | SP | Dependencias
+1 | HU-01 | Registro de Convenio y Cronograma | Alta | 5* | Ninguna identificada
+2 | HU-02 | Asignación de Recursos para Inspecciones | Alta | 3* | HU-01
+3 | HU-03 | Registro Digital de Inspecciones por Fase | Alta | 5* | HU-01
+4 | HU-05 | Cálculo de Pagos por Metros Cuadrados | Alta | 3* | HU-01
+5 | HU-04 | Geolocalización de Obras y Rutas | Media | 5* | Ninguna identificada
+6 | HU-06 | Control de Paralizaciones y Ampliaciones | Baja | 3* | HU-01
+7 | HU-07 | Reportes Ejecutivos y Dashboard | Media | 5* | HU-03
+Campo | Detalle
+Orden | Secuencia de implementación de la planificación generada.
+SP | Estimación de esfuerzo relativo en Story Points.
+SP con asterisco | Estimación condicionada a resolver los supuestos u observaciones de la historia.
+Dependencias no registradas | El análisis no contiene dependencias explícitas para esa historia.
+Campo | Contenido
+Identificador | HU-01
+Título | Registro de Convenio y Cronograma
+Requisito relacionado | RF-01
+Historia de usuario | Como administrador, quiero registrar el convenio firmado y el cronograma de la obra, para establecer las fechas para las futuras inspecciones.
+Prioridad | Alta
+Justificación de prioridad | El registro del convenio y cronograma es el paso inicial que habilita la planificación y ejecución de las inspecciones.
+Estimación | 5* SP
+Dependencias | Ninguna identificada
+Sprint | 0
+Condiciones de la estimación | INVEST indica que no es estimable con la información actual; existen supuestos pendientes de validación; INVEST identifica decisiones o correcciones pendientes
+Supuestos pendientes | El requisito no especifica el rol que realiza la acción; se asume 'administrador' a falta de confirmación.
+Faltan definir los campos específicos obligatorios del convenio y del cronograma.
+La autorización y validación de permisos de rol debe verificarse en el backend, no solo en la interfaz de usuario.
+ID | Criterio de aceptación
+HU-01-CA1 | Dado que el administrador ingresa los datos del convenio y el cronograma, cuando guarda la información, entonces el sistema almacena los datos y crea las fechas de inspección programadas en el sistema.
+HU-01-CA2 | Dado que el administrador intenta registrar un convenio sin adjuntar el documento firmado o sin especificar las fechas del cronograma, cuando envía el formulario, entonces el sistema bloquea el guardado e indica que los campos son obligatorios.
+Campo | Contenido
+Identificador | HU-02
+Título | Asignación de Recursos para Inspecciones
+Requisito relacionado | RF-02
+Historia de usuario | Como administrador, quiero asignar inspectores y vehículos a las visitas programadas, para asegurar los recursos necesarios para cada inspección.
+Prioridad | Alta
+Justificación de prioridad | Permite la gestión logística indispensable para que las inspecciones se lleven a cabo físicamente.
+Estimación | 3* SP
+Dependencias | HU-01
+Sprint | 1
+Motivo de las dependencias | HU-01: Requiere que existan visitas programadas derivadas del registro del cronograma para poder asignarles recursos.
+Condiciones de la estimación | INVEST indica que no es estimable con la información actual; existen supuestos pendientes de validación; INVEST identifica decisiones o correcciones pendientes
+Supuestos pendientes | El requisito no especifica el rol que realiza la acción; se asume 'administrador' a falta de confirmación.
+Se asume que la validación de disponibilidad de recursos se realiza en tiempo real.
+Faltan definir los campos específicos de los inspectores y vehículos.
+ID | Criterio de aceptación
+HU-02-CA1 | Dado que existe una visita programada, cuando el administrador asigna un inspector y un vehículo disponibles, entonces el sistema actualiza la visita con los recursos asignados correctamente.
+HU-02-CA2 | Dado que el administrador intenta asignar un inspector que ya tiene otra visita en el mismo horario, cuando guarda la asignación, entonces el sistema rechaza la operación por el backend y muestra un mensaje de conflicto de agenda.
+Campo | Contenido
+Identificador | HU-03
+Título | Registro Digital de Inspecciones por Fase
+Requisito relacionado | RF-03
+Historia de usuario | Como inspector, quiero registrar los resultados de las inspecciones por fase (10%, 30%, 70%, 100%) mediante un formulario digital, para documentar el avance y certificar el cumplimiento.
+Prioridad | Alta
+Justificación de prioridad | Es la funcionalidad central del sistema que valida los avances de la obra y habilita los pagos.
+Estimación | 5* SP
+Dependencias | HU-01
+Sprint | 2
+Motivo de las dependencias | HU-01: Requiere que existan inspecciones programadas en el cronograma para poder registrar sus resultados.
+Condiciones de la estimación | INVEST indica que no es estimable con la información actual; existen supuestos pendientes de validación; INVEST identifica decisiones o correcciones pendientes
+Supuestos pendientes | Se asume que los certificados de cumplimiento son obligatorios para cada fase.
+Faltan definir los campos exactos del formulario digital.
+La autorización y validación de permisos de rol debe verificarse en el backend, no solo en la interfaz de usuario.
+ID | Criterio de aceptación
+HU-03-CA1 | Dado que el inspector accede al formulario de la fase correspondiente (10%, 30%, 70% o 100%), cuando completa los datos y adjunta los certificados de cumplimiento, entonces el sistema guarda el registro de inspección vinculado a la obra.
+HU-03-CA2 | Dado que el inspector intenta guardar el registro de una fase sin adjuntar el certificado de cumplimiento, cuando envía el formulario, entonces el sistema bloquea el envío y muestra un error indicando que el archivo es obligatorio.
+Campo | Contenido
+Identificador | HU-04
+Título | Geolocalización de Obras y Rutas
+Requisito relacionado | RF-04
+Historia de usuario | Como administrador, quiero capturar las coordenadas geográficas de un proyecto, para visualizar su ubicación en un mapa interactivo y planificar rutas.
+Prioridad | Media
+Justificación de prioridad | Mejora la planificación logística de las visitas, aunque no es un bloqueante estricto para el registro de los datos de la obra.
+Estimación | 5* SP
+Dependencias | Ninguna identificada
+Sprint | 4
+Condiciones de la estimación | INVEST indica que no es estimable con la información actual; existen supuestos pendientes de validación; INVEST identifica decisiones o correcciones pendientes
+Supuestos pendientes | El requisito no especifica el rol que realiza la acción; se asume 'administrador' a falta de confirmación.
+Se asume que el sistema de mapas interactivo y rutas es provisto por un servicio externo.
+Faltan definir los parámetros de optimización de rutas.
+ID | Criterio de aceptación
+HU-04-CA1 | Dado que se ingresan las coordenadas de latitud y longitud de un proyecto, cuando se guardan, entonces el sistema muestra el punto geográfico en el mapa interactivo.
+HU-04-CA2 | Dado que el administrador visualiza el mapa interactivo con varias obras, cuando selecciona un proyecto, entonces el sistema traza una ruta sugerida hacia esa ubicación.
+Campo | Contenido
+Identificador | HU-05
+Título | Cálculo de Pagos por Metros Cuadrados
+Requisito relacionado | RF-05
+Historia de usuario | Como administrador, quiero que el sistema calcule la cantidad a pagar según los metros cuadrados de la obra, para automatizar la gestión financiera.
+Prioridad | Alta
+Justificación de prioridad | El cálculo de pagos es vital para la liquidación a los propietarios y el cierre financiero del proyecto.
+Estimación | 3* SP
+Dependencias | HU-01
+Sprint | 3
+Motivo de las dependencias | HU-01: Requiere que la obra esté registrada con sus datos principales (metros cuadrados) en el convenio para poder realizar el cálculo.
+Condiciones de la estimación | INVEST indica que no es estimable con la información actual; existen supuestos pendientes de validación; INVEST identifica decisiones o correcciones pendientes
+Supuestos pendientes | El requisito no especifica el rol que realiza la acción; se asume 'administrador' a falta de confirmación.
+Se asume que existe una tarifa o fórmula de cálculo por metro cuadrado que debe ser definida.
+No se especifica si el cálculo depende del avance de las inspecciones.
+ID | Criterio de aceptación
+HU-05-CA1 | Dado que una obra tiene registrados sus metros cuadrados, cuando el administrador solicita el cálculo, entonces el sistema genera el monto a pagar basado en esos metros cuadrados.
+HU-05-CA2 | Dado que una obra no tiene registrados los metros cuadrados, cuando se intenta calcular el pago, entonces el sistema no permite realizar el cálculo y muestra un mensaje de error de dato faltante.
+Campo | Contenido
+Identificador | HU-06
+Título | Control de Paralizaciones y Ampliaciones
+Requisito relacionado | RF-06
+Historia de usuario | Como administrador, quiero registrar paralizaciones de obra y gestionar ampliaciones de plazos, para actualizar el cronograma cuando una obra se detiene.
+Prioridad | Baja
+Justificación de prioridad | Es una funcionalidad de control de excepciones que no afecta el flujo principal de inspecciones y pagos.
+Estimación | 3* SP
+Dependencias | HU-01
+Sprint | 5
+Motivo de las dependencias | HU-01: Requiere de un cronograma previamente registrado para poder actualizarlo ante una paralización.
+Condiciones de la estimación | INVEST indica que no es estimable con la información actual; existen supuestos pendientes de validación; INVEST identifica decisiones o correcciones pendientes
+Supuestos pendientes | El requisito no especifica el rol que realiza la acción; se asume 'administrador' a falta de confirmación.
+Se asume que existe un flujo de aprobación para la ampliación de plazos, aunque el requisito no especifica quién aprueba ni los estados de aprobación.
+ID | Criterio de aceptación
+HU-06-CA1 | Dado que se registra una paralización de obra, cuando se aprueba la ampliación de plazo, entonces el sistema actualiza automáticamente el cronograma de la obra.
+HU-06-CA2 | Dado que se registra una paralización, cuando la ampliación de plazo es rechazada, entonces el cronograma original se mantiene sin cambios.
+Campo | Contenido
+Identificador | HU-07
+Título | Reportes Ejecutivos y Dashboard
+Requisito relacionado | RF-07
+Historia de usuario | Como administrador, quiero generar informes en PDF con el historial de inspecciones y visualizar un Dashboard con indicadores, para tener una visión ejecutiva de la gestión.
+Prioridad | Media
+Justificación de prioridad | Permite la supervisión y toma de decisiones basada en los datos generados, agregando valor de gestión.
+Estimación | 5* SP
+Dependencias | HU-03
+Sprint | 6
+Motivo de las dependencias | HU-03: Los reportes y dashboard dependen de los datos generados por el registro de inspecciones.
+Condiciones de la estimación | INVEST indica que no es estimable con la información actual; existen supuestos pendientes de validación; INVEST identifica decisiones o correcciones pendientes
+Supuestos pendientes | El requisito no especifica el rol que realiza la acción; se asume 'administrador' a falta de confirmación.
+Faltan definir los indicadores específicos que se mostrarán en el Dashboard.
+ID | Criterio de aceptación
+HU-07-CA1 | Dado que existen inspecciones registradas en el sistema, cuando el administrador solicita el reporte en PDF, entonces el sistema genera un documento con el historial completo de inspecciones de la obra.
+HU-07-CA2 | Dado que el administrador accede al Dashboard, cuando visualiza la pantalla, entonces el sistema muestra indicadores visuales de gestión de las obras.
+Historia | I | N | V | E | S | T | Total
+HU-01 | Sí | Sí | Sí | No | Sí | No | 4/6
+HU-02 | Sí | Sí | Sí | No | Sí | No | 4/6
+HU-03 | Sí | Sí | Sí | No | Sí | No | 4/6
+HU-04 | Sí | Sí | Sí | No | Sí | No | 4/6
+HU-05 | Sí | Sí | Sí | No | Sí | No | 4/6
+HU-06 | Sí | Sí | Sí | No | Sí | No | 4/6
+HU-07 | Sí | Sí | Sí | No | Sí | No | 4/6
+Campo | Detalle
+Criterios | I: independiente; N: negociable; V: valiosa; E: estimable; S: pequeña; T: testeable.
+Puntuación | Número de criterios cumplidos, de 0 a 6.
+Método | Evaluación automática del sistema; separada del juicio de expertos.
+Criterio | Resultado | Justificación
+Independiente | Cumple | No tiene dependencias de implementación no resueltas; los datos preexistentes se pueden preparar como datos de prueba.
+Negociable | Cumple | El alcance descrito deja espacio para discutir la implementación sin ser una especificación rígida.
+Valiosa | Cumple | Aporta valor claro al ser el paso inicial que habilita la planificación y ejecución de inspecciones.
+Estimable | No cumple | Faltan definir los campos específicos obligatorios del convenio y del cronograma. Sin conocer qué datos capturar, no se puede dimensionar el formulario ni la lógica de validación.
+Pequena | Cumple | El alcance es acotado y parece completable en un solo Sprint.
+Testeable | No cumple | El segundo criterio de aceptación prueba campos obligatorios, pero no se sabe qué campos validar, por lo que no se puede preparar un caso de prueba concreto.
+Criterio | Hallazgo | Acción pendiente
+estimable | Faltan definir los campos específicos obligatorios del convenio y del cronograma. Sin conocer qué datos capturar, no se puede dimensionar el formulario ni la lógica de validación. | Definir la lista exacta de campos obligatorios y opcionales para el convenio y el cronograma.
+testeable | El segundo criterio de aceptación prueba campos obligatorios, pero no se sabe qué campos validar, por lo que no se puede preparar un caso de prueba concreto. | Listar los campos obligatorios en los criterios de aceptación para poder verificar su validación.
+Criterio | Resultado | Justificación
+Independiente | Cumple | Requiere datos preexistentes (visitas programadas), lo cual es una precondición que no impide su desarrollo independiente.
+Negociable | Cumple | La historia permite discutir los detalles de la validación de recursos y la interfaz.
+Valiosa | Cumple | Aporta valor al asegurar los recursos logísticos necesarios para las inspecciones.
+Estimable | No cumple | Faltan definir los campos específicos de los inspectores y vehículos. Sin saber qué atributos gestionar, no se puede dimensionar el modelo de datos ni el formulario de asignación.; El requisito y la historia utilizan el término 'disponibles' para inspectores y vehículos sin definir qué constituye disponibilidad (estado, horario, asignación previa). Esta incertidumbre afecta la lógica de validación y el modelo de datos.
+Pequena | Cumple | El alcance es acotado y factible en un Sprint.
+Testeable | No cumple | No se pueden preparar pruebas de asignación válida sin conocer los campos de los recursos a validar.
+Criterio | Hallazgo | Acción pendiente
+estimable | Faltan definir los campos específicos de los inspectores y vehículos. Sin saber qué atributos gestionar, no se puede dimensionar el modelo de datos ni el formulario de asignación. | Especificar los atributos necesarios para inspectores y vehículos (nombre, licencia, matrícula, capacidad, etc.).
+testeable | No se pueden preparar pruebas de asignación válida sin conocer los campos de los recursos a validar. | Incluir los campos de recursos en los criterios de aceptación.
+estimable | El requisito y la historia utilizan el término 'disponibles' para inspectores y vehículos sin definir qué constituye disponibilidad (estado, horario, asignación previa). Esta incertidumbre afecta la lógica de validación y el modelo de datos. | Definir el criterio exacto de 'disponibilidad' para inspectores y vehículos: si es por horario libre, por estado activo o por ausencia de asignación solapada.
+Criterio | Resultado | Justificación
+Independiente | Cumple | Depende solo de datos preexistentes (inspecciones programadas), tratándose como una precondición.
+Negociable | Cumple | El uso de un formulario digital deja margen para negociar la experiencia de usuario.
+Valiosa | Cumple | Es la funcionalidad central para documentar avances y certificar cumplimiento, con alto valor.
+Estimable | No cumple | Faltan definir los campos exactos del formulario digital de inspección. Sin esta definición no se puede estimar el esfuerzo de construcción del formulario ni la lógica por fase.
+Pequena | Cumple | El alcance de registrar resultados por fase es adecuado para un Sprint.
+Testeable | No cumple | El primer criterio de aceptación menciona completar datos, pero no especifica cuáles, por lo que no se puede verificar si el registro es correcto.
+Criterio | Hallazgo | Acción pendiente
+estimable | Faltan definir los campos exactos del formulario digital de inspección. Sin esta definición no se puede estimar el esfuerzo de construcción del formulario ni la lógica por fase. | Detallar los campos del formulario para cada fase (10%, 30%, 70%, 100%).
+testeable | El primer criterio de aceptación menciona completar datos, pero no especifica cuáles, por lo que no se puede verificar si el registro es correcto. | Añadir los campos requeridos a los criterios de aceptación.
+Criterio | Resultado | Justificación
+Independiente | Cumple | No tiene dependencias de implementación no resueltas.
+Negociable | Cumple | Deja espacio para discutir el proveedor de mapas y la integración.
+Valiosa | Cumple | Mejora la planificación logística y visualización de obras.
+Estimable | No cumple | Faltan definir los parámetros de optimización de rutas. Sin saber qué optimizar (distancia, tiempo, número de paradas) no se puede estimar la complejidad del cálculo ni la integración necesaria.
+Pequena | Cumple | El alcance parece adecuado para completarse en un Sprint.
+Testeable | No cumple | No se puede probar la ruta sugerida sin conocer los criterios de optimización, por lo que no se puede determinar el resultado esperado.
+Criterio | Hallazgo | Acción pendiente
+estimable | Faltan definir los parámetros de optimización de rutas. Sin saber qué optimizar (distancia, tiempo, número de paradas) no se puede estimar la complejidad del cálculo ni la integración necesaria. | Definir las reglas y parámetros para la optimización de rutas.
+testeable | No se puede probar la ruta sugerida sin conocer los criterios de optimización, por lo que no se puede determinar el resultado esperado. | Especificar el resultado esperado de la ruta optimizada en el criterio de aceptación.
+pequena | La historia abarca tres funcionalidades distintas: captura de coordenadas, visualización en mapa interactivo y planificación de rutas. Esto podría exceder un Sprint si la optimización de rutas resulta compleja. | Confirmar si la planificación de rutas puede separarse en una historia posterior para mantener el tamaño manejable.
+Criterio | Resultado | Justificación
+Independiente | Cumple | Requiere datos de la obra (HU-01), lo cual es una precondición válida.
+Negociable | Cumple | Permite discutir cómo se solicita y muestra el cálculo.
+Valiosa | Cumple | Automatiza la gestión financiera, de alto valor para el cierre del proyecto.
+Estimable | No cumple | Se asume que existe una tarifa o fórmula de cálculo por metro cuadrado que no está definida. Sin esta fórmula no se puede estimar la lógica de cálculo ni el esfuerzo de implementación.
+Pequena | Cumple | El cálculo específico es una funcionalidad acotada.
+Testeable | No cumple | El monto generado en el primer criterio no se puede validar sin la fórmula, por lo que no existe un resultado esperado verificable.
+Criterio | Hallazgo | Acción pendiente
+estimable | Se asume que existe una tarifa o fórmula de cálculo por metro cuadrado que no está definida. Sin esta fórmula no se puede estimar la lógica de cálculo ni el esfuerzo de implementación. | Definir la fórmula exacta o tarifa para el cálculo del pago.
+testeable | El monto generado en el primer criterio no se puede validar sin la fórmula, por lo que no existe un resultado esperado verificable. | Incluir ejemplos de cálculo con valores concretos en los criterios de aceptación.
+alcance | No se especifica si el cálculo depende del avance de las inspecciones (HU-03) o si es un cálculo independiente basado solo en metros cuadrados. Esta ambigüedad afecta la definición de la lógica. | Confirmar si el cálculo del pago debe considerar el porcentaje de avance certificado en las inspecciones o si es exclusivamente por metros cuadrados totales.
+Criterio | Resultado | Justificación
+Independiente | Cumple | Depende de un cronograma previo (HU-01), lo cual es una precondición de datos.
+Negociable | Cumple | Es negociable, aunque se asume un flujo de aprobación no especificado en detalle.
+Valiosa | Cumple | Permite controlar excepciones y mantener el cronograma actualizado.
+Estimable | No cumple | RF-06 menciona 'actualizando el cronograma si es aprobado', lo que implica un flujo de aprobación, pero no se especifica quién aprueba, qué estados existen ni qué criterios rigen la aprobación. Sin esta definición no se puede estimar el esfuerzo del flujo.
+Pequena | Cumple | El alcance es acotado a paralizaciones y ampliaciones.
+Testeable | No cumple | El primer y segundo criterio dependen de la aprobación o rechazo, pero no se define el actor ni el flujo, por lo que no se puede preparar un caso de prueba que verifique el resultado.
+Criterio | Hallazgo | Acción pendiente
+estimable | RF-06 menciona 'actualizando el cronograma si es aprobado', lo que implica un flujo de aprobación, pero no se especifica quién aprueba, qué estados existen ni qué criterios rigen la aprobación. Sin esta definición no se puede estimar el esfuerzo del flujo. | Definir el flujo de aprobación completo: rol responsable, estados posibles y criterios de aprobación o rechazo.
+testeable | El primer y segundo criterio dependen de la aprobación o rechazo, pero no se define el actor ni el flujo, por lo que no se puede preparar un caso de prueba que verifique el resultado. | Detallar el paso de aprobación en los criterios de aceptación, incluyendo quién realiza la acción y bajo qué condiciones.
+Criterio | Resultado | Justificación
+Independiente | Cumple | Depende de datos preexistentes (inspecciones), actuando como precondición.
+Negociable | Cumple | Permite discutir el diseño del dashboard y reportes.
+Valiosa | Cumple | Permite supervisión y toma de decisiones basada en datos.
+Estimable | No cumple | Faltan definir los indicadores específicos que se mostrarán en el Dashboard. Sin conocer los indicadores y su fuente de datos, no se puede estimar la complejidad de las consultas ni el diseño.
+Pequena | Cumple | El alcance podría ser un poco amplio (PDF + Dashboard), pero manejable si se limita a mostrar datos existentes.
+Testeable | No cumple | El segundo criterio de aceptación no especifica qué indicadores visualizar, por lo que no se puede verificar si el Dashboard muestra la información correcta.
+Criterio | Hallazgo | Acción pendiente
+estimable | Faltan definir los indicadores específicos que se mostrarán en el Dashboard. Sin conocer los indicadores y su fuente de datos, no se puede estimar la complejidad de las consultas ni el diseño. | Listar los indicadores exactos y su fuente de datos.
+testeable | El segundo criterio de aceptación no especifica qué indicadores visualizar, por lo que no se puede verificar si el Dashboard muestra la información correcta. | Incluir la lista de indicadores esperados en el criterio de aceptación.
+pequena | La historia combina dos entregables distintos: generación de informes en PDF y un Dashboard con indicadores. Si los indicadores son numerosos o complejos, el alcance podría exceder un Sprint. | Confirmar si el Dashboard y los reportes PDF pueden desarrollarse en el mismo Sprint o si conviene separarlos en historias distintas.
+Parámetro | Valor
+Duración de cada Sprint | 2 semanas
+Disponibilidad de desarrollo por Sprint | 20 horas
+Base del límite | Horas semanales disponibles para tareas, declaradas por integrante; no mide productividad.
+Número de Sprints | 7
+Sprint | Objetivo | Historias | SP
+0 | Establecer la base del sistema mediante el registro de convenios y cronogramas de obra, habilitando la planificación de inspecciones. | HU-01 | 5
+1 | Habilitar la asignación logística de inspectores y vehículos a las visitas programadas, asegurando los recursos para cada inspección. | HU-02 | 3
+2 | Implementar la funcionalidad central del sistema: el registro digital de resultados de inspección por fase, documentando el avance y certificando el cumplimiento. | HU-03 | 5
+3 | Automatizar el cálculo de pagos según los metros cuadrados de la obra, habilitando la gestión financiera y la liquidación del proyecto. | HU-05 | 3
+4 | Implementar la captura de coordenadas geográficas y la visualización en mapa interactivo con planificación de rutas para mejorar la logística de visitas. | HU-04 | 5
+5 | Implementar el registro de paralizaciones de obra y la gestión de ampliaciones de plazos con actualización automática del cronograma. | HU-06 | 3
+6 | Generar informes en PDF con el historial de inspecciones y un Dashboard con indicadores de gestión para supervisión ejecutiva. | HU-07 | 5
+Campo | Contenido
+Product Owner | Richard Guerrero
+Scrum Master | Diego Trejo
+Desarrolladores | Juan Sebastian Ulcuango Andrimba
+Objetivo del Sprint | Establecer la base del sistema mediante el registro de convenios y cronogramas de obra, habilitando la planificación de inspecciones.
+Duración | 2 semanas
+Historias seleccionadas | HU-01
+Esfuerzo estimado | 5 SP
+Resultado esperado | Al finalizar el Sprint, el sistema debería permitir a un administrador registrar un convenio firmado con su cronograma, generar fechas de inspección automáticamente y bloquear el guardado cuando falten campos obligatorios, constituyendo la base para las historias dependientes.
+Justificación de la agrupación | HU-01 es la historia de mayor prioridad y sin dependencias de implementación. Es el paso inicial que habilita la planificación de inspecciones y desbloquea HU-02, HU-03, HU-05 y HU-06. Se incluye al inicio siguiendo el criterio de prioridad Alta y dependencia técnica.
+Definition of Done | Condiciones de calidad de la sección 4.
+Estimaciones condicionadas | 5 SP del total requieren refinamiento.
+Revisión previa a implementar | Resolver las observaciones de las historias HU-01. Ver fichas e INVEST.
+HU | Desarrollador | Fase de desarrollo | Tarea | Tiempo estimado (horas) | Estado
+HU-01 | Juan Sebastian Ulcuango Andrimba | Análisis | Refinar y definir la lista exacta de campos obligatorios y opcionales para el convenio y el cronograma, incluyendo el modelo de datos para las fechas de inspección programadas. | 3 | Pendiente
+HU-01 | Juan Sebastian Ulcuango Andrimba | Diseño | Diseñar el formulario de registro de convenio y cronograma, y la estructura de validación de campos obligatorios en frontend y backend. | 3 | Pendiente
+HU-01 | Juan Sebastian Ulcuango Andrimba | Implementación | Implementar el formulario de registro de convenio y cronograma con guardado de datos y creación automática de fechas de inspección programadas. | 6 | Pendiente
+HU-01 | Juan Sebastian Ulcuango Andrimba | Implementación | Implementar la validación de campos obligatorios en backend (documento firmado, fechas del cronograma) con bloqueo de guardado y mensajes de error. | 4 | Pendiente
+HU-01 | Juan Sebastian Ulcuango Andrimba | Pruebas | Probar el registro exitoso de convenio y cronograma, y la validación de campos obligatorios con casos de error. | 2 | Pendiente
+HU-01 | Juan Sebastian Ulcuango Andrimba | Integración | Integrar el módulo de registro de convenios con el sistema base y verificar la generación de fechas de inspección. | 2 | Pendiente
+Desarrollador | Horas disponibles | Horas asignadas | Horas restantes
+Juan Sebastian Ulcuango Andrimba | 20 | 20 | 0
+Campo | Contenido
+Product Owner | Richard Guerrero
+Scrum Master | Diego Trejo
+Desarrolladores | Juan Sebastian Ulcuango Andrimba
+Objetivo del Sprint | Habilitar la asignación logística de inspectores y vehículos a las visitas programadas, asegurando los recursos para cada inspección.
+Duración | 2 semanas
+Historias seleccionadas | HU-02
+Esfuerzo estimado | 3 SP
+Resultado esperado | Al finalizar el Sprint, el sistema debería permitir a un administrador asignar inspectores y vehículos disponibles a visitas programadas, y rechazar asignaciones cuando exista un conflicto de agenda del inspector en el mismo horario.
+Justificación de la agrupación | HU-02 depende de HU-01 (requiere visitas programadas) y tiene prioridad Alta. Se ubica en el Sprint inmediatamente siguiente a la entrega de HU-01, ya que su dependencia técnica queda satisfecha y la gestión logística es indispensable para que las inspecciones se lleven a cabo.
+Definition of Done | Condiciones de calidad de la sección 4.
+Estimaciones condicionadas | 3 SP del total requieren refinamiento.
+Revisión previa a implementar | Resolver las observaciones de las historias HU-02. Ver fichas e INVEST.
+HU | Desarrollador | Fase de desarrollo | Tarea | Tiempo estimado (horas) | Estado
+HU-02 | Juan Sebastian Ulcuango Andrimba | Análisis | Refinar y definir los atributos de inspectores y vehículos, y el criterio exacto de disponibilidad (horario, estado, solapamiento). | 3 | Pendiente
+HU-02 | Juan Sebastian Ulcuango Andrimba | Diseño | Diseñar la interfaz de asignación de recursos a visitas programadas y la lógica de detección de conflictos de agenda. | 3 | Pendiente
+HU-02 | Juan Sebastian Ulcuango Andrimba | Implementación | Implementar la asignación de inspector y vehículo a una visita programada con actualización del registro de la visita. | 5 | Pendiente
+HU-02 | Juan Sebastian Ulcuango Andrimba | Implementación | Implementar la validación de conflictos de agenda en backend que rechace la asignación de un inspector con visita solapada. | 4 | Pendiente
+HU-02 | Juan Sebastian Ulcuango Andrimba | Pruebas | Probar la asignación exitosa de recursos y el rechazo por conflicto de agenda del inspector. | 3 | Pendiente
+HU-02 | Juan Sebastian Ulcuango Andrimba | Integración | Integrar el módulo de asignación de recursos con las visitas programadas existentes del cronograma. | 2 | Pendiente
+Desarrollador | Horas disponibles | Horas asignadas | Horas restantes
+Juan Sebastian Ulcuango Andrimba | 20 | 20 | 0
+Campo | Contenido
+Product Owner | Richard Guerrero
+Scrum Master | Diego Trejo
+Desarrolladores | Juan Sebastian Ulcuango Andrimba
+Objetivo del Sprint | Implementar la funcionalidad central del sistema: el registro digital de resultados de inspección por fase, documentando el avance y certificando el cumplimiento.
+Duración | 2 semanas
+Historias seleccionadas | HU-03
+Esfuerzo estimado | 5 SP
+Resultado esperado | Al finalizar el Sprint, el sistema debería permitir a un inspector acceder al formulario de la fase correspondiente, completar los datos, adjuntar el certificado de cumplimiento y guardar el registro vinculado a la obra, bloqueando el envío cuando falte el certificado obligatorio.
+Justificación de la agrupación | HU-03 depende de HU-01 (inspecciones programadas) y es la funcionalidad central del sistema con prioridad Alta. Se ubica tras HU-02 porque su dependencia de HU-01 ya está satisfecha y porque el registro de inspecciones habilita posteriormente los reportes (HU-07). Su alto valor de negocio justifica su prioridad sobre historias de prioridad Media o Baja.
+Definition of Done | Condiciones de calidad de la sección 4.
+Estimaciones condicionadas | 5 SP del total requieren refinamiento.
+Revisión previa a implementar | Resolver las observaciones de las historias HU-03. Ver fichas e INVEST.
+HU | Desarrollador | Fase de desarrollo | Tarea | Tiempo estimado (horas) | Estado
+HU-03 | Juan Sebastian Ulcuango Andrimba | Análisis | Refinar y detallar los campos del formulario digital de inspección para cada fase (10%, 30%, 70%, 100%) y los requisitos de certificados de cumplimiento. | 3 | Pendiente
+HU-03 | Juan Sebastian Ulcuango Andrimba | Diseño | Diseñar el formulario digital de inspección por fase con lógica de validación de campos y adjunto obligatorio de certificados. | 3 | Pendiente
+HU-03 | Juan Sebastian Ulcuango Andrimba | Implementación | Implementar el formulario de inspección con lógica por fase (10%, 30%, 70%, 100%), guardado del registro vinculado a la obra y carga de certificados. | 6 | Pendiente
+HU-03 | Juan Sebastian Ulcuango Andrimba | Implementación | Implementar la validación en backend que bloquea el envío del formulario cuando no se adjunta el certificado de cumplimiento obligatorio. | 3 | Pendiente
+HU-03 | Juan Sebastian Ulcuango Andrimba | Pruebas | Probar el guardado exitoso del registro de inspección con certificado adjunto y el bloqueo cuando falta el archivo obligatorio. | 3 | Pendiente
+HU-03 | Juan Sebastian Ulcuango Andrimba | Integración | Integrar el módulo de registro de inspecciones con las inspecciones programadas del cronograma y los datos de la obra. | 2 | Pendiente
+Desarrollador | Horas disponibles | Horas asignadas | Horas restantes
+Juan Sebastian Ulcuango Andrimba | 20 | 20 | 0
+Campo | Contenido
+Product Owner | Richard Guerrero
+Scrum Master | Diego Trejo
+Desarrolladores | Juan Sebastian Ulcuango Andrimba
+Objetivo del Sprint | Automatizar el cálculo de pagos según los metros cuadrados de la obra, habilitando la gestión financiera y la liquidación del proyecto.
+Duración | 2 semanas
+Historias seleccionadas | HU-05
+Esfuerzo estimado | 3 SP
+Resultado esperado | Al finalizar el Sprint, el sistema debería permitir a un administrador solicitar el cálculo del monto a pagar de una obra basado en sus metros cuadrados registrados, y bloquear el cálculo mostrando un error cuando no existan los metros cuadrados registrados.
+Justificación de la agrupación | HU-05 depende de HU-01 (metros cuadrados en el convenio) y tiene prioridad Alta. Se ubica tras las historias de inspección porque el cálculo de pagos es vital para la liquidación financiera, pero su dependencia de los datos del convenio ya está satisfecha tras el Sprint 0.
+Definition of Done | Condiciones de calidad de la sección 4.
+Estimaciones condicionadas | 3 SP del total requieren refinamiento.
+Revisión previa a implementar | Resolver las observaciones de las historias HU-05. Ver fichas e INVEST.
+HU | Desarrollador | Fase de desarrollo | Tarea | Tiempo estimado (horas) | Estado
+HU-05 | Juan Sebastian Ulcuango Andrimba | Análisis | Refinar y definir la fórmula o tarifa exacta para el cálculo del pago por metro cuadrado, y confirmar si depende del avance de inspecciones o solo de metros cuadrados totales. | 3 | Pendiente
+HU-05 | Juan Sebastian Ulcuango Andrimba | Diseño | Diseñar la lógica de cálculo de pago y la interfaz de solicitud del cálculo con manejo de errores por dato faltante. | 2 | Pendiente
+HU-05 | Juan Sebastian Ulcuango Andrimba | Implementación | Implementar la lógica de cálculo del monto a pagar basado en los metros cuadrados registrados de la obra. | 6 | Pendiente
+HU-05 | Juan Sebastian Ulcuango Andrimba | Implementación | Implementar la validación que impide el cálculo cuando la obra no tiene registrados los metros cuadrados, mostrando un mensaje de error de dato faltante. | 3 | Pendiente
+HU-05 | Juan Sebastian Ulcuango Andrimba | Pruebas | Probar el cálculo del pago con metros cuadrados registrados y el error cuando faltan los datos. | 4 | Pendiente
+HU-05 | Juan Sebastian Ulcuango Andrimba | Integración | Integrar el módulo de cálculo de pagos con los datos del convenio y la obra registrada en HU-01. | 2 | Pendiente
+Desarrollador | Horas disponibles | Horas asignadas | Horas restantes
+Juan Sebastian Ulcuango Andrimba | 20 | 20 | 0
+Campo | Contenido
+Product Owner | Richard Guerrero
+Scrum Master | Diego Trejo
+Desarrolladores | Juan Sebastian Ulcuango Andrimba
+Objetivo del Sprint | Implementar la captura de coordenadas geográficas y la visualización en mapa interactivo con planificación de rutas para mejorar la logística de visitas.
+Duración | 2 semanas
+Historias seleccionadas | HU-04
+Esfuerzo estimado | 5 SP
+Resultado esperado | Al finalizar el Sprint, el sistema debería permitir a un administrador ingresar las coordenadas geográficas de un proyecto, visualizar el punto en un mapa interactivo y trazar una ruta sugerida hacia la ubicación seleccionada.
+Justificación de la agrupación | HU-04 tiene prioridad Media y no tiene dependencias de implementación, por lo que se ubica tras las historias de prioridad Alta. Mejora la planificación logística de las visitas, agregando valor de gestión sin ser un bloqueante estricto para el flujo principal de inspecciones y pagos.
+Definition of Done | Condiciones de calidad de la sección 4.
+Estimaciones condicionadas | 5 SP del total requieren refinamiento.
+Revisión previa a implementar | Resolver las observaciones de las historias HU-04. Ver fichas e INVEST.
+HU | Desarrollador | Fase de desarrollo | Tarea | Tiempo estimado (horas) | Estado
+HU-04 | Juan Sebastian Ulcuango Andrimba | Análisis | Refinar y definir los parámetros de optimización de rutas (distancia, tiempo, paradas) y seleccionar el proveedor del servicio de mapas interactivo. | 3 | Pendiente
+HU-04 | Juan Sebastian Ulcuango Andrimba | Diseño | Diseñar la interfaz de captura de coordenadas, el mapa interactivo y la visualización de rutas sugeridas. | 3 | Pendiente
+HU-04 | Juan Sebastian Ulcuango Andrimba | Implementación | Implementar la captura de coordenadas geográficas (latitud y longitud) y la visualización del punto en el mapa interactivo. | 5 | Pendiente
+HU-04 | Juan Sebastian Ulcuango Andrimba | Implementación | Implementar la trazado de ruta sugerida hacia la ubicación del proyecto seleccionado en el mapa interactivo. | 4 | Pendiente
+HU-04 | Juan Sebastian Ulcuango Andrimba | Pruebas | Probar la captura y visualización de coordenadas en el mapa y la trazado de ruta sugerida al seleccionar un proyecto. | 3 | Pendiente
+HU-04 | Juan Sebastian Ulcuango Andrimba | Integración | Integrar el módulo de mapas con los datos de proyectos y obras registradas en el sistema. | 2 | Pendiente
+Desarrollador | Horas disponibles | Horas asignadas | Horas restantes
+Juan Sebastian Ulcuango Andrimba | 20 | 20 | 0
+Campo | Contenido
+Product Owner | Richard Guerrero
+Scrum Master | Diego Trejo
+Desarrolladores | Juan Sebastian Ulcuango Andrimba
+Objetivo del Sprint | Implementar el registro de paralizaciones de obra y la gestión de ampliaciones de plazos con actualización automática del cronograma.
+Duración | 2 semanas
+Historias seleccionadas | HU-06
+Esfuerzo estimado | 3 SP
+Resultado esperado | Al finalizar el Sprint, el sistema debería permitir a un administrador registrar paralizaciones de obra, gestionar el flujo de aprobación de ampliaciones de plazo y actualizar automáticamente el cronograma al aprobarse, o mantener el original al rechazarse.
+Justificación de la agrupación | HU-06 depende de HU-01 (cronograma previo) y tiene prioridad Baja. Es una funcionalidad de control de excepciones que no afecta el flujo principal, por lo que se ubica tras las historias de prioridad Alta y Media. Su dependencia del cronograma queda satisfecha desde el Sprint 0.
+Definition of Done | Condiciones de calidad de la sección 4.
+Estimaciones condicionadas | 3 SP del total requieren refinamiento.
+Revisión previa a implementar | Resolver las observaciones de las historias HU-06. Ver fichas e INVEST.
+HU | Desarrollador | Fase de desarrollo | Tarea | Tiempo estimado (horas) | Estado
+HU-06 | Juan Sebastian Ulcuango Andrimba | Análisis | Refinar y definir el flujo de aprobación completo de ampliaciones de plazo: rol responsable, estados posibles y criterios de aprobación o rechazo. | 3 | Pendiente
+HU-06 | Juan Sebastian Ulcuango Andrimba | Diseño | Diseñar la interfaz de registro de paralizaciones y el flujo de aprobación de ampliaciones con actualización del cronograma. | 3 | Pendiente
+HU-06 | Juan Sebastian Ulcuango Andrimba | Implementación | Implementar el registro de paralizaciones de obra con los datos necesarios y el flujo de estados de aprobación. | 5 | Pendiente
+HU-06 | Juan Sebastian Ulcuango Andrimba | Implementación | Implementar la lógica que actualiza automáticamente el cronograma cuando se aprueba la ampliación y lo mantiene sin cambios cuando se rechaza. | 4 | Pendiente
+HU-06 | Juan Sebastian Ulcuango Andrimba | Pruebas | Probar el registro de paralización, la aprobación con actualización del cronograma y el rechazo que mantiene el cronograma original. | 3 | Pendiente
+HU-06 | Juan Sebastian Ulcuango Andrimba | Integración | Integrar el módulo de paralizaciones con el cronograma existente registrado en HU-01. | 2 | Pendiente
+Desarrollador | Horas disponibles | Horas asignadas | Horas restantes
+Juan Sebastian Ulcuango Andrimba | 20 | 20 | 0
+Campo | Contenido
+Product Owner | Richard Guerrero
+Scrum Master | Diego Trejo
+Desarrolladores | Juan Sebastian Ulcuango Andrimba
+Objetivo del Sprint | Generar informes en PDF con el historial de inspecciones y un Dashboard con indicadores de gestión para supervisión ejecutiva.
+Duración | 2 semanas
+Historias seleccionadas | HU-07
+Esfuerzo estimado | 5 SP
+Resultado esperado | Al finalizar el Sprint, el sistema debería permitir a un administrador generar un informe en PDF con el historial de inspecciones de una obra y visualizar un Dashboard con indicadores de gestión de las obras.
+Justificación de la agrupación | HU-07 depende de HU-03 (datos de inspecciones) y tiene prioridad Media. Se ubica al final porque los reportes y el Dashboard requieren que existan inspecciones registradas en el sistema para generar datos significativos. Su dependencia de HU-03 se satisface tras el Sprint 2.
+Definition of Done | Condiciones de calidad de la sección 4.
+Estimaciones condicionadas | 5 SP del total requieren refinamiento.
+Revisión previa a implementar | Resolver las observaciones de las historias HU-07. Ver fichas e INVEST.
+HU | Desarrollador | Fase de desarrollo | Tarea | Tiempo estimado (horas) | Estado
+HU-07 | Juan Sebastian Ulcuango Andrimba | Análisis | Refinar y listar los indicadores exactos del Dashboard con su fuente de datos, y definir el contenido de los reportes en PDF. | 3 | Pendiente
+HU-07 | Juan Sebastian Ulcuango Andrimba | Diseño | Diseñar la plantilla del informe en PDF con historial de inspecciones y el diseño visual del Dashboard con indicadores. | 3 | Pendiente
+HU-07 | Juan Sebastian Ulcuango Andrimba | Implementación | Implementar la generación de informes en PDF con el historial completo de inspecciones de la obra. | 5 | Pendiente
+HU-07 | Juan Sebastian Ulcuango Andrimba | Implementación | Implementar el Dashboard con indicadores visuales de gestión de las obras consultando los datos de inspecciones. | 5 | Pendiente
+HU-07 | Juan Sebastian Ulcuango Andrimba | Pruebas | Probar la generación del informe PDF con datos de inspecciones existentes y la visualización correcta de indicadores en el Dashboard. | 2 | Pendiente
+HU-07 | Juan Sebastian Ulcuango Andrimba | Integración | Integrar los reportes y el Dashboard con los datos de inspecciones registradas en HU-03. | 2 | Pendiente
+Desarrollador | Horas disponibles | Horas asignadas | Horas restantes
+Juan Sebastian Ulcuango Andrimba | 20 | 20 | 0
+Referencia | Contenido
+CTX-01 | El dominio del sistema corresponde a la supervisión técnica de obras de construcción con financiamiento subsidia, un sector regulado en el que las inspecciones por fases de avance porcentual (10 %, 30 %, 70 %, 100 %), el registro de evidencia fotográfica y la validación de certificados de cumplimiento constituyen prácticas estándar documentadas en manuales oficiales como el Manual ITO de Chile (MINVU) y la Guía de Supervisión de Obras de Bolivia. La liberación de pagos vinculada a los metros cuadrados ejecutados y al visto bueno del inspector es un modelo habitual en programas de subsidio habitacional (SERVIU, Minvivienda Colombia). Las guías de supervisión recomiendan registrar paralizaciones en un plazo no mayor a 48 horas y gestionar ampliaciones de plazo mediante respaldo documental, lo que refuerza la relevancia del RF6. En el ámbito de software de campo, el uso de geolocalización, captura de formularios offline y planificación de rutas es estándar de la industria (Field Eagle, Trimble, NetSuite FSM).
+CTX-02 | Recomendaciones opcionales (no incluidas en el backlog ni en la planificación, pendientes de aprobación): capacidad offline para formularios de inspección, geofencing para verificar presencia del inspector en obra, y alertas automáticas de registro de paralizaciones dentro de las 48 horas.
+CTX-03 | Fuentes:
+CTX-04 | - https://www.minvu.gob.cl/wp-content/uploads/2019/05/DS_N_85_Manual_ITO_2007.pdf
+CTX-05 | - https://www.oopp.gob.bo/wp-content/uploads/2020/antiguos/guias/Gu%C3%ADa-de-Supervisi%C3%B3n-de-Obras.pdf
+CTX-06 | - https://publications.iadb.org/publications/spanish/document/Buenas-practicas-en-supervision-de-obras-de-proyectos-de-infraestructura-social.pdf
+CTX-07 | - https://www.minvivienda.gov.co/sites/default/files/2025-10/anexo-3-manual-operativo-mejoramiento-de-vivienda.pdf
+CTX-08 | - https://www.minvivienda.gov.co/sites/default/files/2021-03/1.-manual-operativo-cdvd.pdf
+CTX-09 | - https://www.dipres.gob.cl/597/articles-212545_doc_pdf1.pdf
+CTX-10 | - https://www.fieldeagle.com/construction-inspection-software
+CTX-11 | - https://www.netsuite.com/portal/resource/articles/erp/construction-field-service-management.shtml
+CTX-12 | - https://mettatec.com/control-de-avance-de-obras-guia-para-gestion-2025

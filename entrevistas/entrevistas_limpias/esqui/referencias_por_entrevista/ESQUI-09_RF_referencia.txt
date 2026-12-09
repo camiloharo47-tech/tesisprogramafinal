@@ -1,0 +1,124 @@
+REFERENCIA POR ENTREVISTA — PENDIENTE DE VALIDACIÓN HUMANA
+
+Extraída de esqui/requisitos_funcionales.txt, sin modificar sus enunciados,
+clasificaciones ni citas. Esta referencia fue preparada con ayuda de IA;
+no constituye todavía un documento elaborado o validado manualmente.
+
+RESPALDADO: incluir el alcance confirmado tras revisar la evidencia.
+PARCIAL: considerar solo el enunciado limitado a lo expresado.
+NO IDENTIFICADO: se conserva para trazabilidad; NO es un RF esperado.
+ADICIONALES: revisar y considerar las funciones respaldadas por el diálogo.
+Las citas se mantienen en su idioma original. No se han traducido aquí.
+Las rutas JSON y Excel parten de la carpeta entrevistas del proyecto.
+
+========================================================================
+ESQUI-09
+========================================================================
+Entrevista limpia: entrevistas/ESQUI-09.txt
+JSON de origen: interviews_json/54752392-a8c5-47c2-ba25-8d2990d57fef.json
+Excel correspondiente: interviews_categorized_rq3/54752392-a8c5-47c2-ba25-8d2990d57fef.xlsx
+Fuente de las citas: messages[position].message_text del JSON.
+El Excel clasifica preguntas; no se utilizó como catálogo de RF.
+
+Observaciones de la entrevista:
+  - M009 escribe PayPay; el resumen M010 lo interpreta como PayPal y el participante no solicita correcciones en M011. Se conserva la aclaración para revisión.
+  - Los mensajes del entrevistador proponen detalles adicionales de diseño. La referencia prioriza peticiones del participante y propuestas cuya aceptación es clara; la programación de publicaciones sigue siendo condicional, no obligatoria.
+  - El participante pide no mostrar información del instructor y no aplicar filtros a los datos financieros; estas restricciones prevalecen sobre propuestas generales posteriores.
+
+ESQUI-09-R1 | Ski-R1 | RESPALDADO
+  El sitio deberá mostrar la disponibilidad de habitaciones en un calendario y permitir reservarlas, impidiendo reservas cuando estén ocupadas en la fecha seleccionada.
+    Evidencia M005 (Participante):
+      to make reservations
+    Evidencia M007 (Participante):
+      customers should see which rooms are available
+    Evidencia M009 (Participante):
+      A calendar view would be great.
+    Evidencia M009 (Participante):
+      It should not be possible to book rooms if all rooms are occupied for a certain point in time.
+
+ESQUI-09-R2 | Ski-R2 | RESPALDADO
+  El sitio deberá conectarse con Instagram y las redes relevantes para su público para compartir novedades de la oferta y eventos especiales.
+    Evidencia M005 (Participante):
+      connect the website to social media to reach more customers
+    Evidencia M007 (Participante):
+      I want to share updates of our offer and special event.
+    Evidencia M009 (Participante):
+      Instagram should be used.
+
+ESQUI-09-R3 | Ski-R3 | NO IDENTIFICADO
+  No se incluye como requisito esperado de esta entrevista.
+  Observación: No se solicita una base de datos centralizada ni intercambio de datos entre los centros.
+
+ESQUI-09-R4 | Ski-R4 | PARCIAL
+  El sistema deberá registrar el equipo disponible y operativo, mostrar una vista diaria y notificar cuando no alcance para impartir las clases ofrecidas.
+    Evidencia M007 (Participante):
+      I want to track if I have enaugh working equipment for the available classes.
+    Evidencia M009 (Participante):
+      A daily overview of the equipment is needed.
+    Evidencia M009 (Participante):
+      I want to be notified of my equipment is not enaugh to carry out the courses which are available.
+    Alcance / observación: No se identifica control de ropa ni alcance centralizado entre los tres centros.
+
+ESQUI-09-R5 | Ski-R5 | RESPALDADO
+  El sitio deberá mostrar condiciones meteorológicas y de nieve, con pronóstico a cinco días y datos para las fechas de estancia o clases.
+    Evidencia M005 (Participante):
+      They should also get an overview over the weather conditions of their stay.
+    Evidencia M015 (Participante):
+      Can you add the feature to see the weather conditions which we discussed earlier?
+    Evidencia M016 (Entrevistador):
+      Current weather conditions, including temperature, snowfall, wind speed.
+    Evidencia M016 (Entrevistador):
+      5-day forecast
+    Evidencia M016 (Entrevistador):
+      show weather conditions for that day
+    Evidencia M017 (Participante):
+      No, this looks great.
+    Alcance / observación: Los detalles de nieve, plazo y fechas fueron propuestos en M016 y aceptados en M017.
+
+ESQUI-09-R6 | Ski-R6 | PARCIAL
+  El sitio deberá mostrar descripciones de clases sin información del instructor, permitir reservarlas solo si hay equipo suficiente y reservar equipo automáticamente cuando se solicite.
+    Evidencia M007 (Participante):
+      It should only be possible to book classes if enaugh equipment is available.
+    Evidencia M009 (Participante):
+      A class description should be visible. Information about the instructor should not be shown.
+    Evidencia M009 (Participante):
+      Equipment should be automatically booked if it is requested.
+    Alcance / observación: No se menciona alquiler de ropa. La reserva automática del equipo es condicional a la solicitud, según M009.
+
+ESQUI-09-R7 | Ski-R7 | RESPALDADO
+  El sitio deberá permitir pagos por tarjeta de crédito, PayPal y otros medios de uso común.
+    Evidencia M009 (Participante):
+      I would like to have PayPay and credit card payment and additional payment which is commonly used.
+    Evidencia M010 (Entrevistador):
+      Support for PayPal and credit card payments.
+    Evidencia M011 (Participante):
+      No, we can continue.
+    Alcance / observación: PayPal se deriva de la corrección del resumen aceptado; el texto original del participante dice PayPay.
+
+ESQUI-09-R8 | Ski-R8 | PARCIAL
+  El sistema deberá generar informes de pagos descargables ordenados por fecha, sin filtros adicionales, y resúmenes diarios del inventario de equipos.
+    Evidencia M007 (Participante):
+      I need to have an overview over all payments.
+    Evidencia M009 (Participante):
+      A downloadable report is sufficient.
+    Evidencia M009 (Participante):
+      I don't need any filters. The financial data should be sorted by date.
+    Evidencia M009 (Participante):
+      A daily overview of the equipment is needed.
+    Alcance / observación: No se identifica un generador centralizado de informes para todas las áreas del negocio.
+
+FUNCIONES ADICIONALES CON EVIDENCIA
+
+ESQUI-09-A01 | Adicional al catálogo
+  El sistema deberá registrar la disponibilidad del personal.
+    Evidencia M007 (Participante):
+      the availability of my staff.
+
+ESQUI-09-A02 | Adicional al catálogo
+  El sistema deberá avisar a los administradores de condiciones meteorológicas adversas.
+    Evidencia M016 (Entrevistador):
+      Ensure administrators get alerts about adverse weather conditions.
+    Evidencia M017 (Participante):
+      No, this looks great.
+    Alcance / observación: Detalle propuesto por el entrevistador y aceptado en la revisión de la función meteorológica.
+

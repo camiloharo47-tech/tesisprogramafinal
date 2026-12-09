@@ -1,0 +1,143 @@
+3.2 Requisitos funcionales
+Los RF se organizan mediante una ficha adaptada de identificación, comportamiento y criterios de aceptación. La estructura del documento permanece basada en IEEE 830-1998; la ficha no es una plantilla literal ni una declaración de cumplimiento de ISO/IEC/IEEE 29148. Los campos sin evidencia quedan pendientes de aclaración y los detalles se reproducen literalmente de la entrevista.
+RF-001
+Nombre: permitir a los clientes reservar habitaciones
+Origen: Entrevista 19
+Enunciado: El sistema deberá permitir a los clientes reservar habitaciones
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Los clientes deberían poder reservar habitaciones
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-002
+Nombre: consultar el clima, las condiciones de la nieve, entre otros aspectos
+Origen: Entrevista 19
+Enunciado: El sistema deberá consultar el clima, las condiciones de la nieve, entre otros aspectos.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	consultar el clima, las condiciones de la nieve, entre otros aspectos.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-003
+Nombre: permitir a los huéspedes seleccionar una habitación
+Origen: Entrevista 19
+Enunciado: El sistema deberá permitir a los huéspedes seleccionar una habitación
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+Pendiente de aclaración
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-004
+Nombre: proporcionar información sobre el clima y las condiciones de la nieve
+Origen: Entrevista 19
+Enunciado: El sistema deberá proporcionar información sobre el clima y las condiciones de la nieve.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	proporcionar información sobre el clima y las condiciones de la nieve.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-005
+Nombre: centralizar los datos para evitar reservas duplicadas
+Origen: Entrevista 19
+Enunciado: El sistema deberá centralizar los datos para evitar reservas duplicadas.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Un sitio web visualmente atractivo e intuitivo para que los clientes puedan consultar que está disponible en cada estación, promoción y publicidad mediante redes sociales, así como pronósticos del tiempo y de las condiciones de la nieve para los clientes que se alojan en la estación.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+•	Queremos que los datos estén centralizados para evitar reservas duplicadas.
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-006
+Nombre: transferir el dinero al cliente
+Origen: Entrevista 19
+Enunciado: El sistema deberá transferir el dinero al cliente.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	El cliente debería transferirnos el dinero.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-007
+Nombre: procesar pagos a través de Paypal
+Origen: Entrevista 19
+Enunciado: El sistema deberá procesar pagos a través de Paypal
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Existen detalles o funcionalidades específicas que quieras integrar con Paypal como confirmaciones de pago o generación automática de recibo.
+•	Para recapitular, los principales requisitos del sistema de reservas centralizado son que los clientes puedan visualizar y elegir habitaciones, consultar las diferencias de precios según la temporada y realizar sus pagos de manera fluida mediante Paypal.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración

@@ -1,0 +1,57 @@
+
+FORMULARIO DE CONSENTIMIENTO INFORMADO
+Participación como experto en la evaluación del caso CP05
+Título de la tesis: Sistema Multi-agente basado en Inteligencia artificial y model context protocol para la generación automatizada de artefactos scrum a partir de requisitos funcionales de software.
+Institución: Universidad Técnica del Norte.
+Investigador: Joan Anthony Shiguango Zapata
+Correo: jashiguangoz@utn.edu.ec
+Tutor o supervisor: MSc. Pablo Andrés Landeta López
+Correo: palandeta@utn.edu.ec
+1. Objetivo de la investigación
+Evaluar la calidad y pertinencia de los artefactos de planificación Scrum generados por el sistema mediante métricas y juicio de expertos, comparándolos con planificaciones elaboradas manualmente. Su participación aportará una valoración profesional de las dos planificaciones de CP05.
+2. Información sobre el estudio
+Esta actividad forma parte del trabajo de titulación de Joan Shiguango en la Universidad Técnica del Norte. El caso CP05 corresponde a un sistema web para el control de proyectos de construcciones en INNOVA-EP. Se revisarán una planificación extraída de una tesis y otra generada por el sistema. No se evaluará su desempeño personal o profesional.
+3. Procedimiento y duración
+Después de leer este formulario y aceptar participar, revisará la guía, los requisitos y condiciones del caso y las dos planificaciones. Completará un Excel con cuatro puntuaciones por documento, sus justificaciones, su perfil profesional y su firma. Puede consultar el PDF original si necesita comprobar información. Se estima una dedicación orientativa de 60 a 90 minutos, con posibilidad de pausas o de emplear más tiempo según su revisión.
+4. Participación voluntaria
+Participar es voluntario. Puede no aceptar, omitir una respuesta, interrumpir la actividad o retirarse sin sanción ni consecuencia académica o profesional. Puede formular preguntas antes, durante o después de la revisión.
+
+5. Confidencialidad y uso de la información
+Se recogerán su nombre, título y formación, cargo e institución, experiencia profesional y en Scrum, certificaciones y entidad emisora, relación previa con el proyecto o autor, fecha, firma, puntuaciones y justificaciones. El correo de contacto y los datos de verificación de certificaciones son opcionales. Los datos profesionales sirven para describir el perfil del evaluador; nombre y firma documentan su autoría y consentimiento.
+El investigador custodiará los archivos en una carpeta digital con acceso restringido y protegida por contraseña o por controles de acceso de su cuenta. El acceso a documentos identificables quedará limitado al investigador, tutor y asesora para supervisar este trabajo. Los formularios firmados se conservarán separados de las tablas de resultados utilizadas para el análisis.
+Los resultados se presentarán mediante códigos de experto y, cuando proceda, de forma agregada. No se publicarán nombres, correos, firmas ni copias identificables de los formularios en la tesis o sus anexos. Las justificaciones que se incluyan se revisarán para retirar identificadores personales. La recogida no es anónima, porque el investigador conocerá su identidad; su presentación pública será desidentificada.
+Los formularios firmados, los datos profesionales y las evaluaciones identificables se conservarán hasta un año después de la aprobación de la tesis. Al finalizar ese plazo se eliminarán las copias digitales identificables bajo custodia del investigador y se destruirán las copias físicas, si las hubiera. Podrán conservarse los resultados desidentificados publicados o incluidos en el análisis académico.
+Puede solicitar aclaraciones, acceso, corrección o eliminación de sus datos, o comunicar el retiro de su consentimiento, mediante el correo del investigador o del tutor. Mientras sea posible vincular sus respuestas a su identidad, podrá solicitar su exclusión del análisis. Una vez que los resultados sean anónimos e irreversiblemente agregados, no será posible identificar su aporte para retirarlo de esos resultados.
+Las valoraciones podrán compararse con las evaluaciones automatizadas del mismo caso. Los nombres, firmas y datos de contacto de los expertos no se enviarán a modelos de inteligencia artificial como parte de esa comparación.
+6. Riesgos y beneficios
+La actividad puede causar cansancio por la lectura o incomodidad al expresar una valoración crítica. Puede realizar pausas o dejar de participar. Existe un riesgo de acceso no autorizado a información personal, que se reduce mediante la custodia y el acceso restringido descritos. No se garantiza un beneficio personal directo; su participación contribuirá al análisis académico de la calidad de las planificaciones.
+7. Dimensiones de la evaluación
+
+8. Declaración de consentimiento informado
+Yo, ______________________________________________________________, con correo electrónico __________________________________________, declaro que he leído y comprendido este formulario completo y la información sobre el propósito, procedimiento, duración y tratamiento de datos del estudio.
+Comprendo que mi participación es voluntaria, que puedo retirarme y que mi decisión no tendrá consecuencias negativas. Conozco qué información se recogerá, quién podrá acceder a ella y cómo se presentarán los resultados.
+Marque una sola opción:
+[ ] Acepto participar y autorizo el tratamiento de mis datos exclusivamente para los fines y bajo las condiciones descritas en este formulario.
+[ ] No acepto participar. En este caso no debo completar la evaluación.
+
+ 
+Firma del participante: ______________________________________________
+ 
+Fecha: ____________________ Lugar: _______________________________
+Correo de contacto (opcional): _______________________________________
+
+9. Declaración del investigador
+Declaro que he puesto a disposición del participante la información sobre el estudio y un medio para resolver sus preguntas antes de iniciar la evaluación. Me comprometo a respetar su decisión y las condiciones de tratamiento y confidencialidad descritas.
+Nombre del investigador: Joan Anthony Shiguango Zapata
+
+ 
+Firma del investigador: ______________________________________________
+ 
+Fecha: ____________________ Lugar: _______________________________
+ 
+
+Dimensión | Aspecto que se valorará
+Completitud | Cobertura de los requisitos en las historias y criterios de aceptación.
+Relevancia | Relación de historias y tareas con las necesidades y el alcance del proyecto.
+Coherencia | Relación con los objetivos de sprint y secuencia de dependencias.
+Consistencia | Ausencia de contradicciones entre actores, reglas, historias y sprints.

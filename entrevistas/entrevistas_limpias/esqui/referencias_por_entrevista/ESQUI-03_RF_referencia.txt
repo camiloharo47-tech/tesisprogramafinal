@@ -1,0 +1,91 @@
+REFERENCIA POR ENTREVISTA — PENDIENTE DE VALIDACIÓN HUMANA
+
+Extraída de esqui/requisitos_funcionales.txt, sin modificar sus enunciados,
+clasificaciones ni citas. Esta referencia fue preparada con ayuda de IA;
+no constituye todavía un documento elaborado o validado manualmente.
+
+RESPALDADO: incluir el alcance confirmado tras revisar la evidencia.
+PARCIAL: considerar solo el enunciado limitado a lo expresado.
+NO IDENTIFICADO: se conserva para trazabilidad; NO es un RF esperado.
+ADICIONALES: revisar y considerar las funciones respaldadas por el diálogo.
+Las citas se mantienen en su idioma original. No se han traducido aquí.
+Las rutas JSON y Excel parten de la carpeta entrevistas del proyecto.
+
+========================================================================
+ESQUI-03
+========================================================================
+Entrevista limpia: entrevistas/ESQUI-03.txt
+JSON de origen: interviews_json/3cca3e81-59a7-4543-97dc-5b4f945d3326.json
+Excel correspondiente: interviews_categorized_rq3/3cca3e81-59a7-4543-97dc-5b4f945d3326.xlsx
+Fuente de las citas: messages[position].message_text del JSON.
+El Excel clasifica preguntas; no se utilizó como catálogo de RF.
+
+Observaciones de la entrevista:
+  - Las respuestas contienen errores de escritura y algunas confirmaciones breves. No se han corregido las citas.
+  - El participante rechaza la propuesta de reseñas de clientes en M015; no se incluye como requisito.
+
+ESQUI-03-R1 | Ski-R1 | RESPALDADO
+  El sitio deberá permitir a los clientes reservar habitaciones.
+    Evidencia M011 (Participante):
+      customers can Book rooms
+
+ESQUI-03-R2 | Ski-R2 | RESPALDADO
+  El sitio deberá conectarse con las principales redes sociales para compartir contenido y atraer clientes mediante publicidad.
+    Evidencia M013 (Participante):
+      I want a Social Media Connection
+    Evidencia M015 (Participante):
+      mainly Abort advertising
+    Evidencia M034 (Entrevistador):
+      general sharing and connectivity features across major platforms
+    Evidencia M035 (Participante):
+      Yes to the last point
+    Alcance / observación: No se designan plataformas concretas.
+
+ESQUI-03-R3 | Ski-R3 | PARCIAL
+  El sistema deberá disponer de una base de datos centralizada para apoyar reservas y pagos.
+    Evidencia M017 (Participante):
+      The reservation and the payment system
+    Evidencia M019 (Participante):
+      I want a centralized database
+    Alcance / observación: No se detalla el registro de inventario, alquileres ni los datos por centro.
+
+ESQUI-03-R4 | Ski-R4 | PARCIAL
+  El sistema deberá mantener el control de la disponibilidad de equipo.
+    Evidencia M037 (Participante):
+      I also want inventory management
+    Evidencia M039 (Participante):
+      To keep track of theeuipment that is available
+    Alcance / observación: No se especifica inventario de ropa ni alcance conjunto de los tres centros. M041 acepta una pregunta con dos alternativas sobre actualizaciones e integración; no se toma como especificación inequívoca de ambas.
+
+ESQUI-03-R5 | Ski-R5 | PARCIAL
+  El sistema deberá mostrar a los clientes un pronóstico meteorológico diario.
+    Evidencia M023 (Participante):
+      I also want a feature where customers get a forecast avojt the wether
+    Evidencia M025 (Participante):
+      Daily would be fine
+    Alcance / observación: No se solicita expresamente pronóstico de nieve.
+
+ESQUI-03-R6 | Ski-R6 | PARCIAL
+  El sitio deberá permitir reservar equipos y clases de esquí.
+    Evidencia M011 (Participante):
+      customers can Book rooms, Equipment, Ski Training classes
+    Alcance / observación: No se menciona alquiler de ropa.
+
+ESQUI-03-R7 | Ski-R7 | RESPALDADO
+  El sistema deberá permitir pagar en línea con tarjeta de crédito y PayPal.
+    Evidencia M028 (Entrevistador):
+      an online payment system would be a helpful addition
+    Evidencia M029 (Participante):
+      Yes
+    Evidencia M017 (Participante):
+      The reservation and the payment system
+    Evidencia M030 (Entrevistador):
+      payments via credit card, PayPal
+    Evidencia M031 (Participante):
+      No
+    Alcance / observación: M029 acepta el pago en línea; M030 concreta tarjeta y PayPal y M031 responde que no hay medios o preferencias adicionales.
+
+ESQUI-03-R8 | Ski-R8 | NO IDENTIFICADO
+  No se incluye como requisito esperado de esta entrevista.
+  Observación: No se identifica una petición de informes.
+

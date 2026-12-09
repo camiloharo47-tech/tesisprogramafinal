@@ -1,0 +1,115 @@
+{
+  "fuente": "../requisitos_funcionales.txt",
+  "sha256_fuente": "325f689f1c469609a2038c4dd23b15bce7fc2552950fa500506e68829cb9e751",
+  "verificacion": "Coincidencia literal de cada bloque con el archivo fuente local; no valida su contenido semántico.",
+  "archivos": [
+    {
+      "caso": "ESQUI-01",
+      "archivo": "ESQUI-01_RF_referencia.txt",
+      "registros": 17,
+      "sha256_bloque": "d434c97eae9d814066ddf3fabf44848a4286443a2b46062b8e70fc23cb47a66d"
+    },
+    {
+      "caso": "ESQUI-02",
+      "archivo": "ESQUI-02_RF_referencia.txt",
+      "registros": 9,
+      "sha256_bloque": "21596fb0829c9e5d42666f0e269d4f57fdd88dbab1f2e0849353780c748ed320"
+    },
+    {
+      "caso": "ESQUI-03",
+      "archivo": "ESQUI-03_RF_referencia.txt",
+      "registros": 8,
+      "sha256_bloque": "e01bd89c62e89a26f97b4902b04e93dfb5a0110bc90106cb8f81de028a1e5eae"
+    },
+    {
+      "caso": "ESQUI-04",
+      "archivo": "ESQUI-04_RF_referencia.txt",
+      "registros": 9,
+      "sha256_bloque": "8284dc454a688ec708ff6329d03da6ebf1547533f4bb2ae87c65a0f86a243c8f"
+    },
+    {
+      "caso": "ESQUI-05",
+      "archivo": "ESQUI-05_RF_referencia.txt",
+      "registros": 9,
+      "sha256_bloque": "d61947056f05f4fac5847a6bba29b4fdcebe754f45fedabf79ae37d9622267f9"
+    },
+    {
+      "caso": "ESQUI-06",
+      "archivo": "ESQUI-06_RF_referencia.txt",
+      "registros": 9,
+      "sha256_bloque": "0545d9592f7779f6a209315113e3fa6f42e9ca895cb40ccecad92a9169a3791d"
+    },
+    {
+      "caso": "ESQUI-07",
+      "archivo": "ESQUI-07_RF_referencia.txt",
+      "registros": 9,
+      "sha256_bloque": "eea9b0cf17558d96d93c8272463fc7afc1fd1f883a140dadd2dec3213fa4e155"
+    },
+    {
+      "caso": "ESQUI-08",
+      "archivo": "ESQUI-08_RF_referencia.txt",
+      "registros": 9,
+      "sha256_bloque": "30a7caf645f0989bef74e31206e6342f1968cbf641f8ca1e621881ec4cec981b"
+    },
+    {
+      "caso": "ESQUI-09",
+      "archivo": "ESQUI-09_RF_referencia.txt",
+      "registros": 10,
+      "sha256_bloque": "86463e03a7f92101710407200479be23f0f3b515c3bcd3029aaab65d9b8c127b"
+    },
+    {
+      "caso": "ESQUI-10",
+      "archivo": "ESQUI-10_RF_referencia.txt",
+      "registros": 15,
+      "sha256_bloque": "0eb73d90d17fb6d7d2013746acdc31810081d79167d9f3a3595b42f66951ecf0"
+    },
+    {
+      "caso": "ESQUI-11",
+      "archivo": "ESQUI-11_RF_referencia.txt",
+      "registros": 11,
+      "sha256_bloque": "d754ede122b7329f81fcf3de45b42f4e0672ff009901882fae5b1ac2fe342d0d"
+    },
+    {
+      "caso": "ESQUI-12",
+      "archivo": "ESQUI-12_RF_referencia.txt",
+      "registros": 9,
+      "sha256_bloque": "e3c3306124977529a195a438c47317f8ab95db5ec0dbc6f50c3da5345325da56"
+    },
+    {
+      "caso": "ESQUI-13",
+      "archivo": "ESQUI-13_RF_referencia.txt",
+      "registros": 11,
+      "sha256_bloque": "2dd5689985f8ad5d620e03402f243d60a795ffb1a5b74fd1fb02870f58630406"
+    },
+    {
+      "caso": "ESQUI-14",
+      "archivo": "ESQUI-14_RF_referencia.txt",
+      "registros": 11,
+      "sha256_bloque": "95bfdab872cc1dc4b398cd9105eea3624e1716627f05b9ffd40beb14f16b7a4a"
+    },
+    {
+      "caso": "ESQUI-15",
+      "archivo": "ESQUI-15_RF_referencia.txt",
+      "registros": 8,
+      "sha256_bloque": "94d05b5074e485b6ec219a6fe0fb590fd7594c3fef7029183bce0b82d7ccb4e3"
+    },
+    {
+      "caso": "ESQUI-16",
+      "archivo": "ESQUI-16_RF_referencia.txt",
+      "registros": 12,
+      "sha256_bloque": "4c20b5e36939de48dfcfb2c9372b5a0c53066665ddd1c3d608bb20c84b4aabcb"
+    },
+    {
+      "caso": "ESQUI-17",
+      "archivo": "ESQUI-17_RF_referencia.txt",
+      "registros": 12,
+      "sha256_bloque": "e63fcd98d04dfd820c4a26c1d55974869f3ae88da5f0ecb2cd1a98ad00663706"
+    },
+    {
+      "caso": "ESQUI-18",
+      "archivo": "ESQUI-18_RF_referencia.txt",
+      "registros": 10,
+      "sha256_bloque": "a511d2840aa044712f36cfc7ea2661adea24effab7f267d78611612a397ddc09"
+    }
+  ]
+}

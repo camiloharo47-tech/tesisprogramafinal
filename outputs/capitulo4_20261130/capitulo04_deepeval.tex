@@ -1,0 +1,319 @@
+% Borrador basado en 25 ejecuciones existentes. No modifica notas ni el evaluador.
+% Paquetes requeridos en el preámbulo: booktabs, graphicx, longtable, array, amsmath, url.
+% Copiar medias_25.png junto a este archivo y ajustar la ruta de la figura al integrarlo.
+% Confirmar antes de la entrega: selección de casos de esquí y procedimiento de audio/traducción.
+\chapter{Resultados y análisis}
+\label{cap:resultados}
+
+\section{Diseño de la evaluación}
+
+La evaluación examinó los requisitos funcionales producidos por el prototipo a partir de entrevistas de elicitación. Se realizó una comparación pareada entre un documento de referencia derivado de cada entrevista y el documento generado por el sistema, considerando cuatro dimensiones: completitud, coherencia, claridad y verificabilidad. Cada documento se valoró frente al texto de la misma entrevista. Las diferencias entre sus puntuaciones se calcularon después de la valoración individual.
+
+El conjunto analizado comprende 25 entrevistas, 50 documentos de requisitos y 200 puntuaciones. La evaluación automatizada se ejecutó mediante un módulo independiente del prototipo, implementado con DeepEval y modelos locales a través de Ollama. Cada puntuación se acompañó de una justificación y de información sobre las condiciones de ejecución. Este componente ofrece una valoración automatizada del contenido y constituye un insumo para la revisión posterior por expertos.
+
+Durante la preparación del evaluador se introdujeron cambios de rúbrica, modelo y organización de las instrucciones. Por ello, el conjunto completo se presenta como un resumen histórico descriptivo y se complementa con resultados agrupados por configuración. No se considera que las 25 entrevistas formen una serie experimental homogénea. Las puntuaciones se conservaron tal como quedaron registradas, incluidas aquellas que contienen advertencias del evaluador.
+
+\section{Selección y preparación de los casos}
+\subsection{Composición del conjunto evaluado}
+
+Los casos proceden del conjunto de entrevistas disponible en la carpeta de trabajo, cuyo registro de procedencia remite al depósito de Zenodo 15016930.\footnote{Depósito identificado en el registro de fuentes del proyecto: \url{https://zenodo.org/records/15016930}.} La colección local contiene 33 conversaciones distribuidas entre los escenarios de salón y esquí. Para esta etapa se utilizaron las 25 conversaciones que cuentan con una ejecución completa de evaluación. La selección no se presenta como una muestra aleatoria ni como representativa de todos los dominios de software.
+
+Las conversaciones de un mismo escenario comparten un contexto de negocio, pero constituyen entradas distintas. En consecuencia, la unidad de análisis es el documento de requisitos asociado a una entrevista, no un negocio independiente ni cada fila individual de una ficha. La Tabla~\ref{tab:casos-cap4} presenta los casos incluidos.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Composición del conjunto evaluado}
+\label{tab:casos-cap4}
+\begin{tabular}{lp{0.58\linewidth}r}
+\toprule
+Escenario & Casos incluidos & Cantidad \\
+\midrule
+Salón & SALON-01 a SALON-15 & 15 \\
+Esquí & ESQUI-01 a ESQUI-08; ESQUI-12 y ESQUI-15 & 10 \\
+Total &  & 25 \\
+\bottomrule
+\end{tabular}
+\par\smallskip{\footnotesize Fuente: Elaboración propia a partir de los registros de evaluación.\par}
+\end{table}
+
+La selección incluye todos los casos de salón disponibles y diez de los dieciocho casos de esquí. Los ocho casos restantes de esquí no forman parte de este análisis. La pertenencia a estos dos escenarios limita la diversidad del conjunto y debe considerarse al interpretar los resultados.
+
+\subsection{Documentos de entrada y referencia}
+
+Cada caso reúne tres archivos: la entrevista fuente, los requisitos de referencia y los requisitos generados por el prototipo. El evaluador conserva una copia del texto efectivamente utilizado de cada archivo, lo que permite distinguir el contenido evaluado de modificaciones posteriores.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Archivos que componen un caso de evaluación}
+\label{tab:archivos-cap4}
+\begin{tabular}{lp{0.58\linewidth}}
+\toprule
+Archivo de ejemplo & Contenido \\
+\midrule
+\texttt{SALON-01.txt} & Texto de la entrevista utilizado como entrada del evaluador. \\
+\texttt{M.SALON-01.txt} & Referencia derivada y organizada para esa entrevista. \\
+\texttt{A.SALON-01.txt} & Requisitos producidos por el prototipo para la comparación. \\
+\bottomrule
+\end{tabular}
+\par\smallskip{\footnotesize Fuente: Elaboración propia a partir de los registros de evaluación.\par}
+\end{table}
+
+La denominación \texttt{manual} y el prefijo \texttt{M.} se conservan en los archivos por compatibilidad con el evaluador. Sin embargo, las referencias por entrevista fueron preparadas con asistencia de inteligencia artificial a partir de los diálogos y del catálogo de requisitos del conjunto de origen. No constituyen anotaciones originales por entrevista publicadas por los autores ni documentos cuya validación humana se haya acreditado. Por esta razón, en el análisis se utiliza la expresión \textit{referencia derivada}.
+
+Las referencias distinguen funcionalidades respaldadas, parcialmente respaldadas, no identificadas y adicionales. Los elementos no identificados se mantienen como información de trazabilidad y no deben interpretarse como requisitos exigidos a una entrevista que no los menciona. La referencia también se somete a evaluación, sin asignarle de antemano una puntuación máxima.
+
+El análisis automatizado compara los textos conservados por el evaluador. Estos archivos permiten auditar la entrada y los documentos, pero no reconstruir por sí solos todas las decisiones de traducción, preparación del audio o edición previa. La correspondencia con esos pasos debe documentarse con el registro de preparación de cada caso. No se calculó en esta etapa una tasa de error de transcripción de Whisper.
+
+\section{Procedimiento de evaluación automatizada}
+\subsection{Configuración del módulo}
+
+Se utilizó DeepEval, versión \texttt{4.3.6}, mediante la métrica configurable \texttt{GEval}. El caso de evaluación contiene la entrevista como \texttt{INPUT} y el documento de requisitos como \texttt{ACTUAL\_OUTPUT}. La referencia no se emplea como una respuesta perfecta contra la cual se mida literalmente el documento del sistema. Ambos documentos se valoran individualmente frente a la entrevista común.
+
+La rúbrica establece instrucciones y anclajes para cada dimensión. En la modalidad directa, un adaptador local obtiene del modelo una nota de cero a diez y hallazgos estructurados; la puntuación se registra en la escala de cero a uno utilizada en el informe. Este procedimiento corresponde a la implementación local de evaluación y no se presenta como una reproducción exacta de todos los mecanismos de ponderación del método G-Eval original.
+
+Los 25 casos tienen una repetición por documento y dimensión. Se dispone, por tanto, de ocho puntuaciones por caso. Una sola repetición permite describir los resultados observados, pero no estimar la estabilidad del juez entre ejecuciones. Tampoco se definió un umbral para clasificar automáticamente el prototipo como aprobado o reprobado.
+
+\subsection{Versiones y condiciones de ejecución}
+
+La auditoría de los registros identificó siete grupos con distinto identificador de protocolo. SALON-01 y SALON-02 utilizaron RF-1.4, con una valoración inicial mediante \texttt{qwen3:8b} y una revisión mediante \texttt{gemma3:12b}. Desde SALON-03 se utilizó RF-1.5 con valoración directa de \texttt{gemma3:12b}. La modalidad directa posterior reorganizó las instrucciones para favorecer la reutilización del contexto de entrada.
+
+En RF-1.5 se registraron temperatura cero, semilla 42 para la repetición utilizada y un máximo de 1536 tokens de salida por llamada. El tamaño de contexto varió entre ejecuciones. La Tabla~\ref{tab:protocolos-cap4} resume las condiciones. Los códigos G1 a G7 son etiquetas del consolidado y no nuevos tratamientos asignados experimentalmente.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Grupos según las condiciones registradas}
+\label{tab:protocolos-cap4}
+\begin{tabular}{llllr}
+\toprule
+Grupo & Rúbrica & Modalidad & Contexto & Casos \\
+\midrule
+G1 & RF-1.4 & Inicial y revisión & 32768 & 2 \\
+G2 & RF-1.5 & Directa 1 & 32768 & 1 \\
+G3 & RF-1.5 & Directa 1 & 40960 & 2 \\
+G4 & RF-1.5 & Directa 2 & 32768 & 8 \\
+G5 & RF-1.5 & Directa 2 & 40960 & 10 \\
+G6 & RF-1.5 & Directa 2 & 60960 & 1 \\
+G7 & RF-1.5 & Directa 2 & 20960 & 1 \\
+\bottomrule
+\end{tabular}
+\par\smallskip{\footnotesize Fuente: Elaboración propia a partir de los registros de evaluación.\par}
+\end{table}
+
+G1 contiene SALON-01 y SALON-02; G2, SALON-03; y G3, SALON-04 y SALON-05. G4 incluye SALON-06 a SALON-11, SALON-13 y SALON-14. G5 reúne SALON-12 y nueve entrevistas de esquí: ESQUI-01 a ESQUI-05, ESQUI-07, ESQUI-08, ESQUI-12 y ESQUI-15. G6 corresponde a SALON-15 y G7 a ESQUI-06.
+
+SALON-01 está registrado como piloto. Su inclusión en el resumen histórico permite conservar la totalidad del trabajo realizado, pero no convierte esa ejecución en una evaluación independiente de las decisiones de desarrollo. Los grupos comparten una configuración dentro de cada grupo; las diferencias entre grupos no permiten atribuir efectos al contexto o al modelo, porque también cambia el contenido de las entrevistas.
+
+\subsection{Trazabilidad y comprobación de los registros}
+
+Se consolidaron 25 archivos de resultados JSON, sin duplicar casos ni elegir puntuaciones por su magnitud. Cada archivo conserva el modelo, la versión de DeepEval, la rúbrica, la configuración, el identificador del protocolo, las puntuaciones y las justificaciones. Se verificaron las huellas SHA-256 de las 75 copias de texto evaluado y todas coincidieron con sus registros. Esta comprobación acredita la correspondencia de los archivos, no la corrección semántica del juicio.
+
+Las 200 puntuaciones son numéricas y se encuentran en el intervalo de cero a uno. No se sustituyeron fallos por ceros ni se eliminaron notas por contener advertencias. El libro consolidado conserva el detalle por documento y dimensión, las diferencias pareadas y los datos necesarios para localizar cada ejecución.
+
+\section{Métricas y tratamiento de los datos}
+
+Las dimensiones se aplican al contenido funcional expresado en la entrevista. La falta de información en la fuente debe distinguirse de una omisión introducida durante la extracción. Del mismo modo, una ficha incompleta no demuestra por sí sola una contradicción.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Dimensiones de la evaluación de requisitos funcionales}
+\label{tab:metricas-cap4}
+\begin{tabular}{lp{0.64\linewidth}}
+\toprule
+Dimensión & Criterio \\
+\midrule
+Completitud & Cobertura de funciones, actores y condiciones confirmadas en la entrevista, considerando equivalencia de significado. \\
+Coherencia & Compatibilidad lógica de las afirmaciones entre sí y con la entrevista; conservación de negaciones, reglas y alcance. \\
+Claridad & Comprensión de la acción, objeto y referencias del requisito, sin interpretaciones incompatibles. \\
+Verificabilidad & Posibilidad de derivar comprobaciones y resultados observables de las funciones y condiciones documentadas. \\
+\bottomrule
+\end{tabular}
+\par\smallskip{\footnotesize Fuente: Elaboración propia a partir de los registros de evaluación.\par}
+\end{table}
+
+Para cada dimensión se calcularon media, mediana, desviación estándar muestral, mínimo y máximo. Las estadísticas se obtuvieron por separado para la referencia y el sistema. La diferencia pareada se definió como:
+\begin{equation}
+\Delta_{i,m}=s_{i,m}-r_{i,m},
+\end{equation}
+donde $s_{i,m}$ es la puntuación del sistema y $r_{i,m}$ la de referencia para la entrevista $i$ y la métrica $m$. Un valor positivo favorece al sistema en la valoración del juez; un valor negativo favorece a la referencia. También se contabilizaron los casos con puntuación superior, igual o inferior.
+
+El promedio de una dimensión otorga el mismo peso a cada entrevista. No pondera por el número de requisitos ni por la longitud del documento. La desviación estándar describe diferencias entre casos y no variabilidad entre repeticiones. No se realizaron pruebas de significancia estadística ni se interpretaron las conversaciones de un mismo escenario como proyectos independientes.
+
+Una puntuación de 0,6 expresa una valoración conforme a la rúbrica; no equivale a un 60\% de requisitos correctos. Por tanto, tampoco puede transformarse su complemento en una tasa de error del programa. Para estimar precisión, recuperación o proporción de requisitos incorrectos se necesitaría una correspondencia validada entre requisitos esperados y generados, además de criterios de clasificación explícitos.
+
+\section{Resultados de la evaluación automatizada}
+\subsection{Resumen histórico de las 25 entrevistas}
+
+La Tabla~\ref{tab:medias-cap4} presenta el resumen de las 25 entrevistas. Los valores reúnen las siete configuraciones descritas y deben interpretarse como un balance histórico, acompañado de los resultados por grupo. La comparación pareada utiliza siempre los dos documentos del mismo caso.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Medias históricas por dimensión, 25 entrevistas}
+\label{tab:medias-cap4}
+\begin{tabular}{lrrr}
+\toprule
+Métrica & Referencia & Sistema & Diferencia \\
+\midrule
+Completitud & 0,6720 & 0,5520 & -0,1200 \\
+Coherencia & 0,6680 & 0,5040 & -0,1640 \\
+Claridad & 0,6400 & 0,4640 & -0,1760 \\
+Verificabilidad & 0,6840 & 0,5440 & -0,1400 \\
+\bottomrule
+\end{tabular}
+\par\smallskip{\footnotesize Fuente: Elaboración propia a partir de los registros de evaluación.\par}
+\end{table}
+
+El sistema obtuvo medias inferiores a la referencia en las cuatro dimensiones. La diferencia más amplia se observó en claridad y la menor en completitud. Estas cifras describen la valoración del modelo; no acreditan por sí solas la cantidad de errores funcionales ni establecen una relación causal con un componente concreto del prototipo.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\linewidth]{medias_25.png}
+\caption{Puntuaciones medias históricas de los 25 casos. Se incluyen configuraciones diferentes del evaluador.}
+\label{fig:medias-cap4}
+\par\smallskip{\footnotesize Fuente: Elaboración propia a partir de las puntuaciones registradas.\par}
+\end{figure}
+
+\subsection{Resultados de completitud}
+
+En completitud, la media del sistema fue 0,5520 y la de referencia 0,6720, con una diferencia de -0,1200 puntos. El sistema obtuvo una puntuación inferior en 16 casos e igual en 9; no presentó puntuaciones superiores.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Estadísticas descriptivas de completitud, resumen histórico}
+\label{tab:desc-completitud}
+\begin{tabular}{lrr}
+\toprule
+Estadístico & Referencia & Sistema \\
+\midrule
+Media & 0,6720 & 0,5520 \\
+Mediana & 0,7000 & 0,5000 \\
+Desviación estándar muestral & 0,0458 & 0,1194 \\
+Mínimo & 0,6000 & 0,3000 \\
+Máximo & 0,7000 & 0,7000 \\
+\bottomrule
+\end{tabular}
+\par\smallskip{\footnotesize Fuente: Elaboración propia a partir de los registros de evaluación.\par}
+\end{table}
+Las puntuaciones sugieren una cobertura funcional menos favorable en los documentos del sistema. La mayor dispersión indica diferencias entre las entrevistas evaluadas. Para identificar omisiones concretas debe contrastarse cada observación del juez con una petición confirmada y con el documento completo; la ausencia de un campo no basta cuando la entrevista tampoco aporta ese dato.
+
+\subsection{Resultados de coherencia}
+
+En coherencia, la media del sistema fue 0,5040 y la de referencia 0,6680, con una diferencia de -0,1640 puntos. El sistema obtuvo una puntuación inferior en 20 casos e igual en 5; no presentó puntuaciones superiores.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Estadísticas descriptivas de coherencia, resumen histórico}
+\label{tab:desc-coherencia}
+\begin{tabular}{lrr}
+\toprule
+Estadístico & Referencia & Sistema \\
+\midrule
+Media & 0,6680 & 0,5040 \\
+Mediana & 0,7000 & 0,5000 \\
+Desviación estándar muestral & 0,0557 & 0,1172 \\
+Mínimo & 0,5000 & 0,3000 \\
+Máximo & 0,7000 & 0,7000 \\
+\bottomrule
+\end{tabular}
+\par\smallskip{\footnotesize Fuente: Elaboración propia a partir de los registros de evaluación.\par}
+\end{table}
+El resultado orienta la revisión hacia afirmaciones incompatibles y cambios de alcance. No corresponde atribuir automáticamente la diferencia a contradicciones demostradas: algunas justificaciones del evaluador también mencionan campos pendientes, por lo que es necesario verificar si aplican correctamente la dimensión.
+
+\subsection{Resultados de claridad}
+
+En claridad, la media del sistema fue 0,4640 y la de referencia 0,6400, con una diferencia de -0,1760 puntos. El sistema obtuvo una puntuación inferior en 21 casos e igual en 4; no presentó puntuaciones superiores.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Estadísticas descriptivas de claridad, resumen histórico}
+\label{tab:desc-claridad}
+\begin{tabular}{lrr}
+\toprule
+Estadístico & Referencia & Sistema \\
+\midrule
+Media & 0,6400 & 0,4640 \\
+Mediana & 0,6000 & 0,4000 \\
+Desviación estándar muestral & 0,0577 & 0,1150 \\
+Mínimo & 0,5000 & 0,3000 \\
+Máximo & 0,7000 & 0,7000 \\
+\bottomrule
+\end{tabular}
+\par\smallskip{\footnotesize Fuente: Elaboración propia a partir de los registros de evaluación.\par}
+\end{table}
+Esta dimensión presenta la menor media del sistema y la mayor diferencia histórica entre ambos orígenes. Conviene priorizar en la revisión humana los enunciados vagos, las referencias poco explícitas y las agrupaciones de acciones. Una redacción diferente de la referencia no constituye por sí sola un defecto; debe comprobarse que dificulta comprender la funcionalidad.
+
+\subsection{Resultados de verificabilidad}
+
+En verificabilidad, la media del sistema fue 0,5440 y la de referencia 0,6840, con una diferencia de -0,1400 puntos. El sistema obtuvo una puntuación inferior en 17 casos e igual en 8; no presentó puntuaciones superiores.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Estadísticas descriptivas de verificabilidad, resumen histórico}
+\label{tab:desc-verificabilidad}
+\begin{tabular}{lrr}
+\toprule
+Estadístico & Referencia & Sistema \\
+\midrule
+Media & 0,6840 & 0,5440 \\
+Mediana & 0,7000 & 0,5000 \\
+Desviación estándar muestral & 0,0374 & 0,1193 \\
+Mínimo & 0,6000 & 0,3000 \\
+Máximo & 0,7000 & 0,7000 \\
+\bottomrule
+\end{tabular}
+\par\smallskip{\footnotesize Fuente: Elaboración propia a partir de los registros de evaluación.\par}
+\end{table}
+Las notas reflejan limitaciones para derivar comprobaciones a partir de los documentos. La revisión debe separar las funciones que admiten una prueba básica de los aspectos cuyo resultado sigue sin definirse. No se deben exigir límites o reglas que la persona entrevistada nunca proporcionó.
+
+\subsection{Resultados por configuración}
+
+Para evitar que el resumen histórico oculte los cambios del evaluador, se presentan las medias por grupo en la Tabla~\ref{tab:grupos-cap4}. Cada celda expresa referencia/sistema. Los grupos de un solo caso no permiten estimar dispersión muestral; su contenido se mantiene como resultado individual.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Medias por grupo: referencia/sistema}
+\label{tab:grupos-cap4}
+\begin{tabular}{lrllll}
+\toprule
+Grupo & N & Completitud & Coherencia & Claridad & Verificabilidad \\
+\midrule
+G1 & 2 & 0,6000/0,5000 & 0,5500/0,4000 & 0,6000/0,4500 & 0,6000/0,5000 \\
+G2 & 1 & 0,7000/0,4000 & 0,7000/0,4000 & 0,7000/0,4000 & 0,7000/0,4000 \\
+G3 & 2 & 0,6500/0,4500 & 0,7000/0,4500 & 0,6500/0,4000 & 0,7000/0,3500 \\
+G4 & 8 & 0,6875/0,5125 & 0,6750/0,4625 & 0,6625/0,4125 & 0,7000/0,5375 \\
+G5 & 10 & 0,6700/0,6200 & 0,6700/0,5800 & 0,6200/0,5300 & 0,6800/0,6100 \\
+G6 & 1 & 0,7000/0,7000 & 0,7000/0,6000 & 0,7000/0,6000 & 0,7000/0,7000 \\
+G7 & 1 & 0,7000/0,5000 & 0,7000/0,4000 & 0,6000/0,3000 & 0,7000/0,4000 \\
+\bottomrule
+\end{tabular}
+\par\smallskip{\footnotesize Fuente: Elaboración propia a partir de los registros de evaluación.\par}
+\end{table}
+
+G4 y G5 reúnen los mayores números de casos con un mismo identificador de protocolo: ocho y diez, respectivamente. En ambos grupos la media del sistema permanece por debajo de la referencia en las cuatro dimensiones. La dirección observada en el resumen histórico se mantiene, por tanto, en estos dos conjuntos, aunque la magnitud de la diferencia varía.
+
+No se interpreta la diferencia entre G4 y G5 como una mejora provocada por ampliar el contexto. G4 contiene entrevistas de salón y G5 está compuesto mayoritariamente por entrevistas de esquí. El contenido, la extensión y las condiciones de ejecución varían conjuntamente. La agrupación permite describir los datos disponibles, pero no aislar el efecto de cada factor.
+
+\subsection{Advertencias y tiempos de evaluación}
+
+Se registraron advertencias en 19 de las 200 valoraciones. Doce corresponden a un aviso general que recuerda los límites de la revisión automatizada. Las siete restantes presentan incidencias: cuatro conservan la puntuación inicial porque falló la etapa de revisión de RF-1.4, dos señalan una omisión o limitación sin referencia a la entrevista y una identifica una contradicción sin dos afirmaciones localizables. Las siete notas se mantuvieron con su advertencia.
+
+Estas incidencias describen problemas de soporte o de procesamiento de la valoración. No son siete errores confirmados de los requisitos generados ni una tasa de fallo del prototipo. Asimismo, la ausencia de alertas automáticas no garantiza que una justificación interprete correctamente el contenido.
+
+La suma de los tiempos registrados para las ocho valoraciones de cada caso osciló entre 18,59 y 118,30 minutos, con una media de 39,75 y una mediana de 25,16 minutos. Esta duración corresponde al evaluador y no al tiempo de generación de requisitos del prototipo. Tampoco incluye una medición del trabajo manual necesario para preparar los documentos. La heterogeneidad de protocolos impide atribuir toda la variación a la extensión de las entrevistas o a una optimización concreta.
+
+\section{Discusión y limitaciones}
+
+Los resultados automatizados sitúan a los documentos del sistema por debajo de las referencias derivadas en las cuatro dimensiones analizadas. La claridad constituye la prioridad de revisión en el resumen histórico. Sin embargo, la evaluación también identifica empates y diferencias entre casos, por lo que la media no describe por igual todas las entrevistas.
+
+La interpretación requiere considerar cuatro límites. Primero, las referencias se prepararon con asistencia de IA y no se dispone de una validación humana independiente que permita tratarlas como un patrón definitivo. Segundo, el juez es un modelo de lenguaje y puede aplicar incorrectamente la rúbrica aun cuando produzca una puntuación válida. Tercero, las ejecuciones incluyen cambios de protocolo y contexto. Cuarto, las 25 conversaciones pertenecen a dos escenarios, por lo que su número no equivale a una muestra de 25 proyectos de dominios diferentes.
+
+La escala observada se concentra en valores de 0,3 a 0,7. Esta concentración y la única repetición por documento limitan el análisis de sensibilidad y estabilidad del juez. No se puede deducir de estos datos el grado de acuerdo con expertos ni la variabilidad que produciría repetir la evaluación bajo iguales condiciones.
+
+El componente automatizado permite localizar casos y argumentos para una revisión dirigida, conservar una base trazable y describir diferencias entre documentos. Para establecer qué errores pertenecen al sistema y cuáles a la valoración se requiere contrastar los hallazgos con los pasajes de la entrevista. Esa comprobación será especialmente relevante para las omisiones alegadas, los cambios de negación y la confusión entre campos pendientes y contradicciones.
+
+\section{Articulación con el juicio de expertos}
+
+El juicio de expertos previsto en la investigación constituye una etapa complementaria. Al cierre de este análisis no se incorporan puntuaciones humanas ni se presentan acuerdos entre expertos y DeepEval. El instrumento deberá adaptarse a requisitos funcionales y conservar las cuatro dimensiones utilizadas: completitud, coherencia, claridad y verificabilidad.
+
+Se propone entregar a cada experto la entrevista fuente y los dos documentos del caso, identificados de forma neutral, junto con una matriz de puntuación, evidencia y justificación. Las notas de DeepEval no deberían formar parte del material inicial de revisión, para reducir su influencia sobre el juicio. El perfil de los participantes deberá acreditar experiencia pertinente en ingeniería de requisitos, análisis o pruebas de software.
+
+La selección de los casos y el número de expertos deben fijarse antes de recibir sus respuestas. La matriz permitirá registrar qué contenido respalda cada valoración y distinguir defectos del documento de insuficiencias de la entrevista. Una vez recibidos los instrumentos, se podrá añadir una sección de resultados humanos y comparar las valoraciones sobre los mismos casos, sin extrapolar la revisión de un subconjunto a las 25 entrevistas.

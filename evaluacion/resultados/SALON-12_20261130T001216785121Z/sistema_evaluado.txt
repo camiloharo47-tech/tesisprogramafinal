@@ -1,0 +1,92 @@
+Resumen de las funciones identificadas, sin añadir funciones nuevas:
+•	RF-001: El sistema deberá realizar un seguimiento de las citas.
+•	RF-002: El sistema deberá almacenar comprobantes de ingresos, gastos, salarios y otros registros contables.
+•	RF-003: El sistema deberá indicarme que cantidad de suministros queda disponible
+•	RF-004: El sistema deberá permitir a los clientes realizar reservas en línea.
+•	RF-005: El sistema deberá permitir a los clientes gestionar sus reservas internamente.
+•	RF-006: El sistema deberá integrarse con algún software de contabilidad existente o sería suficiente una solución independiente.
+•	RF-007: El sistema deberá cualquier otro requisito específico que puedas tener.
+•	RF-008: El sistema deberá estar disponible en línea para los clientes.
+•	RF-009: El sistema deberá tener suficientes empleados disponibles durante los horarios de mayor demanda.
+•	RF-010: El sistema deberá permitir que los empleados a tiempo parcial únicamente trabajen la cantidad de horas para las que fueron contratados.
+•	RF-011: El sistema deberá ofrecer agua a los clientes
+•	RF-012: El sistema deberá ofrecer café a los clientes
+•	RF-013: El sistema deberá mostrar el artículo, el tipo, la marca, la antigüedad y la cantidad del inventario.
+•	RF-014: El sistema deberá enviar notificaciones o recordatorios al personal sobre sus próximos turnos.
+•	RF-015: El sistema deberá generar facturas y comprobantes para los servicios prestados a los clientes.
+•	RF-016: El sistema deberá mantener registros de las transacciones.
+•	RF-017: Necesitas algún informe financiero específico para fines tributarios o para el análisis del negocio.
+•	RF-018: El sistema deberá realizar pedidos automáticamente cuando las existencias sean bajas.
+•	RF-019: El sistema deberá conectarse con las plataformas de pedidos de los proveedores específicos que se utilizan habitualmente.
+•	RF-020: El sistema deberá permitir a los clientes reservar citas con un mes de anticipación.
+•	RF-021: Podrán reservar diferentes servicios durante el mismo día, pero no podrán reservar el mismo servicio dos veces en un día.
+•	RF-022: El sistema deberá ofrecer citas alternativas con el empleado correspondiente.
+•	RF-023: No es necesario que yo aprobé estos intercambios, pero me gustaría recibir notificaciones sobre los cambios.
+•	RF-024: Mostrar comprobantes a los clientes
+•	RF-025: El sistema deberá preparar la información para que el contador pueda elaborar rápidamente las declaraciones de impuestos.
+•	RF-026: Sin embargo, el sistema no necesita generar directamente dichas declaraciones.
+•	RF-027: El sistema deberá notificar al usuario cuando se reciben pedidos de suministro.
+•	RF-028: El sistema deberá realizar personalmente los pedidos de suministro.
+•	RF-029: No necesito que el sistema se conecte con las plataformas de los proveedores, ya que puedo gestionar eso personalmente.
+•	RF-030: El sistema deberá enviar un correo electrónico mensual con los informes.
+•	RF-031: El sistema deberá enviar notificaciones de existencias bajas de suministros a los usuarios a través de correo electrónico.
+•	RF-032: El sistema deberá recibir notificaciones de existencias bajas de suministros a través de correo electrónico.
+•	RF-033: El sistema deberá gestionar la reserva de asientos en línea.
+•	RF-034: El sistema deberá mostrar diferentes tipos de servicios, como cortes de cabello, manicura y tratamientos faciales junto con sus respectivas duraciones.
+•	RF-035: El sistema deberá permitir que los clientes realicen reservas con hasta un mes de anticipación
+•	RF-036: El sistema deberá impedir que los clientes reserven el mismo servicio dos veces durante un mismo día
+•	RF-037: El sistema deberá permitir que los clientes reserven diferentes servicios durante el mismo día.
+•	RF-038: El sistema deberá enviar a los empleados sus horarios semanales
+•	RF-039: El sistema deberá enviar actualizaciones y recordatorios sobre las próximas citas
+•	RF-040: El sistema deberá permitir que los empleados soliciten intercambios de turnos mediante el sistema
+•	RF-041: El sistema deberá garantizar que los intercambios que requieran la aprobación de los clientes se gestionen adecuadamente
+•	RF-042: El sistema deberá proporcionar notificaciones sobre los cambios de intercambio de turnos
+•	RF-043: El sistema deberá proporcionar comprobantes a los clientes.
+•	RF-044: El sistema deberá mantener registros para uso interno como la facturación, la gestión de salarios y el seguimiento de gastos.
+•	RF-045: Preparar informes que faciliten la elaboración rápida de las declaraciones de impuestos por parte de tu contador.
+•	RF-046: El sistema deberá notificarte cuando las existencias sean bajas sin realizar pedidos automáticamente.
+•	RF-047: El sistema deberá realizar un seguimiento detallado de los suministros según el artículo, el tipo, la marca, la antigüedad y la cantidad.
+•	RF-048: El sistema deberá enviar mensualmente correos electrónicos con informes sobre el consumo de inventario, las ventas, los horarios de mayor demanda y la frecuencia de las visitas de los clientes.
+•	RF-049: El sistema deberá permitir consultar los informes en formato Excel.
+•	RF-050: El sistema deberá permitir consultar los informes en formato PDF.
+•	RF-051: El sistema deberá manipular datos detallados, mientras que PDF permitirá presentar la información de manera visual.
+•	RF-052: El sistema deberá enviar notificaciones por correo electrónico sobre existencias bajas de suministros
+•	RF-053: El sistema deberá enviar notificaciones por correo electrónico sobre cambios en los horarios del personal
+•	RF-054: El sistema deberá funcionar la interfaz tanto para el personal como para los clientes.
+•	RF-055: El sistema deberá ser muy fácil de comprender y muy intuitivo.
+•	RF-056: Los colores no deberían ser demasiado brillantes, sino más bien relajantes.
+•	RF-057: El sistema deberá permitir la reserva de una cita en menos de cinco pasos.
+•	RF-058: El sistema deberá permitir que el contador acceda a los registros financieros del usuario
+•	RF-059: El sistema deberá permitir que el usuario acceda a la información del personal del usuario
+•	RF-060: El sistema deberá permitir gestionar la reserva de un servicio
+•	RF-061: El sistema deberá mostrar diferentes tipos de servicios, como cortes de cabello, manicura y tratamientos faciales, junto a sus respectivas duraciones.
+•	RF-062: El sistema deberá impedir que reserven el mismo servicio dos veces durante un mismo día.
+•	RF-063: El sistema deberá permitir la reserva de pasajes en menos de cinco pasos.
+•	RF-064: El sistema deberá enviar a los empleados sus horarios semanales y las actualizaciones correspondientes.
+•	RF-065: El sistema deberá enviar recordatorios sobre las próximas citas.
+•	RF-066: El sistema deberá garantizar que los intercambios de turnos que requieren la aprobación de los clientes se gestionen adecuadamente
+•	RF-067: El sistema deberá mantener registros para uso interno, como la facturación, la gestión de salarios y el seguimiento de gastos.
+•	RF-068: El sistema deberá restringir el acceso a los registros financieros y a la información del personal únicamente a ti y a tu contador.
+•	RF-069: El sistema deberá notificarte cuando las existencias sean bajas
+•	RF-070: consultar
+•	RF-071: El sistema deberá manipular los datos detallados mientras que MPDF permitirá presentar la información de manera visual.
+•	RF-072: El sistema deberá gestionar los diferentes tipos de servicios y sus duraciones.
+•	RF-073: El sistema deberá permitir realizar reservas con hasta un mes de anticipación
+•	RF-074: El sistema deberá impedir que se reserve el mismo servicio dos veces durante un mismo día
+•	RF-075: El sistema deberá permitir reservar diferentes servicios durante el mismo día.
+•	RF-076: El sistema deberá ser sencilla, intuitiva
+•	RF-077: El sistema deberá utilizar colores relajantes.
+•	RF-078: El sistema deberá permitir que el proceso de reserva se complete en menos de cinco pasos.
+•	RF-079: El sistema deberá enviar los horarios semanales del personal.
+•	RF-080: El sistema deberá enviar recordatorios sobre las citas.
+•	RF-081: Facilitar los intercambios de turnos con la aprobación de los clientes cuando sea necesario
+•	RF-082: El sistema deberá mantener registros internos de facturación.
+•	RF-083: El sistema deberá gestionar salarios.
+•	RF-084: El sistema deberá seguir un seguimiento de gastos.
+•	RF-085: Deberá facilitar la preparación de las declaraciones de impuestos
+•	RF-086: El sistema deberá restringir el acceso a los registros financieros, únicamente a ti y a tu contador.
+•	RF-087: El sistema deberá enviar notificaciones cuando las existencias sean bajas.
+•	RF-088: Realizar un seguimiento detallado de los artículos según su tipo, marca, antigüedad y cantidad.
+•	RF-089: El sistema deberá enviar mensualmente informes detallados y visuales mediante correo electrónico.
+•	RF-090: El sistema deberá tener un formato de archivo Excel y MPDF para los informes.
+•	RF-091: gestionar eficientemente los procesos de tu salón de belleza, si necesitas realizar ajustes adicionales o incorporar nuevas funcionalidades en el futuro, no dudes en ponerte en contacto.

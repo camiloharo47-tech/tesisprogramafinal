@@ -1,0 +1,81 @@
+Resumen de las funciones identificadas, sin añadir funciones nuevas:
+•	RF-001: El sistema deberá consultar el pronóstico del tiempo de las estaciones.
+•	RF-002: El sistema deberá conectar el sitio web con una base de datos centralizada que realice un seguimiento de las reservas, las contrataciones y el inventario.
+•	RF-003: Conectar las redes sociales con el sitio web para realizar publicidad
+•	RF-004: El sistema deberá facilitar la generación de informes.
+•	RF-005: Almacenar las reservas de alojamiento
+•	RF-006: Almacenar las reservas de clases
+•	RF-007: Almacenar las contrataciones
+•	RF-008: Almacenar el inventario de cada estación
+•	RF-009: Obtener los datos principalmente del sitio web
+•	RF-010: El sistema deberá permitir que los empleados modifiquen los datos de alguna manera.
+•	RF-011: Por ejemplo, las reservas de alojamiento, las reservas de clases y otros registros también deberían poder ser modificados por los empleados en caso de que un cliente llame por teléfono y no realice la reserva mediante el sitio web.
+•	RF-012: El sistema deberá poder modificar los datos en caso de que existan datos dañados o se incorporen nuevos artículos al inventario.
+•	RF-013: El sistema deberá corregir datos dañados
+•	RF-014: El sistema deberá actualizar los niveles de inventario cuando se incorporen nuevos artículos o se produzcan cambios dentro de las estaciones.
+•	RF-015: El sistema deberá ajustar las reservas de alojamiento
+•	RF-016: El sistema deberá ajustar las reservas de clases
+•	RF-017: El sistema deberá corregir datos dañados.
+•	RF-018: El sistema deberá actualizar los niveles de inventario.
+•	RF-019: El sistema deberá permitir a los usuarios seleccionar instructores específicos
+•	RF-020: El sistema deberá permitir a los usuarios seleccionar tipos de clases
+•	RF-021: El sistema deberá permitir a los usuarios seleccionar fechas
+•	RF-022: El sistema deberá permitir a los usuarios seleccionar horarios
+•	RF-023: El sistema deberá tener un estilo similar al sistema de reservas de hoteles.
+•	RF-024: El sistema deberá permitir a los usuarios seleccionar al instructor
+•	RF-025: El sistema deberá permitir a los usuarios seleccionar el tamaño del grupo
+•	RF-026: El sistema deberá reservar equipos si los necesitan.
+•	RF-027: Incluyendo los perfiles de los instructores
+•	RF-028: Opciones de tamaño del grupo
+•	RF-029: Precios
+•	RF-030: Opción de reserva de equipos para los usuarios que necesiten alquilarlos
+•	RF-031: Gestión de cuentas de usuario para administrar las reservas y la información personal
+•	RF-032: Informes y análisis de inventario para facilitar la toma de decisiones
+•	RF-033: Interfaz que permita a los empleados actualizar los niveles de inventario
+•	RF-034: El sistema deberá registrar las actividades de mantenimiento.
+•	RF-035: El sistema deberá permitir configurar los informes de manera flexible basándose en los datos almacenados en la base de datos.
+•	RF-036: Los informes deberán presentarse mediante paneles de control que puedan exportarse archivos PDF.
+•	RF-037: Crear informes personalizados basados en cualquier dato almacenado en la base de datos centralizada
+•	RF-038: Debería transmitir una sensación invernal pero no tengo expectativas específicas.
+•	RF-039: El sistema deberá ofrecer una experiencia de usuario de última generación
+•	RF-040: conectar con las redes sociales para realizar publicidad
+•	RF-041: botones para compartir contenido en redes sociales desde el sitio web
+•	RF-042: El sistema deberá ser una herramienta de contratación de personal similar a las que utilizan otras empresas.
+•	RF-043: publicar ofertas de empleo
+•	RF-044: El sistema deberá gestionar fácilmente ofertas de empleo para diferentes puestos de trabajo en las estaciones de esquí, presentación de solicitudes, para permitir que los candidatos envíen sus curriculums, cartas de presentación y otros documentos relevantes.
+•	RF-045: El sistema deberá filtrar a los candidatos según criterios como la experiencia, las habilidades y las cualificaciones, programación y gestión de entrevistas, herramientas de comunicación con los candidatos mediante la plataforma, seguimiento del estado de cada solicitud, por ejemplo, recibida, entrevisión, entrevistado o contratado, y notificaciones y alertas automatizadas para los candidatos y los responsables de contratación sobre el estado de las solicitudes y los horarios de las entrevistas.
+•	RF-046: El sistema deberá detectar en qué estación se encuentra el usuario
+•	RF-047: El sistema deberá mostrar la información correspondiente.
+•	RF-048: El sistema deberá almacenar las reservas de alojamiento
+•	RF-049: El sistema deberá almacenar las reservas de clases
+•	RF-050: El sistema deberá almacenar las contrataciones de personal
+•	RF-051: El sistema deberá almacenar el inventario
+•	RF-052: El sistema deberá ser similar a Booking.com
+•	RF-053: El sistema deberá tener funcionalidades de búsqueda
+•	RF-054: El sistema deberá tener funcionalidades de gestión de cuentas de usuario
+•	RF-055: El sistema deberá tener funcionalidades de confirmación de reservas
+•	RF-056: El sistema deberá tener funcionalidades de procesamiento de pagos
+•	RF-057: El sistema deberá tener funcionalidades de opiniones de los usuarios
+•	RF-058: El sistema deberá permitir la reserva de clases de esquí en línea de manera similar a las reservas de hoteles
+•	RF-059: El sistema deberá ofrecer opciones para seleccionar instructores
+•	RF-060: El sistema deberá elegir el tamaño del grupo.
+•	RF-061: El sistema deberá reservar equipos.
+•	RF-062: El sistema deberá realizar un seguimiento de todo el inventario
+•	RF-063: El sistema deberá permitir la ampliación de las categorías.
+•	RF-064: El sistema deberá proporcionar alertas e informes.
+•	RF-065: integrarse con la base de datos centralizada
+•	RF-066: El sistema deberá permitir que los empleados actualicen la información.
+•	RF-067: El sistema deberá proporcionar paneles de control flexibles e interactivos que puedan exportarse como archivos PDF.
+•	RF-068: El sistema deberá contar con un diseño de temática invernal
+•	RF-069: El sistema deberá tener una interfaz de usuario de última generación
+•	RF-070: El sistema deberá tener un alto rendimiento
+•	RF-071: El sistema deberá ser completamente adaptable a dispositivos móviles
+•	RF-072: La conexión con las redes sociales para realizar publicidad deberá integrarse con plataformas publicitarias de redes sociales
+•	RF-073: El sistema deberá mostrar las publicaciones de las redes sociales en el sitio web.
+•	RF-074: El sistema deberá recibir solicitudes.
+•	RF-075: El sistema deberá seleccionar candidatos.
+•	RF-076: El sistema deberá programar entrevistas.
+•	RF-077: El sistema deberá gestionar la comunicación.
+•	RF-078: El sistema deberá realizar un seguimiento de las solicitudes.
+•	RF-079: El sistema deberá enviar notificaciones.
+•	RF-080: Proporcionar información en tiempo real basada en la ubicación del usuario, mediante la integración con servicios meteorológicos confiables.

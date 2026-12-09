@@ -1,0 +1,80 @@
+REFERENCIA POR ENTREVISTA 
+
+Extraída de salon/requisitos_funcionales.txt, sin modificar sus enunciados,
+clasificaciones ni citas. Esta referencia fue preparada con ayuda de IA;
+no constituye todavía un documento elaborado o validado manualmente.
+
+RESPALDADO: incluir el alcance confirmado tras revisar la evidencia.
+PARCIAL: considerar solo el enunciado limitado a lo expresado.
+NO IDENTIFICADO: se conserva para trazabilidad; NO es un RF esperado.
+ADICIONALES: revisar y considerar las funciones respaldadas por el diálogo.
+Las citas se mantienen en su idioma original. No se han traducido aquí.
+Las rutas JSON y Excel parten de la carpeta entrevistas del proyecto.
+
+========================================================================
+SALON-10
+========================================================================
+Entrevista limpia: entrevistas/SALON-10.txt
+JSON de origen: interviews_json/77b8b3ae-8c49-4ef3-9cc7-81965d1ab986.json
+Excel correspondiente: interviews_categorized_rq3/77b8b3ae-8c49-4ef3-9cc7-81965d1ab986.xlsx
+Fuente de las citas: messages[position].message_text del JSON.
+El Excel clasifica preguntas; no se utilizó como catálogo de RF.
+
+Observaciones de la entrevista:
+  - Conversación en alemán; se conservan los caracteres del archivo original. La redacción española es una interpretación para revisión.
+
+SALON-10-R1 | Salon-R1 | PARCIAL
+  El sistema deberá digitalizar la asignación de citas.
+    Evidencia M009 (Participante):
+      Con este proyecto quiero digitalizar los procesos que hasta ahora se realizan de manera manual y analógica, como la asignación de turnos, la programación de citas y la contabilidad. Es importante que esta digitalización permita realizar los procesos de manera más eficiente.#
+    Alcance / observación: No se establece reserva directa por los clientes.
+
+SALON-10-R2 | Salon-R2 | RESPALDADO
+  El sistema deberá disponer de una agenda digital para registrar las citas y la demanda de los clientes.
+    Evidencia M015 (Participante):
+      Sí, exactamente. Mediante el sistema digital de reservas, quiero conocer cuáles son los horarios de mayor actividad y qué servicios tienen mayor demanda en determinados momentos. Basándome en estos datos, podré asignar los turnos del personal con mayor facilidad.
+
+SALON-10-R3 | Salon-R3 | PARCIAL
+  El sistema deberá facilitar la comunicación digital con el asesor fiscal.
+    Evidencia M013 (Participante):
+      Por un lado, quiero digitalizar la contabilidad. Con ello, deseo ahorrar tiempo y tener la posibilidad de comunicarme digitalmente con mi asesor fiscal. En cuanto a la asignación de turnos, espero que el nuevo software permita distribuir los horarios de trabajo de manera más eficiente y adaptarlos mejor a las necesidades de los clientes.
+    Alcance / observación: No se precisa envío de registros por correo electrónico.
+
+SALON-10-R4 | Salon-R4 | RESPALDADO
+  El sistema de reservas deberá recopilar datos para el análisis del negocio y presentarlos en informes.
+    Evidencia M015 (Participante):
+      Sí, exactamente. Mediante el sistema digital de reservas, quiero conocer cuáles son los horarios de mayor actividad y qué servicios tienen mayor demanda en determinados momentos. Basándome en estos datos, podré asignar los turnos del personal con mayor facilidad.
+    Evidencia M017 (Participante):
+      Me gustaría que el sistema genere directamente los informes.
+    Evidencia M023 (Participante):
+      Creo que los diagramas y gráficos son la mejor opción. ¿Existe alguna otra información importante que necesites de mi parte?
+
+SALON-10-R5 | Salon-R5 | NO IDENTIFICADO
+  No se incluye como requisito esperado de esta entrevista.
+
+SALON-10-R6 | Salon-R6 | RESPALDADO
+  El sistema deberá gestionar los horarios y turnos del personal mediante una función integrada en la agenda digital.
+    Evidencia M009 (Participante):
+      Con este proyecto quiero digitalizar los procesos que hasta ahora se realizan de manera manual y analógica, como la asignación de turnos, la programación de citas y la contabilidad. Es importante que esta digitalización permita realizar los procesos de manera más eficiente.#
+    Evidencia M013 (Participante):
+      Por un lado, quiero digitalizar la contabilidad. Con ello, deseo ahorrar tiempo y tener la posibilidad de comunicarme digitalmente con mi asesor fiscal. En cuanto a la asignación de turnos, espero que el nuevo software permita distribuir los horarios de trabajo de manera más eficiente y adaptarlos mejor a las necesidades de los clientes.
+    Evidencia M015 (Participante):
+      Sí, exactamente. Mediante el sistema digital de reservas, quiero conocer cuáles son los horarios de mayor actividad y qué servicios tienen mayor demanda en determinados momentos. Basándome en estos datos, podré asignar los turnos del personal con mayor facilidad.
+
+SALON-10-R7 | Salon-R7 | PARCIAL
+  El sistema deberá digitalizar la contabilidad.
+    Evidencia M009 (Participante):
+      Con este proyecto quiero digitalizar los procesos que hasta ahora se realizan de manera manual y analógica, como la asignación de turnos, la programación de citas y la contabilidad. Es importante que esta digitalización permita realizar los procesos de manera más eficiente.#
+    Evidencia M013 (Participante):
+      Por un lado, quiero digitalizar la contabilidad. Con ello, deseo ahorrar tiempo y tener la posibilidad de comunicarme digitalmente con mi asesor fiscal. En cuanto a la asignación de turnos, espero que el nuevo software permita distribuir los horarios de trabajo de manera más eficiente y adaptarlos mejor a las necesidades de los clientes.
+    Alcance / observación: No se detallan todos los conceptos contables del catálogo.
+
+SALON-10-R8 | Salon-R8 | NO IDENTIFICADO
+  No se incluye como requisito esperado de esta entrevista.
+
+FUNCIONES ADICIONALES CON EVIDENCIA
+
+SALON-10-A01 | Adicional al catálogo
+  Presentar mediante diagramas y gráficos la información sobre horarios y demanda.
+    Evidencia M023 (Participante):
+      Creo que los diagramas y gráficos son la mejor opción. ¿Existe alguna otra información importante que necesites de mi parte?

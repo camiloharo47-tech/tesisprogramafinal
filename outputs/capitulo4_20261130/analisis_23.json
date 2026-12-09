@@ -1,0 +1,118 @@
+{
+  "Completitud": {
+    "referencia": {
+      "media": 0.6782608695652174,
+      "mediana": 0.7,
+      "de": 0.042174116783664985,
+      "min": 0.6,
+      "max": 0.7
+    },
+    "sistema": {
+      "media": 0.5565217391304348,
+      "mediana": 0.5,
+      "de": 0.12367878835009272,
+      "min": 0.3,
+      "max": 0.7
+    },
+    "delta": -0.12173913043478259,
+    "igual": 9,
+    "inferior": 14,
+    "superior": 0
+  },
+  "Coherencia": {
+    "referencia": {
+      "media": 0.6782608695652174,
+      "mediana": 0.7,
+      "de": 0.042174116783664985,
+      "min": 0.6,
+      "max": 0.7
+    },
+    "sistema": {
+      "media": 0.5130434782608696,
+      "mediana": 0.5,
+      "de": 0.11403487435504085,
+      "min": 0.4,
+      "max": 0.7
+    },
+    "delta": -0.1652173913043478,
+    "igual": 4,
+    "inferior": 19,
+    "superior": 0
+  },
+  "Claridad": {
+    "referencia": {
+      "media": 0.6434782608695652,
+      "mediana": 0.6,
+      "de": 0.05897678246195884,
+      "min": 0.5,
+      "max": 0.7
+    },
+    "sistema": {
+      "media": 0.4652173913043478,
+      "mediana": 0.4,
+      "de": 0.11912062508297251,
+      "min": 0.3,
+      "max": 0.7
+    },
+    "delta": -0.17826086956521736,
+    "igual": 4,
+    "inferior": 19,
+    "superior": 0
+  },
+  "Verificabilidad": {
+    "referencia": {
+      "media": 0.691304347826087,
+      "mediana": 0.7,
+      "de": 0.02881040655200303,
+      "min": 0.6,
+      "max": 0.7
+    },
+    "sistema": {
+      "media": 0.5478260869565217,
+      "mediana": 0.5,
+      "de": 0.12383847697483458,
+      "min": 0.3,
+      "max": 0.7
+    },
+    "delta": -0.1434782608695652,
+    "igual": 8,
+    "inferior": 15,
+    "superior": 0
+  },
+  "tiempos": {
+    "media": 33.92159492753623,
+    "mediana": 25.11961666666667,
+    "min": 18.591916666666666,
+    "max": 101.37728333333332
+  },
+  "advertencias": {
+    "Omisión o limitación sin referencia a la entrevista.": 2,
+    "Contradicción sin dos afirmaciones localizables.": 1
+  },
+  "filas_advertidas": 3,
+  "casos": [
+    "SALON-03",
+    "SALON-04",
+    "SALON-05",
+    "SALON-06",
+    "SALON-07",
+    "SALON-08",
+    "SALON-09",
+    "SALON-10",
+    "SALON-11",
+    "SALON-12",
+    "SALON-13",
+    "SALON-14",
+    "SALON-15",
+    "ESQUI-01",
+    "ESQUI-02",
+    "ESQUI-03",
+    "ESQUI-04",
+    "ESQUI-05",
+    "ESQUI-06",
+    "ESQUI-07",
+    "ESQUI-08",
+    "ESQUI-12",
+    "ESQUI-15"
+  ]
+}

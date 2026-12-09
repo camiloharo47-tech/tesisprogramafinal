@@ -1,0 +1,65 @@
+[
+  {
+    "caso": "ESQUI-05",
+    "archivo": "Casos\\ESQUI-05\\01_Entrevista.txt",
+    "rol_interno": "entrevista",
+    "sha256": "b0283ed7efbbd3b9b2880bd0d3d78744f3bf02e2079953aa234f3fd2f446485c",
+    "origen": "C:\\Users\\sebastian\\Desktop\\tesis_srs\\evaluacion\\resultados\\ESQUI-05_20261130T092336374541Z\\entrevista_evaluado.txt"
+  },
+  {
+    "caso": "ESQUI-05",
+    "archivo": "Casos\\ESQUI-05\\02_Documento_A.txt",
+    "rol_interno": "sistema",
+    "sha256": "48774582219b0549a5663282740a3365bd1ea86d73d6196ecbdc6526e8a9acf5",
+    "origen": "C:\\Users\\sebastian\\Desktop\\tesis_srs\\evaluacion\\resultados\\ESQUI-05_20261130T092336374541Z\\sistema_evaluado.txt"
+  },
+  {
+    "caso": "ESQUI-05",
+    "archivo": "Casos\\ESQUI-05\\03_Documento_B.txt",
+    "rol_interno": "manual",
+    "sha256": "ac762f6c03b13503da8583187d615ccc39205f8e9344003b02536f11bc8834ff",
+    "origen": "C:\\Users\\sebastian\\Desktop\\tesis_srs\\evaluacion\\resultados\\ESQUI-05_20261130T092336374541Z\\manual_evaluado.txt"
+  },
+  {
+    "caso": "SALON-13",
+    "archivo": "Casos\\SALON-13\\01_Entrevista.txt",
+    "rol_interno": "entrevista",
+    "sha256": "77f4500a03668f3235c37893622cb293f60d9eaf85f1f1553cc635f7e6a4fa15",
+    "origen": "C:\\Users\\sebastian\\Desktop\\tesis_srs\\evaluacion\\resultados\\SALON-13_20261130T013114910098Z\\entrevista_evaluado.txt"
+  },
+  {
+    "caso": "SALON-13",
+    "archivo": "Casos\\SALON-13\\02_Documento_A.txt",
+    "rol_interno": "manual",
+    "sha256": "f688f4cd0a531d2d7692119b2fd1214ce85a118e4f41aa4b190972b347a9364e",
+    "origen": "C:\\Users\\sebastian\\Desktop\\tesis_srs\\evaluacion\\resultados\\SALON-13_20261130T013114910098Z\\manual_evaluado.txt"
+  },
+  {
+    "caso": "SALON-13",
+    "archivo": "Casos\\SALON-13\\03_Documento_B.txt",
+    "rol_interno": "sistema",
+    "sha256": "df9883722204f2196ea0d6710f64aeee23f7d6d90278676339c1c17935d69aaa",
+    "origen": "C:\\Users\\sebastian\\Desktop\\tesis_srs\\evaluacion\\resultados\\SALON-13_20261130T013114910098Z\\sistema_evaluado.txt"
+  },
+  {
+    "caso": "SALON-11",
+    "archivo": "Casos\\SALON-11\\01_Entrevista.txt",
+    "rol_interno": "entrevista",
+    "sha256": "c7afd724586e5b2c88668eb920cac832eb7b7070c6729db12a6b4399304606d9",
+    "origen": "C:\\Users\\sebastian\\Desktop\\tesis_srs\\evaluacion\\resultados\\SALON-11_20261129T214458287054Z\\entrevista_evaluado.txt"
+  },
+  {
+    "caso": "SALON-11",
+    "archivo": "Casos\\SALON-11\\02_Documento_A.txt",
+    "rol_interno": "sistema",
+    "sha256": "33356199dc45bfa94d2f89204de951b19f0c47e5ee33bdcc7bb69294fc5fd9d3",
+    "origen": "C:\\Users\\sebastian\\Desktop\\tesis_srs\\evaluacion\\resultados\\SALON-11_20261129T214458287054Z\\sistema_evaluado.txt"
+  },
+  {
+    "caso": "SALON-11",
+    "archivo": "Casos\\SALON-11\\03_Documento_B.txt",
+    "rol_interno": "manual",
+    "sha256": "583b096dc2532e7fe6ba7be692657b717fbe337a8424b3a49309ae58f1c773e4",
+    "origen": "C:\\Users\\sebastian\\Desktop\\tesis_srs\\evaluacion\\resultados\\SALON-11_20261129T214458287054Z\\manual_evaluado.txt"
+  }
+]

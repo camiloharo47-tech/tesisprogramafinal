@@ -1,0 +1,81 @@
+REFERENCIA POR ENTREVISTA
+
+Extraída de salon/requisitos_funcionales.txt, sin modificar sus enunciados,
+clasificaciones ni citas. Esta referencia fue preparada con ayuda de IA;
+no constituye todavía un documento elaborado o validado manualmente.
+
+RESPALDADO: incluir el alcance confirmado tras revisar la evidencia.
+PARCIAL: considerar solo el enunciado limitado a lo expresado.
+NO IDENTIFICADO: se conserva para trazabilidad; NO es un RF esperado.
+ADICIONALES: revisar y considerar las funciones respaldadas por el diálogo.
+Las citas se mantienen en su idioma original. No se han traducido aquí.
+Las rutas JSON y Excel parten de la carpeta entrevistas del proyecto.
+
+========================================================================
+SALON-11
+========================================================================
+Entrevista limpia: entrevistas/SALON-11.txt
+JSON de origen: interviews_json/959a0116-b74b-40bb-93a5-2e302ebe719b.json
+Excel correspondiente: interviews_categorized_rq3/959a0116-b74b-40bb-93a5-2e302ebe719b.xlsx
+Fuente de las citas: messages[position].message_text del JSON.
+El Excel clasifica preguntas; no se utilizó como catálogo de RF.
+
+SALON-11-R1 | Salon-R1 | RESPALDADO
+  El sistema deberá permitir a los clientes reservar citas.
+    Evidencia M005 (Participante):
+      Actualmente, utilizamos una agenda de reservas para gestionar las citas. Los clientes acuden personalmente al salón o llaman por teléfono para programar sus citas, y registramos sus datos de manera manual. Este proceso dificulta el seguimiento de la disponibilidad y puede provocar reservas duplicadas. Con el nuevo sistema, imagino una plataforma de reservas en línea donde los clientes puedan programar citas fácilmente. Esto nos permitiría consultar la disponibilidad en tiempo real, reducir los errores y ayudarnos a asignar al personal de manera más eficiente según la demanda prevista de los clientes.
+    Evidencia M007 (Participante):
+      Tengo en mente varias funcionalidades importantes para la plataforma de reservas en línea que ayudarían a mejorar nuestras operaciones. En primer lugar, me gustaría contar con confirmaciones automáticas de las reservas mediante correo electrónico o mensajes de texto para mantener informados a los clientes. Además, enviar recordatorios de citas un día antes ayudaría a reducir las inasistencias. Es importante que los clientes puedan consultar la disponibilidad en tiempo real de cada peluquero, así como contar con opciones sencillas para cancelar o reprogramar sus citas en línea. Finalmente, integrar la plataforma con FAST ACCOUNTS agilizaría nuestros procesos contables mediante la actualización automática de los registros después de cada cita. Estas funcionalidades mejorarán significativamente la experiencia de los clientes y nuestra eficiencia operativa.
+
+SALON-11-R2 | Salon-R2 | RESPALDADO
+  El sistema deberá disponer de una agenda digital para registrar las citas y la demanda de los clientes.
+    Evidencia M005 (Participante):
+      Actualmente, utilizamos una agenda de reservas para gestionar las citas. Los clientes acuden personalmente al salón o llaman por teléfono para programar sus citas, y registramos sus datos de manera manual. Este proceso dificulta el seguimiento de la disponibilidad y puede provocar reservas duplicadas. Con el nuevo sistema, imagino una plataforma de reservas en línea donde los clientes puedan programar citas fácilmente. Esto nos permitiría consultar la disponibilidad en tiempo real, reducir los errores y ayudarnos a asignar al personal de manera más eficiente según la demanda prevista de los clientes.
+    Evidencia M013 (Participante):
+      Gestiono los horarios del personal manualmente, anotando en la agenda de reservas quién trabajará cada semana. Este método puede requerir mucho tiempo y, a menudo, genera confusión sobre la disponibilidad de los empleados. Con el nuevo sistema, imagino una funcionalidad automatizada de planificación de horarios que me permita asignar turnos fácilmente según las reservas y la disponibilidad del personal. Esto agilizaría el proceso y ayudaría a garantizar que contemos con suficiente personal durante los horarios de mayor demanda. En cuanto al acceso del personal, me gustaría proporcionar a los empleados un acceso limitado para consultar sus horarios y los detalles de las citas. Sin embargo, únicamente yo debería tener la capacidad de modificar el horario general y gestionar las asignaciones del personal. De esta manera, podemos mantener el control mientras proporcionamos a los empleados la información que necesitan.
+
+SALON-11-R3 | Salon-R3 | NO IDENTIFICADO
+  No se incluye como requisito esperado de esta entrevista.
+
+SALON-11-R4 | Salon-R4 | RESPALDADO
+  El sistema de reservas deberá recopilar datos para el análisis del negocio y presentarlos en informes.
+    Evidencia M011 (Participante):
+      Me gustaría que el nuevo sistema generara varios informes y registros importantes del negocio. Específicamente, quiero contar con resúmenes de ventas diarios y semanales para realizar un seguimiento de las tendencias de ingresos, así como información sobre los patrones de citas de los clientes para identificar los horarios de mayor demanda y los servicios más populares. Además, necesito informes de inventario para monitorear los niveles de suministros y las tasas de consumo, junto con alertas cuando las existencias sean bajas. Finalmente, será fundamental contar con una visión detallada de los gastos, incluidos los salarios y los costos de los proveedores. Estos informes nos ayudarán a identificar patrones, tomar decisiones fundamentadas sobre la asignación del personal y la gestión del inventario y, en última instancia, mejorar nuestra eficiencia y rentabilidad generales.
+
+SALON-11-R5 | Salon-R5 | RESPALDADO
+  El sistema deberá controlar las existencias de suministros y notificar cuando se estén agotando.
+    Evidencia M009 (Participante):
+      Actualmente, gestionamos el inventario de manera manual mediante un registro escrito de los suministros en un libro independiente. Una vez por semana reviso este registro y realizo los pedidos a los proveedores. Este proceso puede provocar retrasos y escasez ocasional de suministros. Con el nuevo sistema, espero contar con un seguimiento automatizado del inventario que me alerte cuando los suministros estén por agotarse. Esto ayudará a garantizar que siempre tengamos disponibles los productos necesarios y permitirá agilizar el proceso de pedidos.
+
+SALON-11-R6 | Salon-R6 | RESPALDADO
+  El sistema deberá gestionar los horarios y turnos del personal mediante una función integrada en la agenda digital.
+    Evidencia M013 (Participante):
+      Gestiono los horarios del personal manualmente, anotando en la agenda de reservas quién trabajará cada semana. Este método puede requerir mucho tiempo y, a menudo, genera confusión sobre la disponibilidad de los empleados. Con el nuevo sistema, imagino una funcionalidad automatizada de planificación de horarios que me permita asignar turnos fácilmente según las reservas y la disponibilidad del personal. Esto agilizaría el proceso y ayudaría a garantizar que contemos con suficiente personal durante los horarios de mayor demanda. En cuanto al acceso del personal, me gustaría proporcionar a los empleados un acceso limitado para consultar sus horarios y los detalles de las citas. Sin embargo, únicamente yo debería tener la capacidad de modificar el horario general y gestionar las asignaciones del personal. De esta manera, podemos mantener el control mientras proporcionamos a los empleados la información que necesitan.
+
+SALON-11-R7 | Salon-R7 | PARCIAL
+  El sistema deberá registrar gastos, incluidos salarios y costes de proveedores, y generar resúmenes de ventas.
+    Evidencia M011 (Participante):
+      Me gustaría que el nuevo sistema generara varios informes y registros importantes del negocio. Específicamente, quiero contar con resúmenes de ventas diarios y semanales para realizar un seguimiento de las tendencias de ingresos, así como información sobre los patrones de citas de los clientes para identificar los horarios de mayor demanda y los servicios más populares. Además, necesito informes de inventario para monitorear los niveles de suministros y las tasas de consumo, junto con alertas cuando las existencias sean bajas. Finalmente, será fundamental contar con una visión detallada de los gastos, incluidos los salarios y los costos de los proveedores. Estos informes nos ayudarán a identificar patrones, tomar decisiones fundamentadas sobre la asignación del personal y la gestión del inventario y, en última instancia, mejorar nuestra eficiencia y rentabilidad generales.
+    Alcance / observación: No se explicitan recibos ni GST.
+
+SALON-11-R8 | Salon-R8 | RESPALDADO
+  El sistema deberá automatizar la contabilidad utilizando FAST ACCOUNTS.
+    Evidencia M007 (Participante):
+      Tengo en mente varias funcionalidades importantes para la plataforma de reservas en línea que ayudarían a mejorar nuestras operaciones. En primer lugar, me gustaría contar con confirmaciones automáticas de las reservas mediante correo electrónico o mensajes de texto para mantener informados a los clientes. Además, enviar recordatorios de citas un día antes ayudaría a reducir las inasistencias. Es importante que los clientes puedan consultar la disponibilidad en tiempo real de cada peluquero, así como contar con opciones sencillas para cancelar o reprogramar sus citas en línea. Finalmente, integrar la plataforma con FAST ACCOUNTS agilizaría nuestros procesos contables mediante la actualización automática de los registros después de cada cita. Estas funcionalidades mejorarán significativamente la experiencia de los clientes y nuestra eficiencia operativa.
+
+FUNCIONES ADICIONALES CON EVIDENCIA
+
+SALON-11-A01 | Adicional al catálogo
+  Enviar confirmaciones por correo electrónico o SMS y recordatorios un día antes de la cita.
+    Evidencia M007 (Participante):
+      Tengo en mente varias funcionalidades importantes para la plataforma de reservas en línea que ayudarían a mejorar nuestras operaciones. En primer lugar, me gustaría contar con confirmaciones automáticas de las reservas mediante correo electrónico o mensajes de texto para mantener informados a los clientes. Además, enviar recordatorios de citas un día antes ayudaría a reducir las inasistencias. Es importante que los clientes puedan consultar la disponibilidad en tiempo real de cada peluquero, así como contar con opciones sencillas para cancelar o reprogramar sus citas en línea. Finalmente, integrar la plataforma con FAST ACCOUNTS agilizaría nuestros procesos contables mediante la actualización automática de los registros después de cada cita. Estas funcionalidades mejorarán significativamente la experiencia de los clientes y nuestra eficiencia operativa.
+
+SALON-11-A02 | Adicional al catálogo
+  Permitir a los clientes cancelar y reprogramar citas en línea y consultar disponibilidad por estilista.
+    Evidencia M007 (Participante):
+      Tengo en mente varias funcionalidades importantes para la plataforma de reservas en línea que ayudarían a mejorar nuestras operaciones. En primer lugar, me gustaría contar con confirmaciones automáticas de las reservas mediante correo electrónico o mensajes de texto para mantener informados a los clientes. Además, enviar recordatorios de citas un día antes ayudaría a reducir las inasistencias. Es importante que los clientes puedan consultar la disponibilidad en tiempo real de cada peluquero, así como contar con opciones sencillas para cancelar o reprogramar sus citas en línea. Finalmente, integrar la plataforma con FAST ACCOUNTS agilizaría nuestros procesos contables mediante la actualización automática de los registros después de cada cita. Estas funcionalidades mejorarán significativamente la experiencia de los clientes y nuestra eficiencia operativa.
+
+SALON-11-A03 | Adicional al catálogo
+  Dar al personal acceso de consulta a horarios y citas y reservar la modificación del horario general a la persona propietaria.
+    Evidencia M013 (Participante):
+      Gestiono los horarios del personal manualmente, anotando en la agenda de reservas quién trabajará cada semana. Este método puede requerir mucho tiempo y, a menudo, genera confusión sobre la disponibilidad de los empleados. Con el nuevo sistema, imagino una funcionalidad automatizada de planificación de horarios que me permita asignar turnos fácilmente según las reservas y la disponibilidad del personal. Esto agilizaría el proceso y ayudaría a garantizar que contemos con suficiente personal durante los horarios de mayor demanda. En cuanto al acceso del personal, me gustaría proporcionar a los empleados un acceso limitado para consultar sus horarios y los detalles de las citas. Sin embargo, únicamente yo debería tener la capacidad de modificar el horario general y gestionar las asignaciones del personal. De esta manera, podemos mantener el control mientras proporcionamos a los empleados la información que necesitan.

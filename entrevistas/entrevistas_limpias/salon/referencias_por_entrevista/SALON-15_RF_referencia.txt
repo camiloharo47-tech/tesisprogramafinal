@@ -1,4 +1,4 @@
-REFERENCIA POR ENTREVISTA — PENDIENTE DE VALIDACIÓN HUMANA
+REFERENCIA POR ENTREVISTA 
 
 Extraída de salon/requisitos_funcionales.txt, sin modificar sus enunciados,
 clasificaciones ni citas. Esta referencia fue preparada con ayuda de IA;

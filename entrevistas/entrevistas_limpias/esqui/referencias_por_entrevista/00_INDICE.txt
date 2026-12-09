@@ -1,0 +1,99 @@
+REFERENCIAS SEPARADAS DE ESQUÍ
+
+Separación literal del archivo esqui/requisitos_funcionales.txt.
+Se conservan los enunciados, clasificaciones, observaciones y citas.
+Las referencias derivadas fueron preparadas con ayuda de IA, como las del salón.
+NO IDENTIFICADO no es un RF esperado.
+
+Para el evaluador, copiar la referencia a la carpeta RF como M.ESQUI-01.txt,
+M.ESQUI-02.txt, etc. Usar la entrevista correspondiente y A.ESQUI-XX.txt del sistema.
+
+ESQUI-01
+  Entrevista: ../entrevistas/ESQUI-01.txt
+  Referencia: ESQUI-01_RF_referencia.txt
+  Nombre para evaluar: M.ESQUI-01.txt
+
+ESQUI-02
+  Entrevista: ../entrevistas/ESQUI-02.txt
+  Referencia: ESQUI-02_RF_referencia.txt
+  Nombre para evaluar: M.ESQUI-02.txt
+
+ESQUI-03
+  Entrevista: ../entrevistas/ESQUI-03.txt
+  Referencia: ESQUI-03_RF_referencia.txt
+  Nombre para evaluar: M.ESQUI-03.txt
+
+ESQUI-04
+  Entrevista: ../entrevistas/ESQUI-04.txt
+  Referencia: ESQUI-04_RF_referencia.txt
+  Nombre para evaluar: M.ESQUI-04.txt
+
+ESQUI-05
+  Entrevista: ../entrevistas/ESQUI-05.txt
+  Referencia: ESQUI-05_RF_referencia.txt
+  Nombre para evaluar: M.ESQUI-05.txt
+
+ESQUI-06
+  Entrevista: ../entrevistas/ESQUI-06.txt
+  Referencia: ESQUI-06_RF_referencia.txt
+  Nombre para evaluar: M.ESQUI-06.txt
+
+ESQUI-07
+  Entrevista: ../entrevistas/ESQUI-07.txt
+  Referencia: ESQUI-07_RF_referencia.txt
+  Nombre para evaluar: M.ESQUI-07.txt
+
+ESQUI-08
+  Entrevista: ../entrevistas/ESQUI-08.txt
+  Referencia: ESQUI-08_RF_referencia.txt
+  Nombre para evaluar: M.ESQUI-08.txt
+
+ESQUI-09
+  Entrevista: ../entrevistas/ESQUI-09.txt
+  Referencia: ESQUI-09_RF_referencia.txt
+  Nombre para evaluar: M.ESQUI-09.txt
+
+ESQUI-10
+  Entrevista: ../entrevistas/ESQUI-10.txt
+  Referencia: ESQUI-10_RF_referencia.txt
+  Nombre para evaluar: M.ESQUI-10.txt
+
+ESQUI-11
+  Entrevista: ../entrevistas/ESQUI-11.txt
+  Referencia: ESQUI-11_RF_referencia.txt
+  Nombre para evaluar: M.ESQUI-11.txt
+
+ESQUI-12
+  Entrevista: ../entrevistas/ESQUI-12.txt
+  Referencia: ESQUI-12_RF_referencia.txt
+  Nombre para evaluar: M.ESQUI-12.txt
+
+ESQUI-13
+  Entrevista: ../entrevistas/ESQUI-13.txt
+  Referencia: ESQUI-13_RF_referencia.txt
+  Nombre para evaluar: M.ESQUI-13.txt
+
+ESQUI-14
+  Entrevista: ../entrevistas/ESQUI-14.txt
+  Referencia: ESQUI-14_RF_referencia.txt
+  Nombre para evaluar: M.ESQUI-14.txt
+
+ESQUI-15
+  Entrevista: ../entrevistas/ESQUI-15.txt
+  Referencia: ESQUI-15_RF_referencia.txt
+  Nombre para evaluar: M.ESQUI-15.txt
+
+ESQUI-16
+  Entrevista: ../entrevistas/ESQUI-16.txt
+  Referencia: ESQUI-16_RF_referencia.txt
+  Nombre para evaluar: M.ESQUI-16.txt
+
+ESQUI-17
+  Entrevista: ../entrevistas/ESQUI-17.txt
+  Referencia: ESQUI-17_RF_referencia.txt
+  Nombre para evaluar: M.ESQUI-17.txt
+
+ESQUI-18
+  Entrevista: ../entrevistas/ESQUI-18.txt
+  Referencia: ESQUI-18_RF_referencia.txt
+  Nombre para evaluar: M.ESQUI-18.txt

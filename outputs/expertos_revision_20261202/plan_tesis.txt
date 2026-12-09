@@ -1,0 +1,270 @@
+Plan de tesis: planificación manual de referencia
+Caso de evaluación CP05 · Sistema web para el control de proyectos de construcciones en INNOVA-EP
+1. Identificación de la fuente
+Nota: este documento es un extracto documental de la planificación original del proyecto. Únicamente se ha adaptado su presentación; el contenido de las tablas se transcribe tal como aparece en la fuente. Las páginas del PDF corresponden al contador del visor; también se indican las páginas impresas.
+2. Equipo del proyecto
+Tabla 2. Definición de roles del proyecto.
+Páginas 43–44 del PDF; páginas impresas 28–29.
+3. Escala de estimación del esfuerzo
+La técnica de estimación utilizada en la fuente es T-Shirt Sizing: categoriza el esfuerzo en tallas de camisetas (XS, S, M, L, XL) basándose en la complejidad y la incertidumbre de cada tarea, y con ella se estableció una matriz de equivalencias en tiempo de desarrollo.
+Tabla 5. Estimación de Esfuerzo (T-Shirt Sizing).
+Página 47 del PDF; página impresa 32.
+4. Historias de usuario
+Historia de Usuario N° 1 · Tabla 6. Historia de Usuario HU-01.
+Páginas 47–48 del PDF; páginas impresas 32–33.
+Historia de Usuario N° 2 · Tabla 7. Historia de Usuario HU-02.
+Páginas 48–49 del PDF; páginas impresas 33–34.
+Historia de Usuario N° 3 · Tabla 8. Historia de Usuario HU-03.
+Página 49 del PDF; página impresa 34.
+Historia de Usuario N° 4 · Tabla 9. Historia de Usuario HU-04.
+Página 50 del PDF; página impresa 35.
+Historia de Usuario N° 5 · Tabla 10. Historia de Usuario HU-05.
+Páginas 50–51 del PDF; páginas impresas 35–36.
+Historia de Usuario N° 6 · Tabla 11. Historia de Usuario HU-06.
+Página 51 del PDF; página impresa 36.
+Historia de Usuario N° 7 · Tabla 12. Historia de Usuario HU-07.
+Página 52 del PDF; página impresa 37.
+Historia de Usuario N° 8 · Tabla 13. Historia de Usuario HU-08.
+Páginas 52–53 del PDF; páginas impresas 37–38.
+Historia de Usuario N° 9 · Tabla 14. Historia de Usuario HU-09.
+Página 53 del PDF; página impresa 38.
+Historia de Usuario N° 10 · Tabla 15. Historia de Usuario HU-10.
+Páginas 53–54 del PDF; páginas impresas 38–39.
+Historia de Usuario N° 11 · Tabla 16. Historia de Usuario HU-11.
+Páginas 54–55 del PDF; páginas impresas 39–40.
+5. Product Backlog priorizado
+Tabla 17. Historias de Usuario Priorizadas.
+Páginas 55–56 del PDF; páginas impresas 40–41.
+6. Matriz general de planificación de Sprints
+Tabla 19. Matriz de planificación de Sprints.
+Páginas 60–61 del PDF; páginas impresas 45–46.
+7. Planificación detallada de los Sprints
+7.1 Sprint 1: Fundamentos y Seguridad
+Tabla 20. Planificación del Sprint 1.
+Páginas 61–62 del PDF; páginas impresas 46–47.
+7.2 Sprint 2: Gestión de Proyectos
+Tabla 22. Planificación del Sprint 2.
+Página 64 del PDF; página impresa 49.
+7.3 Sprint 3: Interoperabilidad e Integraciones
+Tabla 24. Planificación del Sprint 3.
+Página 67 del PDF; página impresa 52.
+7.4 Sprint 4: Estructuración Técnica
+Tabla 26. Planificación del Sprint 4.
+Páginas 69–70 del PDF; páginas impresas 54–55.
+7.5 Sprint 5: Flujo de Inspección
+Tabla 28. Planificación del Sprint 5.
+Página 72 del PDF; página impresa 57.
+7.6 Sprint 6: Evidencia y Ubicación
+Tabla 30. Planificación del Sprint 6.
+Páginas 75–76 del PDF; páginas impresas 60–61.
+7.7 Sprint 7: Reportes y Validación Final
+Tabla 32. Planificación del Sprint 7.
+Página 78 del PDF; página impresa 63.
+
+Elemento | Detalle
+Caso | CP05
+Título completo del proyecto | Desarrollo de un Sistema Web para el Control de Proyectos de Construcciones en INNOVA-EP, aplicando el estándar ISO/IEC 25010 para mantenibilidad
+Autor | Ulcuango Andrimba Juan Sebastian
+Universidad | Universidad Técnica del Norte
+Año | 2026
+Nombre | Rol | Responsabilidad
+Mgs. Diego Trejo | Scrum Master | Encargado del seguimiento durante cada Sprint y asesoramiento.
+Ing. Richard Guerrero | Product Owner | Propietario del proyecto, encargado de proporcionar los requisitos y retroalimentación.
+Ulcuango Juan | Development Team | Responsable del desarrollo del proyecto y cumplimiento de los requisitos.
+Mgs. Carpio Pineda | Stakeholder | Interesado del proyecto encargado de validar el cumplimiento de los procesos.
+Talla | Complejidad | Estimación de Esfuerzo
+XS | Muy baja | 1 – 4 horas
+S | Baja | 1 – 2 días
+M | Media | 2 – 3 días
+L | Alta | 4 – 5 días
+XL | Muy Alta | 1 semana
+Historia de Usuario N° 1 | Historia de Usuario N° 1
+Código | HU-01
+Nombre | Gestión de Usuarios y Roles
+Prioridad | Alta
+Estimación | L
+Actor | Administrador del Sistema
+Descripción | Como administrador del sistema, quiero registrar y gestionar usuarios asignándoles roles específicos (director, recepcionista, técnico), para controlar el acceso a los módulos y a la información.
+Criterios de Aceptación | 1. El correo electrónico debe ser único en el sistema.
+2. Al crear un usuario, debe ser obligatorio asignar un rol.
+3. Las contraseñas deben almacenarse encriptadas en la base de datos.
+Historia de Usuario N° 2 | Historia de Usuario N° 2
+ID Historia | HU-02
+Nombre | Registro y Edición de Proyectos
+Prioridad | Alta
+Estimación | XL
+Actor | Recepcionista
+Descripción | Como funcionario, quiero registrar nuevos proyectos de construcción ingresando sus datos técnicos, legales y plazos, para mantener un inventario digital de las obras bajo control.
+Criterios de Aceptación | 1. El formulario debe validar que el código del proyecto sea único.
+2. Debe permitir editar la información del proyecto que no se obtenga del uso de la API.
+3. Debe validar campos obligatorios (Propietario, Ubicación).
+4. Debe permitir registrar documentos (convenios y pagos) de los proyectos.
+5. Debe permitir registrar el estado actual de las obras.
+Historia de Usuario N° 3 | Historia de Usuario N° 3
+ID Historia | HU-03
+Nombre | Integración con APIs Externas (CICI/CAE)
+Prioridad | Alta
+Estimación | M
+Actor | Recepcionista
+Descripción | Como director, quiero que el sistema muestre los documentos de planos para la verificación de las obras durante las inspecciones consultando las APIs del CICI y CAE.
+Criterios de Aceptación | 1. Al seleccionar un cronograma deberá mostrar los documentos de los planos para verificar el estado de las obras durante las inspecciones.
+Historia de Usuario N° 4 | Historia de Usuario N° 4
+ID Historia | HU-04
+Nombre | Desglose de Fases Constructivas
+Prioridad | Media
+Estimación | L
+Actor | Director Técnico
+Descripción | Como director, quiero visualizar el proyecto dividido en sus fases reglamentarias (Preliminar, Estructural, Acabados, Entrega), para monitorear el avance porcentual específico de cada etapa.
+Criterios de Aceptación | 1. Al crear un cronograma, se deben generar automáticamente las 4 fases de control.
+2. Se debe visualizar una barra de progreso independiente por cada fase.
+Historia de Usuario N° 5 | Historia de Usuario N° 5
+ID Historia | HU-05
+Nombre | Programación de Visitas
+Prioridad | Media
+Estimación | S
+Actor | Director Técnico
+Descripción | Como director, quiero asignar inspectores y vehículo disponibles a un proyecto específico, para una fecha determinada, organizando así la logística de control de campo.
+Criterios de Aceptación | 1. El sistema debe listar solo inspectores activos para asignación.
+2. El sistema debe listar solo vehículos activos para asignación.
+3. Debe permitir especificar la fecha en la que se llevara a cabo la visita.
+4. Al guardar, el proyecto debe cambiar de estado a Inspección Programada.
+Historia de Usuario N° 6 | Historia de Usuario N° 6
+ID Historia | HU-06
+Nombre | Registro de Resultados de Inspección
+Prioridad | Alta
+Estimación | XL
+Actor | Técnico
+Descripción | Como inspector, quiero registrar el informe de la visita ingresando el porcentaje de avance real y observaciones técnicas, para documentar el estado de la obra en el sistema.
+Criterios de Aceptación | 1. El formulario debe ser accesible desde dispositivos móviles.
+2. Si el estado de la inspección es “con observaciones”, es obligatorio llenar el campo Observaciones.
+3. No se puede registrar una inspección con una fecha que ya pasó.
+Historia de Usuario N° 7 | Historia de Usuario N° 7
+ID Historia | HU-07
+Nombre | Respaldo Digital de Evidencias
+Prioridad | Media
+Estimación | M
+Actor | Técnico
+Descripción | Como inspector, quiero subir fotografías y documentos PDF al informe de inspección, para tener un respaldo visual y legal del avance reportado.
+Criterios de Aceptación | 1. Solo debe permitir archivos de imagen (JPG, PNG) o documentos (PDF).
+2. Debe restringir el tamaño máximo por archivo.
+3. Los archivos deben poder mostrar sus nombres antes de guardar.
+Historia de Usuario N° 8 | Historia de Usuario N° 8
+ID Historia | HU-08
+Nombre | Ubicación en Mapa
+Prioridad | Baja
+Estimación | M
+Actor | Técnico / Director
+Descripción | Como usuario, quiero capturar la ubicación geográfica de la obra y verla en un mapa interactivo, para asegurar que la inspección se realiza en el sitio correcto y facilitar la ubicación.
+Criterios de Aceptación | 1. Debe capturar latitud y longitud por medio del mapa interactivo.
+2. Debe mostrar un mapa con un marcador en la posición de la obra.
+Historia de Usuario N° 9 | Historia de Usuario N° 9
+ID Historia | HU-9
+Nombre | Generación de Ficha
+Prioridad | Baja
+Estimación | M
+Actor | Director
+Descripción | Como director, quiero descargar una ficha técnica del proyecto en formato PDF que contenga el historial de inspecciones, para entregar informes oficiales o archivar físicamente.
+Criterios de Aceptación | 1. El PDF debe incluir el logo institucional y fecha de generación.
+2. Debe listar todas las inspecciones realizadas con sus observaciones.
+Historia de Usuario N° 10 | Historia de Usuario N° 10
+ID Historia | HU-10
+Nombre | Tablero de Control Estadístico
+Prioridad | Baja
+Estimación | S
+Actor | Director
+Descripción | Como administrador, quiero ver un panel con gráficas estadísticas sobre el estado de los proyectos (Tiempo, Retrasados, Finalizados), para tener una visión clara de los proyectos de construcción.
+Criterios de Aceptación | 1. El Dashboard debe mostrar contadores de proyectos totales y activos.
+2. El Dashboard debe mostrar una gráfica sobre el estado de las obras.
+3. Los datos deben actualizarse al estado actual de los proyectos.
+Historia de Usuario N° 11 | Historia de Usuario N° 11
+ID Historia | HU-11
+Nombre | Verificación de Calidad
+Prioridad | Alta
+Estimación | L
+Actor | Desarrollador
+Descripción | Como equipo de desarrollo, quiero que el proceso de construcción del sistema cuente con parámetros que permitan obtener un producto basado en el modelo MANTuS y que cumple con el estándar de mantenibilidad ISO/IEC 25010.
+Criterios de Aceptación | 1. El código debe cumplir con estándares de nomenclatura definidos.
+Código | Historia de Usuario | Estimación | Prioridad | Descripción
+HU-01 | Gestión de Usuarios y Roles | L | Alta | Implementación de autenticación, middleware de seguridad y gestión de permisos.
+HU-02 | Registro y Edición de Proyectos | XL | Alta | Desarrollo del formulario para el ingreso de datos técnicos, legales y cronograma inicial del proyecto.
+HU-03 | Integración con APIs Externas (CICI/CAE) | M | Alta | Conexión HTTP con el CICI/CAE para obtención de datos de los proyectos.
+HU-04 | Desglose de Fases Constructivas | L | Media | Desarrollo de formularios para registro de etapas del cronograma y calcular avances.
+HU-05 | Programación de Visitas | S | Media | Módulo para que el director asigne uno o varios inspectores a un proyecto específico.
+HU-06 | Registro de Resultados de Inspección | XL | Alta | Desarrollo del formulario de visita de campo, y cálculo de avance físico real.
+HU-07 | Respaldo Digital de Evidencias | M | Media | Implementación de almacenamiento de archivos para fotos y PDFs de los informes.
+HU-08 | Ubicación y Visualización en Mapa | M | Baja | Integración de mapas interactivos para visualizar la ubicación exacta de los proyectos registrados.
+HU-09 | Generación de Ficha de Proyecto PDF | M | Baja | Generación de documentos PDF con el historial de inspecciones y estado del proyecto.
+HU-10 | Tablero de Control Estadístico | S | Baja | Panel gráfico para visualizar estadísticas de proyectos, cronogramas e inspecciones.
+HU-11 | Verificación de Mantenibilidad (Calidad) | L | Alta | Actividad transversal de refactorización, documentación técnica y ejecución de pruebas con externos.
+Sprint | Objetivo del Sprint | Historias de Usuario | Duración
+Sprint 1 | Fundamentos y Seguridad: Configuración del entorno de desarrollo, base de datos y gestión de acceso seguro (Login/Roles). | HU-01: Gestión de Usuarios y Roles. | 04-Ago-25
+15-Ago-25
+Sprint 2 | Gestión de Proyectos: Desarrollo del módulo central para el registro y administración de la información base de los proyectos. | HU-02: Registro de Proyectos (CRUD). | 18-Ago-25
+29-Ago-25
+Sprint 3 | Interoperabilidad: Conexión e integración con sistemas externos (APIs CICI y CAE) para validación de profesionales. | HU-03: Integración API CICI/CAE. | 01-Sep-25
+12-Sep-25
+Sprint 4 | Estructuración Técnica: Desglose detallado de los proyectos en fases constructivas para el control cronológico. | HU-05: Desglose de Fases Constructivas. | 15-Sep-25
+26-Sep-25
+Sprint 5 | Flujo de Inspección: Implementación de la lógica de negocio principal para la asignación de inspectores y registro de visitas. | HU-06: Programación de Visitas.
+HU-07: Registro de Resultados. | 29-Sep-25
+17-Oct-25
+Sprint 6 | Evidencia y Ubicación: Implementación de carga documental de las inspecciones y geolocalización de obras (GPS). | HU-08: Carga de Evidencia.
+HU-09: Ubicación en Mapa. | 20-Oct-25
+31-Oct-25
+Sprint 7 | Reportes y Validación Final: Generación de salidas de información para toma de decisiones y ejecución de pruebas MANTUS. | HU-10: Ficha de Proyecto PDF.
+HU-11: Tablero de Control.
+HU-12: Verificación Calidad. | 03-Nov-25
+20-Nov-25
+Código | Actividad | Tarea | Horas
+HU-01 | Configuración | Instalación de Laravel y configuración de entorno local. | 4
+HU-01 | Configuración | Creación del repositorio y estructura inicial en React. | 2
+HU-01 | Base de Datos | Diseño del Modelo Entidad-Relación (Módulo Usuarios). | 2
+HU-01 | Base de Datos | Creación de migraciones y seeders para roles y permisos. | 4
+HU-01 | Backend (API) | Desarrollo de controladores de Autenticación. | 8
+HU-01 | Frontend | Desarrollo de Login y creación de usuarios. | 8
+HU-01 | Validación | Pruebas de registro e inicio de sesión. | 1
+HU-11 | MANTUS | Definición de estándares de codificación (PB-14). | 1
+Total |  |  | 30
+Código | Actividad | Tarea | Horas
+HU-02 | Base de Datos | Modelado de tablas proyectos. | 4
+HU-02 | Backend | Creación de API REST para CRUD de Proyectos. | 10
+HU-02 | Frontend | Desarrollo de formulario de creación de proyectos (Wizard). | 12
+HU-02 | Frontend | Implementación de tabla de listado de proyectos con filtros. | 6
+HU-11 | MANTUS | Revisión de nomenclatura de variables (PB-05). | 3
+Total |  |  | 35
+Código | Actividad | Tarea | Horas
+HU-03 | Backend | Configuración de cliente HTTP en Laravel. | 5
+HU-03 | Backend | Desarrollo de Servicios para consumo de API CICI (Ingenieros). | 8
+HU-03 | Backend | Desarrollo de Servicios para consumo de API CAE (Arquitectos). | 8
+HU-03 | Frontend | Implementación de autocompletado en formularios de registro. | 9
+HU-03 | Base de Datos | Ajuste de tablas para almacenar IDs externos. | 1
+HU-11 | MANTUS | Refactorización de servicios de integración (PB-10 Dividir métodos). | 4
+Total |  |  | 35
+Código | Actividad | Tarea | Horas
+HU-04 | Base de Datos | Creación de tablas fases, items_fase y relaciones. | 5
+HU-04 | Backend | API para gestión de fases por tipo de proyecto. | 4
+HU-04 | Backend | Lógica para cálculo de porcentajes de avance por fase. | 4
+HU-04 | Frontend | Vista de detalle de proyecto con acordeón de fases. | 10
+HU-04 | Pruebas | Verificación de cálculos de porcentajes. | 2
+Total |  |  | 25
+Código | Actividad | Tarea | Horas
+HU-05 | Base de Datos | Tablas de Asignaciones e Informes de Inspección. | 6
+HU-05 | Backend | Controlador para asignación de inspectores. | 8
+HU-06 | Backend | Controlador para guardar informes. | 12
+HU-05 | Frontend | Calendario de Inspecciones para el Inspector. | 12
+HU-06 | Frontend | Formulario para registro de inspección. | 12
+Total |  |  | 50
+Código | Actividad | Tarea | Horas
+HU-08 | Frontend | Integración de librería de mapas (Leaflet). | 10
+HU-07 | Backend | Configuración de almacenamiento para archivos. | 6
+HU-07 | Frontend | Componente para carga de PDFs. | 5
+HU-08 | Base de Datos | Campos latitud, longitud y tabla archivos_adjuntos. | 8
+HU-08 | Pruebas | Verificación de visualización correcta de marcadores en mapa. | 1
+Total |  |  | 30
+Código | Actividad | Tarea | Horas
+HU-09 | Backend | Implementación de generador PDF. | 10
+HU-10 | Frontend | Diseño de Dashboard con gráficas estadísticas. | 8
+HU-11 | MANTUS | Preparación de Guía de Modificación y Entorno de Pruebas. | 8
+HU-11 | MANTUS | Ejecución de pruebas con participantes externos. | 12
+HU-11 | MANTUS | Tabulación de resultados y cálculo de TEF. | 7
+Total |  |  | 45

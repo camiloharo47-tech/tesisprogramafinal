@@ -1,0 +1,102 @@
+3.2 Requisitos funcionales
+Los RF se organizan mediante una ficha adaptada de identificación, comportamiento y criterios de aceptación. La estructura del documento permanece basada en IEEE 830-1998; la ficha no es una plantilla literal ni una declaración de cumplimiento de ISO/IEC/IEEE 29148. Los campos sin evidencia quedan pendientes de aclaración y los detalles se reproducen literalmente de la entrevista.
+RF-001
+Nombre: Distribuir los horarios de trabajo de manera más eficiente y adaptarlos mejor a las necesidades de los clientes
+Origen: Entrevista 10
+Enunciado: Distribuir los horarios de trabajo de manera más eficiente y adaptarlos mejor a las necesidades de los clientes
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	En cuanto a la asignación de turnos, espero que el nuevo software permita distribuir los horarios de trabajo de manera más eficiente y adaptarlos mejor a las necesidades de los clientes.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-002
+Nombre: generar directamente los informes
+Origen: Entrevista 10
+Enunciado: El sistema deberá generar directamente los informes.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Me gustaría que el sistema genere directamente los informes.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-003
+Nombre: identificar los horarios rápidamente
+Origen: Entrevista 10
+Enunciado: El sistema deberá identificar los horarios rápidamente
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	La información debería presentarse de la manera más clara y organizada posible, de modo que los horarios puedan identificarse rápidamente.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-004
+Nombre: Digitalizar la contabilidad para ahorrar tiempo
+Origen: Entrevista 10
+Enunciado: Digitalizar la contabilidad para ahorrar tiempo
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+Pendiente de aclaración
+Reglas de negocio:
+•	De acuerdo, solo para asegurarme de que he comprendido todo correctamente, deseas digitalizar la contabilidad para ahorrar tiempo
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-005
+Nombre: mejorar la comunicación con tu asesor fiscal
+Origen: Entrevista 10
+Enunciado: El sistema deberá mejorar la comunicación con tu asesor fiscal.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	mejorar la comunicación con tu asesor fiscal.
+Comportamiento principal:
+•	mejorar la comunicación con tu asesor fiscal.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración

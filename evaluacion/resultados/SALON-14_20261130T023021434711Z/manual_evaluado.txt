@@ -1,0 +1,83 @@
+REFERENCIA POR ENTREVISTA
+
+Extraída de salon/requisitos_funcionales.txt, sin modificar sus enunciados,
+clasificaciones ni citas. Esta referencia fue preparada con ayuda de IA;
+no constituye todavía un documento elaborado o validado manualmente.
+
+RESPALDADO: incluir el alcance confirmado tras revisar la evidencia.
+PARCIAL: considerar solo el enunciado limitado a lo expresado.
+NO IDENTIFICADO: se conserva para trazabilidad; NO es un RF esperado.
+ADICIONALES: revisar y considerar las funciones respaldadas por el diálogo.
+Las citas se mantienen en su idioma original. No se han traducido aquí.
+Las rutas JSON y Excel parten de la carpeta entrevistas del proyecto.
+
+========================================================================
+SALON-14
+========================================================================
+Entrevista limpia: entrevistas/SALON-14.txt
+JSON de origen: interviews_json/e1edb050-9f6a-489e-9bb5-250273d9bd1d.json
+Excel correspondiente: interviews_categorized_rq3/e1edb050-9f6a-489e-9bb5-250273d9bd1d.xlsx
+Fuente de las citas: messages[position].message_text del JSON.
+El Excel clasifica preguntas; no se utilizó como catálogo de RF.
+
+SALON-14-R1 | Salon-R1 | RESPALDADO
+  El sistema deberá permitir a los clientes reservar citas.
+    Evidencia M007 (Participante):
+      1. Actualmente, utilizo papel y bolígrafo. Necesito que los clientes puedan reservar citas en línea mediante un sitio web que posteriormente me ayude a elaborar los horarios de mis empleados.
+    Evidencia M009 (Participante):
+      Únicamente un sitio web, que permita reservar una cita específica y tenga la opción de cancelarla hasta 24 horas antes de la cita. Deberían enviarse correos electrónicos de confirmación tanto para las reservas como para las cancelaciones.
+
+SALON-14-R2 | Salon-R2 | RESPALDADO
+  El sistema deberá disponer de una agenda digital para registrar las citas y la demanda de los clientes.
+    Evidencia M019 (Participante):
+      Nancy/Jim desea contar con una agenda digital para realizar un seguimiento de la demanda de los clientes, de modo que pueda conocer los horarios de mayor actividad y asignar suficiente personal de turno.
+
+SALON-14-R3 | Salon-R3 | RESPALDADO
+  El sistema deberá permitir enviar por correo electrónico los registros preparados al contador.
+    Evidencia M017 (Participante):
+      Ella/él espera preparar los registros en esta computadora y enviarlos por correo electrónico al contador, quien posteriormente elaborará la declaración de impuestos.
+
+SALON-14-R4 | Salon-R4 | RESPALDADO
+  El sistema de reservas deberá recopilar datos para el análisis del negocio y presentarlos en informes.
+    Evidencia M005 (Participante):
+      Ofrecer un sistema de reservas para que los clientes puedan programar citas. Realizar un seguimiento de los registros del negocio (recibos, gastos, salarios, GST, etc.). Realizar un seguimiento de los suministros y notificarle cuando estén por agotarse y sea necesario realizar nuevos pedidos. Proporcionar información mediante informes para administrar el negocio de manera más eficiente.
+    Evidencia M019 (Participante):
+      Nancy/Jim desea contar con una agenda digital para realizar un seguimiento de la demanda de los clientes, de modo que pueda conocer los horarios de mayor actividad y asignar suficiente personal de turno.
+    Evidencia M033 (Participante):
+      Informes mensuales con previsiones de clientes y comparaciones con otras ciudades y años.
+
+SALON-14-R5 | Salon-R5 | RESPALDADO
+  El sistema deberá controlar las existencias de suministros y notificar cuando se estén agotando.
+    Evidencia M005 (Participante):
+      Ofrecer un sistema de reservas para que los clientes puedan programar citas. Realizar un seguimiento de los registros del negocio (recibos, gastos, salarios, GST, etc.). Realizar un seguimiento de los suministros y notificarle cuando estén por agotarse y sea necesario realizar nuevos pedidos. Proporcionar información mediante informes para administrar el negocio de manera más eficiente.
+
+SALON-14-R6 | Salon-R6 | RESPALDADO
+  El sistema deberá gestionar los horarios y turnos del personal mediante una función integrada en la agenda digital.
+    Evidencia M007 (Participante):
+      1. Actualmente, utilizo papel y bolígrafo. Necesito que los clientes puedan reservar citas en línea mediante un sitio web que posteriormente me ayude a elaborar los horarios de mis empleados.
+    Evidencia M011 (Participante):
+      Sí, un calendario integrado, al igual que la selección de estilistas. Seleccionaré a los estilistas para la semana y estos estarán disponibles para reservar citas en el sitio web.
+    Evidencia M019 (Participante):
+      Nancy/Jim desea contar con una agenda digital para realizar un seguimiento de la demanda de los clientes, de modo que pueda conocer los horarios de mayor actividad y asignar suficiente personal de turno.
+
+SALON-14-R7 | Salon-R7 | RESPALDADO
+  El sistema contable deberá registrar recibos, gastos, salarios, GST y otros movimientos contables.
+    Evidencia M005 (Participante):
+      Ofrecer un sistema de reservas para que los clientes puedan programar citas. Realizar un seguimiento de los registros del negocio (recibos, gastos, salarios, GST, etc.). Realizar un seguimiento de los suministros y notificarle cuando estén por agotarse y sea necesario realizar nuevos pedidos. Proporcionar información mediante informes para administrar el negocio de manera más eficiente.
+
+SALON-14-R8 | Salon-R8 | NO IDENTIFICADO
+  No se incluye como requisito esperado de esta entrevista.
+
+FUNCIONES ADICIONALES CON EVIDENCIA
+
+SALON-14-A01 | Adicional al catálogo
+  Permitir cancelar citas hasta 24 horas antes y enviar confirmaciones por correo de reservas y cancelaciones.
+    Evidencia M009 (Participante):
+      Únicamente un sitio web, que permita reservar una cita específica y tenga la opción de cancelarla hasta 24 horas antes de la cita. Deberían enviarse correos electrónicos de confirmación tanto para las reservas como para las cancelaciones.
+
+SALON-14-A02 | Adicional al catálogo
+  Permitir seleccionar estilista entre los asignados manualmente para la semana.
+    Evidencia M011 (Participante):
+      Sí, un calendario integrado, al igual que la selección de estilistas. Seleccionaré a los estilistas para la semana y estos estarán disponibles para reservar citas en el sitio web.
+    Evidencia M013 (Participante):
+      No se necesitan notificaciones adicionales y realizaré la rotación de turnos manualmente.

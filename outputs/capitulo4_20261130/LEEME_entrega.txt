@@ -1,0 +1,11 @@
+CAPÍTULO IV — 30/11/2026
+
+El archivo capitulo04_deepeval.tex contiene el borrador integrable. La vista PDF es una compilación independiente; la paginación cambiará en la tesis. Copiar también medias_25.png y ajustar su ruta.
+
+Alcance: 25 casos, 200 notas sin modificaciones. El Excel incluye todas las notas y grupos separados por hash del protocolo. SALON-01 es piloto; SALON-01/02 usan RF-1.4. Las referencias M. son derivadas con asistencia de IA, no referencias humanas validadas.
+
+Antes del cierre: confirmar cómo se escogieron los 10 casos de esquí; documentar traducción, creación de audio y si hubo correcciones manuales antes de evaluar. No se ha supuesto un procedimiento no registrado. Incorporar la referencia bibliográfica del depósito a la bibliografía de la tesis.
+
+Siguiente etapa: definir casos para expertos y número/perfil de participantes; preparar guía, consentimiento propio y matriz con las cuatro dimensiones. No se han creado ni inventado resultados humanos.
+
+El capítulo de referencia sirvió para ordenar diseño, casos, evaluación, métricas y resultados. No se copiaron sus cifras ni sus criterios sobre Scrum.

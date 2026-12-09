@@ -1,0 +1,122 @@
+PAGINA 1
+CP05 · Instrumento de juicio de expertos 1  
+Requisitos y condiciones de CP05 
+Información común de referencia para evaluar las dos planificaciones. El contenido se presenta a partir de 
+entrada.txt del caso CP05, sin añadir exigencias funcionales. Las condiciones exclusivas del generador se 
+distinguen al final. 
+Caso: CP05 
+Proyecto: Desarrollo de un Sistema Web para el Control de Proyectos de Construcciones en INNOVA-EP, 
+aplicando el estándar ISO/IEC 25010 para mantenibilidad. 
+Fuente: Ulcuango Andrimba Juan Sebastian, Universidad Técnica del Norte, 2026. 
+Ubicación de los requisitos funcionales: Sección 3.2.1. 
+Tabla 3. Páginas impresas 29–30; páginas 44–45 del PDF. 
+REQUISITOS FUNCIONALES 
+RF1 — Gestión de Convenios y Cronogramas 
+Prioridad: Alta. 
+Descripción: El sistema debe permitir registrar el convenio firmado y el cronograma de la obra presentado por el 
+propietario, estableciendo las fechas para las futuras inspecciones. 
+RF2 — Asignación de Recursos 
+Prioridad: Alta. 
+Descripción: El sistema debe gestionar la asignación de inspectores y vehículos disponibles para cada visita 
+programada. 
+RF3 — Registro de Inspecciones por Fase 
+Prioridad: Alta. 
+Descripción: El inspector debe poder registrar mediante un formulario digital los resultados de las fases del 10 
+%, 30 %, 70 % y 100 %, adjuntando certificados de cumplimiento. 
+RF4 — Geolocalización de Obras 
+Prioridad: Media. 
+Descripción: El sistema debe capturar las coordenadas geográficas (latitud/longitud) del proyecto para visualizar 
+su ubicación en un mapa interactivo y planificar rutas. 
+RF5 — Gestión de Pagos 
+Prioridad: Alta. 
+Descripción: El sistema debe calcular la cantidad a pagar según los metros cuadrados de la obra. 
+RF6 — Control de Paralizaciones de Obras 
+Prioridad: Baja. 
+Descripción: El sistema debe permitir el registro de paralizaciones de obra y gestionar la ampliación de plazos, 
+actualizando el cronograma si es aprobado. 
+RF7 — Reportes Ejecutivos 
+Prioridad: Media. 
+Descripción: El sistema debe generar informes en formato PDF con el historial de inspecciones y mostrar un 
+Dashboard con indicadores de gestión. 
+CONTEXTO DOCUMENTADO DE REQUISITOS NO FUNCIONALES 
+Fuente: Sección 3.2.2. 
+Tabla 4. Páginas impresas 30–31; páginas 45–46 del PDF. 
+Este bloque conserva restricciones del proyecto original para contextualizar 
+las historias y tareas técnicas. Se distingue del conjunto de requisitos 
+funcionales RF1–RF7. 
+PAGINA 2
+CP05 · Instrumento de juicio de expertos 2  
+RNF1 — Accesibilidad Móvil 
+Prioridad: Alta. 
+Descripción: El sistema debe contar con una interfaz responsiva que permita su uso fluido desde dispositivos 
+móviles para los inspectores en campo. 
+RNF2 — Seguridad de la Información 
+Prioridad: Alta. 
+Descripción: El acceso al sistema debe estar protegido mediante autenticación de usuarios y roles. La 
+comunicación de datos sensibles debe realizarse bajo protocolo HTTPS para garantizar la confidencialidad. 
+RNF3 — Mantenibilidad (ISO 25010) 
+Prioridad: Alta. 
+Descripción: La arquitectura del software debe cumplir con los estándares de modularidad y modificabilidad, 
+facilitando futuras actualizaciones. 
+RNF4 — Integridad de Datos 
+Prioridad: Alta. 
+Descripción: La base de datos debe garantizar la integridad transaccional (ACID) en el registro de inspecciones. 
+RNF5 — Interoperabilidad 
+Prioridad: Media. 
+Descripción: El sistema debe ser capaz de consumir APIs de las entidades externas CICI y CAE para la 
+obtención de información de los proyectos. 
+EQUIPO DOCUMENTADO EN LA TESIS 
+Fuente: Sección 3.1 Definición de roles. 
+Tabla 2. Páginas impresas 28–29; páginas 43–44 del PDF. 
+Product Owner: 
+Integrante: Ing. Richard Guerrero. 
+Responsabilidad: Propietario del proyecto, encargado de proporcionar los requisitos y retroalimentación. 
+Scrum Master: 
+Integrante: Mgs. Diego Trejo. 
+Responsabilidad: Encargado del seguimiento durante cada Sprint y asesoramiento. 
+Equipo de desarrollo: 
+Integrante: Ulcuango Juan. 
+Responsabilidad: Responsable del desarrollo del proyecto y cumplimiento de los requisitos. 
+Stakeholder: 
+Integrante: Mgs. Carpio Pineda. 
+Responsabilidad: Interesado del proyecto encargado de validar el cumplimiento de los procesos. 
+Observación documental: 
+Los nombres anteriores se conservan como aparecen en la tabla de roles. 
+La planificación contiene estimaciones de esfuerzo por tarea y fechas 
+de Sprints. Estas estimaciones no establecen por sí mismas la 
+disponibilidad semanal de cada integrante. 
+CONDICIONES DE LA COMPARACIÓN 
+El conjunto funcional común que se evaluará corresponde a RF1–RF7. 
+Los requisitos no funcionales documentados permiten reconocer el propósito 
+de las tareas técnicas de seguridad, accesibilidad, mantenibilidad, 
+integridad e interoperabilidad. Su presencia en una planificación no 
+constituye por sí misma una desviación del alcance. 
+Si estos requisitos no funcionales no se proporcionan al generador, 
+no deben utilizarse como exigencias adicionales de cobertura para 
+penalizar su resultado. Debe conservarse el registro de qué información 
+PAGINA 3
+CP05 · Instrumento de juicio de expertos 3  
+se introdujo efectivamente en el sistema. 
+CONDICIONES DE GENERACIÓN DEL PLAN DEL SISTEMA 
+Información proporcionada al generador: 
+- Nombre del proyecto. 
+- Requisitos funcionales RF1–RF7, con sus prioridades y descripciones. 
+- Equipo, disponibilidades y duración de Sprint indicados a continuación. 
+No se proporcionaron al generador las historias, el backlog ni la 
+planificación manual de la tesis. Tampoco se introdujo el bloque de 
+requisitos no funcionales, que se conserva únicamente como contexto 
+documental para la evaluación. 
+Product Owner: Richard Guerrero.  
+Disponibilidad asumida: 2 horas por semana. 
+Scrum Master: Diego Trejo. 
+Disponibilidad asumida: 2 horas por semana. 
+Desarrollador: Juan Sebastian Ulcuango Andrimba. 
+Identificado como “Ulcuango Juan” en la tabla de roles de la tesis. 
+Disponibilidad asumida: 10 horas por semana. 
+Duración configurada de cada Sprint: 2 semanas. 
+Capacidad de desarrollo: 20 horas por Sprint. 
+Las disponibilidades y la duración fija son supuestos exclusivos 
+de esta ejecución. No representan datos confirmados de la tesis 
+original ni deben atribuirse a su planificación manual. 
+Las fechas y estimaciones de la planificación original se conservan 
+en plan_tesis.docx, sin adaptarlas a estas condiciones. 

@@ -1,0 +1,108 @@
+{
+  "estado": "propuesta para revisión del usuario",
+  "seleccion": "intencional de dos casos con notas altas y uno de contraste",
+  "uso_media": "Solo ordenación para seleccionar; no nueva métrica de calidad",
+  "alcance": "Contrastar el juicio automatizado en estos tres casos, sin generalizar acuerdo a los 23",
+  "expertos": "No mostrar notas ni etiquetas alto/bajo antes de la valoración independiente",
+  "casos": [
+    {
+      "caso": "ESQUI-05",
+      "criterio": "Mayor media de las cuatro dimensiones del sistema en el conjunto principal.",
+      "puntuaciones": {
+        "sistema_Completitud": 0.7,
+        "sistema_Coherencia": 0.7,
+        "sistema_Claridad": 0.7,
+        "sistema_Verificabilidad": 0.7,
+        "manual_Completitud": 0.7,
+        "manual_Coherencia": 0.7,
+        "manual_Claridad": 0.7,
+        "manual_Verificabilidad": 0.7
+      },
+      "fuente": "C:\\Users\\sebastian\\Desktop\\tesis_srs\\evaluacion\\resultados\\ESQUI-05_20261130T092336374541Z\\resultados.json",
+      "copias_verificadas": {
+        "entrevista": {
+          "ruta": "C:\\Users\\sebastian\\Desktop\\tesis_srs\\evaluacion\\resultados\\ESQUI-05_20261130T092336374541Z\\entrevista_evaluado.txt",
+          "sha256_texto": "a25e270e15a17a7fd4d6187a20629c20c8c1533bcba050355d6642a4851280d0"
+        },
+        "manual": {
+          "ruta": "C:\\Users\\sebastian\\Desktop\\tesis_srs\\evaluacion\\resultados\\ESQUI-05_20261130T092336374541Z\\manual_evaluado.txt",
+          "sha256_texto": "ad53abc8bffec7b23e2ba36c4f50958a1b3f16f37b19d318ecd5c61e97fd0ab4"
+        },
+        "sistema": {
+          "ruta": "C:\\Users\\sebastian\\Desktop\\tesis_srs\\evaluacion\\resultados\\ESQUI-05_20261130T092336374541Z\\sistema_evaluado.txt",
+          "sha256_texto": "0effb3cc57ad986a0343b7845ac6db6961921f504a65e385a4c4f7eaf701134a"
+        }
+      },
+      "modelo": "gemma3:12b",
+      "rubrica": "RF-1.5",
+      "modalidad": "directa-2-prefijo-compartido",
+      "contexto": 40960
+    },
+    {
+      "caso": "SALON-13",
+      "criterio": "Mayor media del escenario salón; empatado en segundo lugar general. Diversidad de escenarios.",
+      "puntuaciones": {
+        "sistema_Completitud": 0.7,
+        "sistema_Coherencia": 0.7,
+        "sistema_Claridad": 0.6,
+        "sistema_Verificabilidad": 0.7,
+        "manual_Completitud": 0.7,
+        "manual_Coherencia": 0.7,
+        "manual_Claridad": 0.7,
+        "manual_Verificabilidad": 0.7
+      },
+      "fuente": "C:\\Users\\sebastian\\Desktop\\tesis_srs\\evaluacion\\resultados\\SALON-13_20261130T013114910098Z\\resultados.json",
+      "copias_verificadas": {
+        "entrevista": {
+          "ruta": "C:\\Users\\sebastian\\Desktop\\tesis_srs\\evaluacion\\resultados\\SALON-13_20261130T013114910098Z\\entrevista_evaluado.txt",
+          "sha256_texto": "e798d9db349ef38fb81ab454a0d1eea90ecba1085dd83f1bc7112943ae6ca486"
+        },
+        "manual": {
+          "ruta": "C:\\Users\\sebastian\\Desktop\\tesis_srs\\evaluacion\\resultados\\SALON-13_20261130T013114910098Z\\manual_evaluado.txt",
+          "sha256_texto": "2cd6b34f0b53d1ebd411aa7f023290a50f832e6e9adc907394b6a2e77e8f9fb4"
+        },
+        "sistema": {
+          "ruta": "C:\\Users\\sebastian\\Desktop\\tesis_srs\\evaluacion\\resultados\\SALON-13_20261130T013114910098Z\\sistema_evaluado.txt",
+          "sha256_texto": "7b5f97e64cde784cd9ef29d7e4e1f3f9f8082c1eef5e66fded18861e4588c229"
+        }
+      },
+      "modelo": "gemma3:12b",
+      "rubrica": "RF-1.5",
+      "modalidad": "directa-2-prefijo-compartido",
+      "contexto": 32768
+    },
+    {
+      "caso": "SALON-11",
+      "criterio": "Menor media del sistema en el conjunto principal; caso de contraste.",
+      "puntuaciones": {
+        "sistema_Completitud": 0.3,
+        "sistema_Coherencia": 0.4,
+        "sistema_Claridad": 0.3,
+        "sistema_Verificabilidad": 0.4,
+        "manual_Completitud": 0.7,
+        "manual_Coherencia": 0.7,
+        "manual_Claridad": 0.7,
+        "manual_Verificabilidad": 0.7
+      },
+      "fuente": "C:\\Users\\sebastian\\Desktop\\tesis_srs\\evaluacion\\resultados\\SALON-11_20261129T214458287054Z\\resultados.json",
+      "copias_verificadas": {
+        "entrevista": {
+          "ruta": "C:\\Users\\sebastian\\Desktop\\tesis_srs\\evaluacion\\resultados\\SALON-11_20261129T214458287054Z\\entrevista_evaluado.txt",
+          "sha256_texto": "374d4fbf2e9b155afc7069beac8e5278d2c3c045ff9f9460e4e7ca6ff4aeca4e"
+        },
+        "manual": {
+          "ruta": "C:\\Users\\sebastian\\Desktop\\tesis_srs\\evaluacion\\resultados\\SALON-11_20261129T214458287054Z\\manual_evaluado.txt",
+          "sha256_texto": "d16f78c4d5dbedc1b9e9224988cdae2af467d245c50f6af9651399ff4fffe163"
+        },
+        "sistema": {
+          "ruta": "C:\\Users\\sebastian\\Desktop\\tesis_srs\\evaluacion\\resultados\\SALON-11_20261129T214458287054Z\\sistema_evaluado.txt",
+          "sha256_texto": "00fcbb541e25024cd128e19455c41fc189f3b8ed79ccc9209377524f1e0f3366"
+        }
+      },
+      "modelo": "gemma3:12b",
+      "rubrica": "RF-1.5",
+      "modalidad": "directa-2-prefijo-compartido",
+      "contexto": 32768
+    }
+  ]
+}

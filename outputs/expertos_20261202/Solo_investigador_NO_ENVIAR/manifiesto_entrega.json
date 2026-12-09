@@ -1,0 +1,702 @@
+[
+  {
+    "archivo": "Fuentes_consulta\\00_Procedencia_materiales.docx",
+    "sha256": "86448382adb2382a96ff975b25474d65fbef3e2d46a72085f362d636527604cd",
+    "bytes": 40103
+  },
+  {
+    "archivo": "Fuentes_consulta\\00_Procedencia_materiales.pdf",
+    "sha256": "27621e96132e84b4aaf93156529444398997e71b94e8a1f77261cb9c6bbbf135",
+    "bytes": 120673
+  },
+  {
+    "archivo": "Fuentes_consulta\\Copias_exactas_evaluadas\\ESQUI-05\\Entrevista.txt",
+    "sha256": "b0283ed7efbbd3b9b2880bd0d3d78744f3bf02e2079953aa234f3fd2f446485c",
+    "bytes": 12770
+  },
+  {
+    "archivo": "Fuentes_consulta\\Copias_exactas_evaluadas\\ESQUI-05\\Referencia.txt",
+    "sha256": "ac762f6c03b13503da8583187d615ccc39205f8e9344003b02536f11bc8834ff",
+    "bytes": 5170
+  },
+  {
+    "archivo": "Fuentes_consulta\\Copias_exactas_evaluadas\\ESQUI-05\\Sistema.txt",
+    "sha256": "48774582219b0549a5663282740a3365bd1ea86d73d6196ecbdc6526e8a9acf5",
+    "bytes": 2455
+  },
+  {
+    "archivo": "Fuentes_consulta\\Copias_exactas_evaluadas\\SALON-11\\Entrevista.txt",
+    "sha256": "c7afd724586e5b2c88668eb920cac832eb7b7070c6729db12a6b4399304606d9",
+    "bytes": 10367
+  },
+  {
+    "archivo": "Fuentes_consulta\\Copias_exactas_evaluadas\\SALON-11\\Referencia.txt",
+    "sha256": "583b096dc2532e7fe6ba7be692657b717fbe337a8424b3a49309ae58f1c773e4",
+    "bytes": 13260
+  },
+  {
+    "archivo": "Fuentes_consulta\\Copias_exactas_evaluadas\\SALON-11\\Sistema.txt",
+    "sha256": "33356199dc45bfa94d2f89204de951b19f0c47e5ee33bdcc7bb69294fc5fd9d3",
+    "bytes": 27078
+  },
+  {
+    "archivo": "Fuentes_consulta\\Copias_exactas_evaluadas\\SALON-13\\Entrevista.txt",
+    "sha256": "77f4500a03668f3235c37893622cb293f60d9eaf85f1f1553cc635f7e6a4fa15",
+    "bytes": 10802
+  },
+  {
+    "archivo": "Fuentes_consulta\\Copias_exactas_evaluadas\\SALON-13\\Referencia.txt",
+    "sha256": "f688f4cd0a531d2d7692119b2fd1214ce85a118e4f41aa4b190972b347a9364e",
+    "bytes": 8432
+  },
+  {
+    "archivo": "Fuentes_consulta\\Copias_exactas_evaluadas\\SALON-13\\Sistema.txt",
+    "sha256": "df9883722204f2196ea0d6710f64aeee23f7d6d90278676339c1c17935d69aaa",
+    "bytes": 4608
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\00_LEEME.txt",
+    "sha256": "8e9c5fc703431afce90c3ac74fa8040bb633a44dc4dcc90e52113d5adfe4a551",
+    "bytes": 4395
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\esqui\\entrevistas\\ESQUI-01.txt",
+    "sha256": "6c9dbc65383204aac4eb318223f9286b7ea11a7239346ba00afb88867bb593cc",
+    "bytes": 23429
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\esqui\\entrevistas\\ESQUI-02.txt",
+    "sha256": "2596b6bc1fc5f23ddbb42bd3c64ad80683100e085622e71fd3053fbffdacfc97",
+    "bytes": 9522
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\esqui\\entrevistas\\ESQUI-03.txt",
+    "sha256": "90b29a97b3a4dac70a032b260e5b71a4ace57545e1394aabaa5ce2ee551ce9a1",
+    "bytes": 7408
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\esqui\\entrevistas\\ESQUI-04.txt",
+    "sha256": "391baa4e8b33acc665dc2c6360059699877d20bb2ccdeec413af2d373341ff78",
+    "bytes": 6189
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\esqui\\entrevistas\\ESQUI-05.txt",
+    "sha256": "831315a8051f05db79da926edccf5b78fe8fe76d6edecb8f5b16488282de13e4",
+    "bytes": 10619
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\esqui\\entrevistas\\ESQUI-06.txt",
+    "sha256": "04c037dbc7534d67c0e261f17a8da9c9068053a5b3e5580962b55b38fc325757",
+    "bytes": 6443
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\esqui\\entrevistas\\ESQUI-07.txt",
+    "sha256": "cdb466e05d1c106add7487c720706342acc4709c9b9982a4566bb24700cd6215",
+    "bytes": 7854
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\esqui\\entrevistas\\ESQUI-08.txt",
+    "sha256": "3dde403b55a88eebd759879a62a1e72fce0e0dcad91e26a293b3cbae4a357cb5",
+    "bytes": 9266
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\esqui\\entrevistas\\ESQUI-09.txt",
+    "sha256": "9f7c8ec6f2441344facc456b71cfbc9bf8b6095ff551170963a043471350335b",
+    "bytes": 19855
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\esqui\\entrevistas\\ESQUI-10.txt",
+    "sha256": "469d958b0b8e531269d4dde876d9ab59de20919b43ff942e505a970098b34cd3",
+    "bytes": 14504
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\esqui\\entrevistas\\ESQUI-11.txt",
+    "sha256": "91753931e43e0a43becff398041fbbeeb8da659bf0d6e9aa8638be0dfe5c534f",
+    "bytes": 11923
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\esqui\\entrevistas\\ESQUI-12.txt",
+    "sha256": "6cca326f84513743229831abe7c5564b69db73692f94de40bb16589e6d48a960",
+    "bytes": 8308
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\esqui\\entrevistas\\ESQUI-13.txt",
+    "sha256": "47fdcf626e10c8975e9cc74f8d8e3afaba7772fc0044f3cc48fa4a2f647c8cad",
+    "bytes": 10630
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\esqui\\entrevistas\\ESQUI-14.txt",
+    "sha256": "7c646e1fe16df08614e69e2a7c2d080ca1175d6f44c7851d0083aea1f2817bf3",
+    "bytes": 16263
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\esqui\\entrevistas\\ESQUI-15.txt",
+    "sha256": "cb87a4d3e54cc52e044f43b2b04da316004cea0ee902df60d90983f4a743ab8c",
+    "bytes": 8353
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\esqui\\entrevistas\\ESQUI-16.txt",
+    "sha256": "774f1db95dee6b50798ef886ffd90ba2bb1a2436cb2969cb605c893532847ba4",
+    "bytes": 11181
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\esqui\\entrevistas\\ESQUI-17.txt",
+    "sha256": "3eaeb82a2f4287b5a6c1b349dcae86836374a25a0ad4a2cfdb91944ef6408a5b",
+    "bytes": 5887
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\esqui\\entrevistas\\ESQUI-18.txt",
+    "sha256": "b18044b72c4223327106249d45dde0856e78684ac02979fd0586d1548f28da14",
+    "bytes": 11356
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\esqui\\referencias_por_entrevista\\00_INDICE.txt",
+    "sha256": "021a1b73ff44daa18b017c60bbb5806bb80b667e85cc7e1f08c168f768facdf2",
+    "bytes": 2909
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\esqui\\referencias_por_entrevista\\ESQUI-01_RF_referencia.txt",
+    "sha256": "691679de3ea45ee05d0eb83a2d0698ed98183ecb519cd7c3df29b68abff42dca",
+    "bytes": 10067
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\esqui\\referencias_por_entrevista\\ESQUI-02_RF_referencia.txt",
+    "sha256": "0275fc86d217bf114d1d5ff3faf7ab42dcd1cb1d6943293edb1ad7f690e61a5c",
+    "bytes": 4916
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\esqui\\referencias_por_entrevista\\ESQUI-03_RF_referencia.txt",
+    "sha256": "6737bff0a33852390d3369245aa40021cc98d035df79c2c56c6bf9dd09fe7973",
+    "bytes": 4440
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\esqui\\referencias_por_entrevista\\ESQUI-04_RF_referencia.txt",
+    "sha256": "25594b63b7315a0260751a1e2323986906f14249e0b9239c32bb3aca3f195b03",
+    "bytes": 4322
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\esqui\\referencias_por_entrevista\\ESQUI-05_RF_referencia.txt",
+    "sha256": "47f29231b7ad1c3d7b3ee563d2b989e53db9130f0ed520670ed54a259ed89a0c",
+    "bytes": 4745
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\esqui\\referencias_por_entrevista\\ESQUI-06_RF_referencia.txt",
+    "sha256": "e6cb9f2ff16d339efde59ecfe0f937050445a4eed6766e952543605fbb678ed1",
+    "bytes": 4979
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\esqui\\referencias_por_entrevista\\ESQUI-07_RF_referencia.txt",
+    "sha256": "851acc187d5114356e2e2a29adef49b87e333eba107894f7cc93cb9e7a89a67f",
+    "bytes": 4802
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\esqui\\referencias_por_entrevista\\ESQUI-08_RF_referencia.txt",
+    "sha256": "f5ffb4b71605b66c07fb8f4c9b86e6e155b70a3b1a3f29e91faa34c984cc1950",
+    "bytes": 5820
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\esqui\\referencias_por_entrevista\\ESQUI-09_RF_referencia.txt",
+    "sha256": "fb4108b51516def0e80f0eff89e25e870e150480971fc1140d20ed8da7a2bf78",
+    "bytes": 7095
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\esqui\\referencias_por_entrevista\\ESQUI-10_RF_referencia.txt",
+    "sha256": "8808015c5953f7dc66be46dee05800086d156e9c9faee9961555cb06289a6427",
+    "bytes": 7710
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\esqui\\referencias_por_entrevista\\ESQUI-11_RF_referencia.txt",
+    "sha256": "4a88f3e5813ea7adaa874d8ed19d0ddc8fc4e04f9eeb2a4d255e2f223049bb4b",
+    "bytes": 5905
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\esqui\\referencias_por_entrevista\\ESQUI-12_RF_referencia.txt",
+    "sha256": "a45a1e6328970f02ea81a84685be7fe6d676a5ba152cda853151b302f19156e6",
+    "bytes": 5333
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\esqui\\referencias_por_entrevista\\ESQUI-13_RF_referencia.txt",
+    "sha256": "a9f72a58e0e63001c71a194f5519067a0ba969a0cde5b057987b5cfdd3e80a39",
+    "bytes": 6162
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\esqui\\referencias_por_entrevista\\ESQUI-14_RF_referencia.txt",
+    "sha256": "0c0ea04de411791966585fcb3b1896170848743f5344813bcd516484e4e6810c",
+    "bytes": 5973
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\esqui\\referencias_por_entrevista\\ESQUI-15_RF_referencia.txt",
+    "sha256": "d26e22a7fe26b8b2ea3ddea5bdebe143458825d873c42f09cdc65c0e036d7744",
+    "bytes": 3668
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\esqui\\referencias_por_entrevista\\ESQUI-16_RF_referencia.txt",
+    "sha256": "ef12b9d64c27f9df52deac19f59399599b869b0e4296bc77558a374285731758",
+    "bytes": 6627
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\esqui\\referencias_por_entrevista\\ESQUI-17_RF_referencia.txt",
+    "sha256": "cf7e63fe69d53c20198ede98a37d39c930c9bc7e2c8e70b518476fda44e8f9b7",
+    "bytes": 5322
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\esqui\\referencias_por_entrevista\\ESQUI-18_RF_referencia.txt",
+    "sha256": "5ae4831374f9d3c641e771f05a88361204bef578cc277e95d036a61b0f910ba1",
+    "bytes": 4914
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\esqui\\referencias_por_entrevista\\verificacion_separacion.json",
+    "sha256": "4f9df193ad845ef0cb20634078eb8df11007258d3e25ad63eb4d4576baf4c4cc",
+    "bytes": 3962
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\esqui\\requisitos_funcionales.txt",
+    "sha256": "325f689f1c469609a2038c4dd23b15bce7fc2552950fa500506e68829cb9e751",
+    "bytes": 95872
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\fuentes_y_verificacion.json",
+    "sha256": "2405ba8ba644f9b62387134ab92e6926ae615f8caf1f071bec7fea46f1cda500",
+    "bytes": 22345
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\INDICE.txt",
+    "sha256": "88e78a357d4fe84d6d5ffbd2ad6c68fc68c9bcb4274dc2f8922d4ff90e35df2a",
+    "bytes": 9265
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\salon\\entrevistas\\SALON-01.txt",
+    "sha256": "ba735f3ae11efb6ddd44a1092d8ec247905bd7f2fb3abe8e70f084809b349b1b",
+    "bytes": 9231
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\salon\\entrevistas\\SALON-02.txt",
+    "sha256": "0b2ead150aafe9d90b29f346c9b264cb7a7cfcb942e0bd0b07e24f69ee43ffb7",
+    "bytes": 11019
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\salon\\entrevistas\\SALON-03.txt",
+    "sha256": "96d1ac34585030266b4d757ad697e30661ba58fa08c1c427f7520381b9ca0728",
+    "bytes": 9832
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\salon\\entrevistas\\SALON-04.txt",
+    "sha256": "e0285609e418fcc6b0b4bd3773c4fcee5abc7ae39437455b7506e80487911a94",
+    "bytes": 24441
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\salon\\entrevistas\\SALON-05.txt",
+    "sha256": "e54db5724a1c6fddff92e3f6ec6cb32f965f8ee1e04cbaa47e77b8e4c89a2342",
+    "bytes": 13117
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\salon\\entrevistas\\SALON-06.txt",
+    "sha256": "76c9658fbbc7161cb408e447c45ddf94146b73ec56b451425caaf13d55f51cb8",
+    "bytes": 5826
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\salon\\entrevistas\\SALON-07.txt",
+    "sha256": "2ac6bf1fa88c442aabcf75088405aa078dbee39e7d56491bfc7246f296cf726a",
+    "bytes": 8594
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\salon\\entrevistas\\SALON-08.txt",
+    "sha256": "1fff81c48441ee2e8063459be9454aa1672f785ac271c76f3b8cbaf259d06b4c",
+    "bytes": 5187
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\salon\\entrevistas\\SALON-09.txt",
+    "sha256": "76bb9298f62bf0470f0f01a86166a7567213b99c8d93eaf3d88c529db924974c",
+    "bytes": 7415
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\salon\\entrevistas\\SALON-10.txt",
+    "sha256": "347d1908c751b7ead945703534f1a9758b28456eaa31348cef68a7e32e08f4c9",
+    "bytes": 6195
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\salon\\entrevistas\\SALON-11.txt",
+    "sha256": "e3e09fa3e8c258fbbdcb339b2322a250882d0d25a749bdfeff7fb075f5e3a3c5",
+    "bytes": 8881
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\salon\\entrevistas\\SALON-12.txt",
+    "sha256": "0f28e317ec5aa18b40255141d89e0bfce6cfb27d6fc194902a350938e3286085",
+    "bytes": 14748
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\salon\\entrevistas\\SALON-13.txt",
+    "sha256": "7b67816da978768e16d71981fb469a3e64ab5aa57831b661b2d529c18d0ef111",
+    "bytes": 9342
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\salon\\entrevistas\\SALON-14.txt",
+    "sha256": "3a7a3166ead80ee32cdb9816af0c14705ea449ad33a77c8c0cebaa752d93f067",
+    "bytes": 10204
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\salon\\entrevistas\\SALON-15.txt",
+    "sha256": "48b1dab06cd5a2618421ccb1b48582baa9f774233e071ab5c9a53e1be87bbd93",
+    "bytes": 19578
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\salon\\referencias_por_entrevista\\00_INDICE.txt",
+    "sha256": "5bbbc4805148aea95ccf5a45aabf411630b7d562af544ef49809bf68093ee462",
+    "bytes": 1572
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\salon\\referencias_por_entrevista\\SALON-01_RF_referencia.txt",
+    "sha256": "98a6464b07283fa78480f1bd809c417ab80cd435166b2666acda9cc05e63f317",
+    "bytes": 4445
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\salon\\referencias_por_entrevista\\SALON-02_RF_referencia.txt",
+    "sha256": "6a53da2b411a30d46dad74b81aa5bd7d1907fbf051700ddd181c26324a66009d",
+    "bytes": 9150
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\salon\\referencias_por_entrevista\\SALON-03_RF_referencia.txt",
+    "sha256": "fb428cdb6ac9fad6a9be5147cd29bbbd83b8ed63feca17615c28c1f5b1c8b720",
+    "bytes": 5689
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\salon\\referencias_por_entrevista\\SALON-04_RF_referencia.txt",
+    "sha256": "36dbda73fcd8e9b102b6a85f224e7a0cd93dc817b8c31d5226707d5ee0043b25",
+    "bytes": 21474
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\salon\\referencias_por_entrevista\\SALON-05_RF_referencia.txt",
+    "sha256": "5d14c553ff515f811450f2ebaf26f5c7c2ee1113ef775508d04ca71fef544d5d",
+    "bytes": 7744
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\salon\\referencias_por_entrevista\\SALON-06_RF_referencia.txt",
+    "sha256": "485e81890ecb489f1ced230e316c4c67f8eed1b4fef0e2cff065b846cb2766e6",
+    "bytes": 5646
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\salon\\referencias_por_entrevista\\SALON-07_RF_referencia.txt",
+    "sha256": "192e5e5140ae90d9fcfc0d1f8b3f9a7e334712c7d209366fc705f418578363cc",
+    "bytes": 6060
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\salon\\referencias_por_entrevista\\SALON-08_RF_referencia.txt",
+    "sha256": "839dd9598e81bbb3a89dd4cba3d5d634a5c3b7a9ee272170a20183f115129bfd",
+    "bytes": 6024
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\salon\\referencias_por_entrevista\\SALON-09_RF_referencia.txt",
+    "sha256": "4997ad051c836f00be1e4188de5b469cf2830e5b99f9fab92da03fb86cfc49f7",
+    "bytes": 6970
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\salon\\referencias_por_entrevista\\SALON-10_RF_referencia.txt",
+    "sha256": "df278daee5ea16461be5d593f8dbb8d1782f8687327162be5834af8a4ffda648",
+    "bytes": 6133
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\salon\\referencias_por_entrevista\\SALON-11_RF_referencia.txt",
+    "sha256": "33f2b52f9e9ae7cba9a22f3a35b48d6d17a3a05b0d1ad5b74f2fe40370de10a8",
+    "bytes": 11039
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\salon\\referencias_por_entrevista\\SALON-12_RF_referencia.txt",
+    "sha256": "b8d6eb3555c6fa716a328bfcd742127c2d579f09574523ce8a5a2d5892b535c9",
+    "bytes": 22647
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\salon\\referencias_por_entrevista\\SALON-13_RF_referencia.txt",
+    "sha256": "a4657253cc31f4b4347b07a8109e10bd0d757092b995c7d02af6251834240730",
+    "bytes": 7534
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\salon\\referencias_por_entrevista\\SALON-14_RF_referencia.txt",
+    "sha256": "e4f9cfaea65eb1fd884435d28141cd5d106deaaabed1a3827c3b1521b5f796cc",
+    "bytes": 5816
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\salon\\referencias_por_entrevista\\SALON-15_RF_referencia.txt",
+    "sha256": "01959b62c5d06e06c03c73098a7c3f127c9da546514327cec2f8f9e37db932e0",
+    "bytes": 48775
+  },
+  {
+    "archivo": "Fuentes_consulta\\Derivados_organizados\\salon\\requisitos_funcionales.txt",
+    "sha256": "d7ac99ab9bedb7f01fd906abbfdfc0c3fcdda42f01d92a6f42454ce8eb7e6f57",
+    "bytes": 168194
+  },
+  {
+    "archivo": "Fuentes_consulta\\LLMREI_articulo_original.pdf",
+    "sha256": "9f62e1706342ce5fd0b6e27ec409283042a6b5231496272e3b9896584ee21323",
+    "bytes": 382648
+  },
+  {
+    "archivo": "Fuentes_consulta\\manifiesto_copias_evaluadas.json",
+    "sha256": "587073c6aab9555e65407eb0d032d064e66b12231769e971d99f7a641a209169",
+    "bytes": 1842
+  },
+  {
+    "archivo": "Fuentes_consulta\\referencias.bib",
+    "sha256": "c48a904c2d0f9a2a31e00a50689d09abc9db1be7e7c5f9460689d2fd0e0a1088",
+    "bytes": 655
+  },
+  {
+    "archivo": "Fuentes_consulta\\Zenodo_original_v2\\Evaluation_Plots.ipynb",
+    "sha256": "2977d7cf39e51b1ffef87d109502bf3e779855420196c96623cf311bf138a5f2",
+    "bytes": 50662
+  },
+  {
+    "archivo": "Fuentes_consulta\\Zenodo_original_v2\\long_prompt.txt",
+    "sha256": "6c341ba858d52762c9099f51d000d079388c79e33e578bbf38584036a783637e",
+    "bytes": 5660
+  },
+  {
+    "archivo": "Fuentes_consulta\\Zenodo_original_v2\\registro_zenodo.json",
+    "sha256": "2adb013248f42b916f7df915281a71676a91a05113f4a73c2e125be703479a97",
+    "bytes": 7513
+  },
+  {
+    "archivo": "Fuentes_consulta\\Zenodo_original_v2\\requirements.csv",
+    "sha256": "e2dae69170af03807ac43b636f20b064f3eec4bda6522e98eed0ce057c762832",
+    "bytes": 2026
+  },
+  {
+    "archivo": "Fuentes_consulta\\Zenodo_original_v2\\RQ1_data.csv",
+    "sha256": "5357b7a7825aad073a70a58a78fa675e0feaf1669f162700063af10c6bd25aa8",
+    "bytes": 10750
+  },
+  {
+    "archivo": "Fuentes_consulta\\Zenodo_original_v2\\RQ2_data.csv",
+    "sha256": "b94fb24caa0074c33d0b2760baae9b17b122b3540127cef7a13566737b559d21",
+    "bytes": 4866
+  },
+  {
+    "archivo": "Fuentes_consulta\\Zenodo_original_v2\\short_prompt.txt",
+    "sha256": "2c5d60f26321959f9b717c90603453163dcc67d293452cf079950f3a30c0c45c",
+    "bytes": 362
+  },
+  {
+    "archivo": "Fuentes_consulta\\Zenodo_original_v2\\verificacion_descarga.json",
+    "sha256": "ff9b1056613397cd641ca893866f6c4a3f6dada2ea60a7f410e2b225e5ce545a",
+    "bytes": 1057
+  },
+  {
+    "archivo": "LEEME.txt",
+    "sha256": "83afb2f5d454c18fef21df5eefc36f2497afce3987d4ca190d55771ab37ea59a",
+    "bytes": 891
+  },
+  {
+    "archivo": "Para_el_experto\\00_Consentimiento_informado.docx",
+    "sha256": "160dc494d3c82894b2624ade8b745ba2d325ab1ea60192db744204d76ba812a8",
+    "bytes": 39518
+  },
+  {
+    "archivo": "Para_el_experto\\00_Consentimiento_informado.pdf",
+    "sha256": "b017b9a8b50d301c05e225cbaed6c283932bdb83fc08c7e93688b9ec09747251",
+    "bytes": 110206
+  },
+  {
+    "archivo": "Para_el_experto\\01_Guia_evaluacion.docx",
+    "sha256": "2a00bfa37c0221eba219e40b84ba3a76551eb7acb8bff2aa6c0409bbe7b8979d",
+    "bytes": 40686
+  },
+  {
+    "archivo": "Para_el_experto\\01_Guia_evaluacion.pdf",
+    "sha256": "360135b0b226e2cd366755a9237024b4b68618dea228bf6d12cbf04b366b397f",
+    "bytes": 145972
+  },
+  {
+    "archivo": "Para_el_experto\\02_Condiciones_y_rubrica.docx",
+    "sha256": "d677cdc9df6b2e65a6182468c2b47d1314610c814cbbde7a11889fca88e04c9e",
+    "bytes": 40754
+  },
+  {
+    "archivo": "Para_el_experto\\02_Condiciones_y_rubrica.pdf",
+    "sha256": "e8e25757734030538c9d55beb48518ece37702e769cfb2fdd66c777a2b165599",
+    "bytes": 119704
+  },
+  {
+    "archivo": "Para_el_experto\\05_Matriz_juicio_expertos.xlsx",
+    "sha256": "bda7c3a97d453590ccd21565a3b0cd97bee41669629784affa9f33e68c468a83",
+    "bytes": 13887
+  },
+  {
+    "archivo": "Para_el_experto\\Casos\\ESQUI-05\\01_Entrevista.docx",
+    "sha256": "78cfa65df3e13b664d8a47708e937390c92317ca1985e2e213186359883d2cad",
+    "bytes": 42511
+  },
+  {
+    "archivo": "Para_el_experto\\Casos\\ESQUI-05\\01_Entrevista.pdf",
+    "sha256": "6c39fe17a24b99a219f6e2d830597455495c77cff74ff23debcd79a9c4ca2ec0",
+    "bytes": 99190
+  },
+  {
+    "archivo": "Para_el_experto\\Casos\\ESQUI-05\\01_Entrevista.txt",
+    "sha256": "b0283ed7efbbd3b9b2880bd0d3d78744f3bf02e2079953aa234f3fd2f446485c",
+    "bytes": 12770
+  },
+  {
+    "archivo": "Para_el_experto\\Casos\\ESQUI-05\\02_Documento_A.docx",
+    "sha256": "482dad66bd773b3f475447cdd6bc46df7331ff826a733b613348f7ddab20a64b",
+    "bytes": 39212
+  },
+  {
+    "archivo": "Para_el_experto\\Casos\\ESQUI-05\\02_Documento_A.pdf",
+    "sha256": "987950eb5a912ac1d9f61eb716526c89f8c782647610fab961cd05f9a2210cef",
+    "bytes": 86361
+  },
+  {
+    "archivo": "Para_el_experto\\Casos\\ESQUI-05\\02_Documento_A.txt",
+    "sha256": "48774582219b0549a5663282740a3365bd1ea86d73d6196ecbdc6526e8a9acf5",
+    "bytes": 2455
+  },
+  {
+    "archivo": "Para_el_experto\\Casos\\ESQUI-05\\03_Documento_B.docx",
+    "sha256": "882208ef2eeb289af6d904e036212492230babaf9c9aba073e2e5f416133f1b5",
+    "bytes": 40373
+  },
+  {
+    "archivo": "Para_el_experto\\Casos\\ESQUI-05\\03_Documento_B.pdf",
+    "sha256": "fd89e399677ac089bf68bb534b0ae80e45100a62f59c4d31c0cb30fa33021208",
+    "bytes": 124491
+  },
+  {
+    "archivo": "Para_el_experto\\Casos\\ESQUI-05\\03_Documento_B.txt",
+    "sha256": "ac762f6c03b13503da8583187d615ccc39205f8e9344003b02536f11bc8834ff",
+    "bytes": 5170
+  },
+  {
+    "archivo": "Para_el_experto\\Casos\\SALON-11\\01_Entrevista.docx",
+    "sha256": "9f33fc774990a648f3e0bb968fd052b3fd66ab454b4cc3f503962669f8145462",
+    "bytes": 41822
+  },
+  {
+    "archivo": "Para_el_experto\\Casos\\SALON-11\\01_Entrevista.pdf",
+    "sha256": "acd8604cf7035fe178caaef058ed1a74ce84446818c230e30ab44e21b11ead14",
+    "bytes": 94751
+  },
+  {
+    "archivo": "Para_el_experto\\Casos\\SALON-11\\01_Entrevista.txt",
+    "sha256": "c7afd724586e5b2c88668eb920cac832eb7b7070c6729db12a6b4399304606d9",
+    "bytes": 10367
+  },
+  {
+    "archivo": "Para_el_experto\\Casos\\SALON-11\\02_Documento_A.docx",
+    "sha256": "1c6e1d2f558f7f00fa6cd444eaba2497bd478542a960eb2807734aff0a86187f",
+    "bytes": 41838
+  },
+  {
+    "archivo": "Para_el_experto\\Casos\\SALON-11\\02_Documento_A.pdf",
+    "sha256": "86e1ea8488dc21448fd5a7dde5354fde82fac91ff247e90abdf83afef8db3831",
+    "bytes": 172707
+  },
+  {
+    "archivo": "Para_el_experto\\Casos\\SALON-11\\02_Documento_A.txt",
+    "sha256": "33356199dc45bfa94d2f89204de951b19f0c47e5ee33bdcc7bb69294fc5fd9d3",
+    "bytes": 27078
+  },
+  {
+    "archivo": "Para_el_experto\\Casos\\SALON-11\\03_Documento_B.docx",
+    "sha256": "75c435e5c12903fa160f6eed8150fe26a76b519c1057cba4a4c24f95e62e383d",
+    "bytes": 41094
+  },
+  {
+    "archivo": "Para_el_experto\\Casos\\SALON-11\\03_Documento_B.pdf",
+    "sha256": "c375bc30f2e5ef891d7f89b8862b171ac3be8db27f5d81318a16f4cc199e5d52",
+    "bytes": 130590
+  },
+  {
+    "archivo": "Para_el_experto\\Casos\\SALON-11\\03_Documento_B.txt",
+    "sha256": "583b096dc2532e7fe6ba7be692657b717fbe337a8424b3a49309ae58f1c773e4",
+    "bytes": 13260
+  },
+  {
+    "archivo": "Para_el_experto\\Casos\\SALON-13\\01_Entrevista.docx",
+    "sha256": "1245a6c71f485816516756fbbde680524074a9e2f1930673249262eaef09bfbe",
+    "bytes": 42214
+  },
+  {
+    "archivo": "Para_el_experto\\Casos\\SALON-13\\01_Entrevista.pdf",
+    "sha256": "7d7730219ca66a5359dc0468209fc5539991c8369cac3f99b32eef40759d51d7",
+    "bytes": 97271
+  },
+  {
+    "archivo": "Para_el_experto\\Casos\\SALON-13\\01_Entrevista.txt",
+    "sha256": "77f4500a03668f3235c37893622cb293f60d9eaf85f1f1553cc635f7e6a4fa15",
+    "bytes": 10802
+  },
+  {
+    "archivo": "Para_el_experto\\Casos\\SALON-13\\02_Documento_A.docx",
+    "sha256": "b21e1ee99bde0bc2011cfdc7db76e18f4e06b59c53eec9049e3821cc0cb7e56f",
+    "bytes": 40843
+  },
+  {
+    "archivo": "Para_el_experto\\Casos\\SALON-13\\02_Documento_A.pdf",
+    "sha256": "ac53c3ef9b3c6dc35e3e770c328d74a20b05adc9a6c1727082afb5851dc5e2d8",
+    "bytes": 127345
+  },
+  {
+    "archivo": "Para_el_experto\\Casos\\SALON-13\\02_Documento_A.txt",
+    "sha256": "f688f4cd0a531d2d7692119b2fd1214ce85a118e4f41aa4b190972b347a9364e",
+    "bytes": 8432
+  },
+  {
+    "archivo": "Para_el_experto\\Casos\\SALON-13\\03_Documento_B.docx",
+    "sha256": "b2960c4f022cc0b278114a82315421d3471e7f9a91cee57f7e898a920308bf85",
+    "bytes": 39944
+  },
+  {
+    "archivo": "Para_el_experto\\Casos\\SALON-13\\03_Documento_B.pdf",
+    "sha256": "ace83bf8dfac8d06bbaf7efff41bce8522b2563a9850688a0b256432dc755077",
+    "bytes": 90667
+  },
+  {
+    "archivo": "Para_el_experto\\Casos\\SALON-13\\03_Documento_B.txt",
+    "sha256": "df9883722204f2196ea0d6710f64aeee23f7d6d90278676339c1c17935d69aaa",
+    "bytes": 4608
+  },
+  {
+    "archivo": "Para_el_experto\\LEER_PRIMERO.txt",
+    "sha256": "0ab13767c64266456a9636e6f04a40b59afcea484dbb0e65b3bc4179b50f35ae",
+    "bytes": 631
+  },
+  {
+    "archivo": "Solo_investigador_NO_ENVIAR\\00_Protocolo_y_seleccion.docx",
+    "sha256": "8f5cd9eac526de77b3456a48933efa21f80a349c90b6216d92acc3be45e685ff",
+    "bytes": 40922
+  },
+  {
+    "archivo": "Solo_investigador_NO_ENVIAR\\00_Protocolo_y_seleccion.pdf",
+    "sha256": "8688fff5a38859338b735f0d13d4085ffff11f09466c93548e60cbdc4e25ccb6",
+    "bytes": 137818
+  },
+  {
+    "archivo": "Solo_investigador_NO_ENVIAR\\manifiesto_copias.json",
+    "sha256": "05ade89dd0d6e2e950370653ccf14df2a689ddf00e3d2a463ab86adc5b285f79",
+    "bytes": 3090
+  },
+  {
+    "archivo": "Solo_investigador_NO_ENVIAR\\Resultados_DeepEval\\ESQUI-05\\resultados.json",
+    "sha256": "eb9d74af7a5ef410b116ebd26b5a0dbd0f2c32f806f66f1854bbce5322aa19d3",
+    "bytes": 132135
+  },
+  {
+    "archivo": "Solo_investigador_NO_ENVIAR\\Resultados_DeepEval\\SALON-11\\resultados.json",
+    "sha256": "c33274400bc4940af78f054b9074fe6e19cb4f9bf09b0dfcf430bdecc7b41a76",
+    "bytes": 134358
+  },
+  {
+    "archivo": "Solo_investigador_NO_ENVIAR\\Resultados_DeepEval\\SALON-13\\resultados.json",
+    "sha256": "2db9aa930c4e8745b602d9a02cb2b1c513eef0a7b3592f54f204f936b8ce72f6",
+    "bytes": 120810
+  },
+  {
+    "archivo": "Solo_investigador_NO_ENVIAR\\seleccion_y_resultados_automatizados.json",
+    "sha256": "7567db9b95cdaa0ae0be83589c0d6e44c29dbbf28d0642e9a6eb4f9135f848d4",
+    "bytes": 5513
+  },
+  {
+    "archivo": "zenodo_metadata.json",
+    "sha256": "2adb013248f42b916f7df915281a71676a91a05113f4a73c2e125be703479a97",
+    "bytes": 7513
+  }
+]

@@ -1,0 +1,23 @@
+3.2 Requisitos funcionales
+Los RF se organizan mediante una ficha adaptada de identificación, comportamiento y criterios de aceptación. La estructura del documento permanece basada en IEEE 830-1998; la ficha no es una plantilla literal ni una declaración de cumplimiento de ISO/IEC/IEEE 29148. Los campos sin evidencia quedan pendientes de aclaración y los detalles se reproducen literalmente de la entrevista.
+RF-001
+Nombre: Digitalizar todos sin generar demasiadas interrupciones
+Origen: Entrevista 21
+Enunciado: Digitalizar todos sin generar demasiadas interrupciones
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	El portal de clientes, el acceso a los datos y la digitalización.
+Comportamiento principal:
+•	Desero digitalizar todos sin generar demasiadas interrupciones.
+•	Correcto, y quiero poder acceder a los datos de todas las estaciones desde cualquiera de ellas.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración

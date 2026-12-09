@@ -1,0 +1,97 @@
+REFERENCIA POR ENTREVISTA
+
+Extraída de esqui/requisitos_funcionales.txt, sin modificar sus enunciados,
+clasificaciones ni citas. Esta referencia fue preparada con ayuda de IA;
+no constituye todavía un documento elaborado o validado manualmente.
+
+RESPALDADO: incluir el alcance confirmado tras revisar la evidencia.
+PARCIAL: considerar solo el enunciado limitado a lo expresado.
+NO IDENTIFICADO: se conserva para trazabilidad; NO es un RF esperado.
+ADICIONALES: revisar y considerar las funciones respaldadas por el diálogo.
+Las citas se mantienen en su idioma original. No se han traducido aquí.
+Las rutas JSON y Excel parten de la carpeta entrevistas del proyecto.
+
+========================================================================
+ESQUI-12
+========================================================================
+Entrevista limpia: entrevistas/ESQUI-12.txt
+JSON de origen: interviews_json/9b79199f-6e38-4234-8be6-1bfa7068bfa1.json
+Excel correspondiente: interviews_categorized_rq3/9b79199f-6e38-4234-8be6-1bfa7068bfa1.xlsx
+Fuente de las citas: messages[position].message_text del JSON.
+El Excel clasifica preguntas; no se utilizó como catálogo de RF.
+
+Observaciones de la entrevista:
+  - M003 reproduce una descripción extensa del escenario en la voz del participante; forma parte de la entrada original.
+  - M019 contiene un error textual en la descripción del contenido semanal. No se corrige ni se interpreta automáticamente ese término.
+  - Las confirmaciones breves se leen junto con la pregunta inmediatamente anterior.
+
+ESQUI-12-R1 | Ski-R1 | RESPALDADO
+  El sistema en línea deberá permitir reservas y contrataciones de los servicios de los centros.
+    Evidencia M003 (Participante):
+      Un sistema en línea con opciones de reservas de alojamiento, reservas de actividades y pagos.
+
+ESQUI-12-R2 | Ski-R2 | RESPALDADO
+  El sitio deberá enlazarse con Twitter, Facebook e Instagram para promocionar los centros mediante publicaciones que incluyan información meteorológica e imágenes.
+    Evidencia M003 (Participante):
+      Una conexión entre las redes sociales y el sitio web.
+    Evidencia M015 (Participante):
+      La plataforma debería estar vinculada a Twitter, Facebook e Instagram.
+    Evidencia M019 (Participante):
+      Información meteorológica y fotografías.
+    Alcance / observación: La creación y gestión del contenido será interna; no se solicitan herramientas de coordinación del equipo.
+
+ESQUI-12-R3 | Ski-R3 | RESPALDADO
+  El sitio deberá conectarse a una base central que registre reservas, contrataciones, alquileres e inventario de los tres centros.
+    Evidencia M003 (Participante):
+      Conectar el sitio web con una base de datos centralizada de su negocio que realice un seguimiento de las reservas de alojamiento, las reservas de actividades, los alquileres y el inventario de cada estación.
+
+ESQUI-12-R4 | Ski-R4 | RESPALDADO
+  El sistema deberá gestionar el inventario de los centros, incluidos los artículos de alquiler.
+    Evidencia M003 (Participante):
+      Alquiler de equipos y ropa de esquí.
+    Evidencia M003 (Participante):
+      Inventario de cada estación.
+    Evidencia M003 (Participante):
+      Gestión del inventario.
+    Alcance / observación: M003 relaciona los servicios de alquiler con el inventario centralizado.
+
+ESQUI-12-R5 | Ski-R5 | RESPALDADO
+  El sitio deberá mostrar pronósticos meteorológicos y condiciones de nieve actualizados en tiempo real, tanto en la página principal como durante la reserva.
+    Evidencia M010 (Entrevistador):
+      Mostrarse tanto en la página principal como durante el proceso de reserva.
+    Evidencia M011 (Participante):
+      Sí, debería mostrarse en ambas páginas.
+    Evidencia M013 (Participante):
+      La información meteorológica debería actualizarse en tiempo real e incluir las condiciones de la nieve.
+    Alcance / observación: El participante pide utilizar una fuente meteorológica estadounidense sin identificar un proveedor preciso.
+
+ESQUI-12-R6 | Ski-R6 | RESPALDADO
+  El sitio deberá permitir reservar clases y alquilar equipo y ropa de esquí.
+    Evidencia M003 (Participante):
+      Alquiler de equipos y ropa de esquí, y clases de formación de esquí.
+    Evidencia M003 (Participante):
+      Reservas de hoteles, alquileres y reservas de clases de formación en línea.
+
+ESQUI-12-R7 | Ski-R7 | RESPALDADO
+  El sistema deberá permitir pagos en línea de los servicios ofrecidos.
+    Evidencia M003 (Participante):
+      Un sistema en línea con opciones de reservas de alojamiento, reservas de actividades y pagos.
+    Alcance / observación: No se detallan los medios de pago.
+
+ESQUI-12-R8 | Ski-R8 | PARCIAL
+  El sistema deberá ofrecer reportes de ocupación, niveles de inventario y tendencias de reservas, por centro y para el conjunto de centros.
+    Evidencia M026 (Entrevistador):
+      Tasas de ocupación, niveles de inventario o tendencias de reservas, tanto para cada estación individualmente como para todas las ubicaciones en conjunto.
+    Evidencia M027 (Participante):
+      Sí, todos ellos.
+    Alcance / observación: No se concretan reportes de pagos.
+
+FUNCIONES ADICIONALES CON EVIDENCIA
+
+ESQUI-12-A01 | Adicional al catálogo
+  El sistema deberá sincronizar de manera programada los datos de los centros con la base central.
+    Evidencia M028 (Entrevistador):
+      Sincronizaciones programadas de datos entre las estaciones y el sistema central.
+    Evidencia M029 (Participante):
+      Programadas.
+    Alcance / observación: La frecuencia no queda definida; M031 solo indica que no será frecuente.

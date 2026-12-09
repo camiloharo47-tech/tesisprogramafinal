@@ -1,0 +1,19 @@
+2.2 Funciones del producto
+(Fuera del alcance de la tesis)
+Resumen de las funciones identificadas, sin añadir funciones nuevas:
+•	RF-001: El sistema deberá realizar transacciones en línea.
+•	RF-002: Gestionar en línea el sistema que actualmente funciona de manera semi-manual.
+•	RF-003: El sistema deberá proporcionar informes sobre las reservas de alojamiento
+•	RF-004: El sistema deberá proporcionar informes sobre las reservas de actividades
+•	RF-005: El sistema deberá proporcionar informes sobre los alquileres
+•	RF-006: El sistema deberá proporcionar informes sobre el inventario de las tres estaciones
+•	RF-007: No lo sé, estoy buscando soluciones innovadoras que me ayuden a competir con otros negocios, podrías ayudarme.
+•	RF-008: El sistema deberá proporcionar un seguimiento en tiempo real de los cronogramas de mantenimiento
+•	RF-009: El sistema deberá proporcionar un seguimiento en tiempo real del historial de alquileres
+•	RF-010: Alertas automáticas cuando las existencias sean bajas
+•	RF-011: Alertas automáticas cuando los equipos necesiten mantenimiento
+•	RF-012: Integración con el sistema de reservas para reservar equipos con anticipación
+•	RF-013: El sistema deberá generar mis informes
+•	RF-014: El sistema deberá ayudar a mantener el sitio web en el futuro
+•	RF-015: El sistema deberá poder competir en el mercado.
+•	RF-016: Deseo una solución digital que no genere demasiadas interrupciones en mi negocio actual.

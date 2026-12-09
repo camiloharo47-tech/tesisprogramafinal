@@ -1,0 +1,88 @@
+REFERENCIA POR ENTREVISTA 
+
+Extraída de esqui/requisitos_funcionales.txt, sin modificar sus enunciados,
+clasificaciones ni citas. Esta referencia fue preparada con ayuda de IA;
+no constituye todavía un documento elaborado o validado manualmente.
+
+RESPALDADO: incluir el alcance confirmado tras revisar la evidencia.
+PARCIAL: considerar solo el enunciado limitado a lo expresado.
+NO IDENTIFICADO: se conserva para trazabilidad; NO es un RF esperado.
+ADICIONALES: revisar y considerar las funciones respaldadas por el diálogo.
+Las citas se mantienen en su idioma original. No se han traducido aquí.
+Las rutas JSON y Excel parten de la carpeta entrevistas del proyecto.
+
+========================================================================
+ESQUI-07
+========================================================================
+Entrevista limpia: entrevistas/ESQUI-07.txt
+JSON de origen: interviews_json/5012efc8-c30a-4922-b54e-d9fe8ef3356e.json
+Excel correspondiente: interviews_categorized_rq3/5012efc8-c30a-4922-b54e-d9fe8ef3356e.xlsx
+Fuente de las citas: messages[position].message_text del JSON.
+El Excel clasifica preguntas; no se utilizó como catálogo de RF.
+
+Observaciones de la entrevista:
+  - M029 describe el inventario actual de equipo, ropa y artículos de alquiler. M030–M031 solicitan su centralización con seguimiento actualizado, por lo que esas categorías se mantienen en el alcance.
+
+ESQUI-07-R1 | Ski-R1 | RESPALDADO
+  El sitio deberá permitir reservar habitaciones desde casa, sin necesidad de llamar ni esperar atención telefónica.
+    Evidencia M009 (Participante):
+      enabling hotel reservations
+    Evidencia M021 (Participante):
+      Users/Customers should be able to book comfortably from home, without having to call someone or wait in a phone line
+
+ESQUI-07-R2 | Ski-R2 | RESPALDADO
+  El sitio deberá integrarse con redes sociales para promocionar y anunciar los centros.
+    Evidencia M009 (Participante):
+      integrate with social media platforms for promotion
+    Evidencia M013 (Participante):
+      Promotion and advertisement through social media
+
+ESQUI-07-R3 | Ski-R3 | RESPALDADO
+  El sitio deberá conectarse con una base de datos centralizada para gestionar reservas, clases, alquileres e inventario de los tres centros.
+    Evidencia M009 (Participante):
+      connect to a centralized database to manage reservations, bookings, and inventory across all three resorts
+    Evidencia M009 (Participante):
+      ski equipment hire, and class bookings
+    Alcance / observación: Los alquileres están incluidos en el proceso de reservas descrito en M009.
+
+ESQUI-07-R4 | Ski-R4 | RESPALDADO
+  El sistema deberá centralizar el seguimiento del equipo de esquí, ropa y artículos de alquiler de los tres centros, con actualizaciones en tiempo real y un panel visual de datos históricos.
+    Evidencia M029 (Participante):
+      tracking ski equipment, clothing, and items available for hire
+    Evidencia M030 (Entrevistador):
+      centralized inventory management system
+    Evidencia M031 (Participante):
+      Real time updates and data tracking, visual dashboard with past data
+
+ESQUI-07-R5 | Ski-R5 | RESPALDADO
+  El sitio deberá permitir consultar pronósticos de tiempo y nieve de los centros.
+    Evidencia M013 (Participante):
+      Query weather and snow condition forecasts for customers staying at the resort
+
+ESQUI-07-R6 | Ski-R6 | PARCIAL
+  El sitio deberá permitir alquilar equipo de esquí y reservar clases.
+    Evidencia M009 (Participante):
+      enabling hotel reservations, ski equipment hire, and class bookings through a user-friendly website
+    Alcance / observación: Se menciona ropa al describir el inventario actual en M029, pero no se confirma expresamente su alquiler en línea.
+
+ESQUI-07-R7 | Ski-R7 | RESPALDADO
+  El sistema deberá permitir pagos en línea mediante tarjeta de crédito, tarjeta de débito o PayPal.
+    Evidencia M023 (Participante):
+      Yes, online payment via different platforms credit card debit card or PayPal.
+
+ESQUI-07-R8 | Ski-R8 | PARCIAL
+  El sistema deberá mostrar datos históricos del inventario en un panel visual.
+    Evidencia M031 (Participante):
+      visual dashboard with past data
+    Alcance / observación: Es una vista de consulta del inventario; no se solicita un generador de informes ni informes de reservas o pagos.
+
+FUNCIONES ADICIONALES CON EVIDENCIA
+
+ESQUI-07-A01 | Adicional al catálogo
+  El sitio deberá ofrecer soporte al cliente o chat en línea para atender consultas y problemas.
+    Evidencia M016 (Entrevistador):
+      online customer support or chat options
+    Evidencia M017 (Participante):
+      Yes sounds very good
+    Alcance / observación: La entrevista acepta una alternativa general; no define si será chat humano, chatbot u otro soporte.
+

@@ -1,0 +1,22 @@
+{
+  "documentos_pdf": 14,
+  "paginas": 54,
+  "copias_txt_identicas": 9,
+  "contenido_word_verificado": 9,
+  "paginas_por_documento": {
+    "Fuentes_consulta__00_Procedencia_materiales": 2,
+    "Para_el_experto__00_Consentimiento_informado": 2,
+    "Para_el_experto__01_Guia_evaluacion": 2,
+    "Para_el_experto__02_Condiciones_y_rubrica": 3,
+    "Para_el_experto__Casos__ESQUI-05__01_Entrevista": 4,
+    "Para_el_experto__Casos__ESQUI-05__02_Documento_A": 2,
+    "Para_el_experto__Casos__ESQUI-05__03_Documento_B": 3,
+    "Para_el_experto__Casos__SALON-11__01_Entrevista": 4,
+    "Para_el_experto__Casos__SALON-11__02_Documento_A": 15,
+    "Para_el_experto__Casos__SALON-11__03_Documento_B": 5,
+    "Para_el_experto__Casos__SALON-13__01_Entrevista": 4,
+    "Para_el_experto__Casos__SALON-13__02_Documento_A": 4,
+    "Para_el_experto__Casos__SALON-13__03_Documento_B": 2,
+    "Solo_investigador_NO_ENVIAR__00_Protocolo_y_seleccion": 2
+  }
+}

@@ -1,0 +1,12 @@
+PAQUETE DE JUICIO DE EXPERTOS — JE-RF-1.0
+
+1. Para enviar: carpeta Para_el_experto o su ZIP. Incluye consentimiento, guía, rúbrica, matriz y tres casos.
+2. Fuentes_consulta: anexo documental opcional con el repositorio completo de Zenodo, artículo y derivados. Puede revelar el origen de A y B; no contiene las notas de DeepEval.
+3. Solo_investigador_NO_ENVIAR: selección, notas automatizadas y correspondencia A/B. No enviar antes del juicio independiente.
+
+Identidad: Andrés Sebastian Haro Osnayo
+Directora: Dra. Cathy Pamela Guevara Vega
+Título: Generación automática de requisitos funcionales de software mediante inteligencia artificial generativa y arquitectura Multi-agente
+Contacto: asharoo@utn.edu.ec (tomado del anteproyecto local).
+
+No se han enviado archivos a nadie ni cumplimentado notas de expertos. Revisar el consentimiento antes de su uso académico.

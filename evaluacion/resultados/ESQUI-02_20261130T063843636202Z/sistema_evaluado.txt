@@ -1,0 +1,25 @@
+Resumen de las funciones identificadas, sin añadir funciones nuevas:
+•	RF-001: El sistema deberá gestionar digitalmente las reservas de alojamiento
+•	RF-002: El sistema deberá gestionar digitalmente las reservas de actividades
+•	RF-003: El sistema deberá gestionar digitalmente los pagos
+•	RF-004: El sistema deberá gestionar digitalmente nuestro sitio web
+•	RF-005: El sistema deberá Reducir la cantidad de empleados.
+•	RF-006: El sistema deberá mejorar la transparencia en el proceso de reservas.
+•	RF-007: El sistema deberá contar con un sitio web visualmente atractivo e intuitivo para que los clientes puedan consultar que está disponible en cada estación.
+•	RF-008: El sistema deberá realizar reservas de hoteles, alquileres y reservas de clases de formación en línea.
+•	RF-009: El sistema deberá gestionar el inventario.
+•	RF-010: El sistema deberá realizar promociones y publicidad mediante redes sociales.
+•	RF-011: El sistema deberá consultar los pronósticos del tiempo y las condiciones de la nieve para los clientes que se alojan en la estación.
+•	RF-012: El sistema deberá contar con un sistema integrado de valoraciones de los clientes en su sitio web.
+•	RF-013: Automatizar el sistema de reservas
+•	RF-014: Agilizar los pagos reducirá el trabajo manual y los posibles errores.
+•	RF-015: El sistema deberá Desarrollar una presencia en redes sociales puede ayudar a traer nuevos clientes.
+•	RF-016: El sistema deberá fomentar su participación.
+•	RF-017: El sistema deberá implementar una combinación de colores, imágenes o estilo de distribución que te gustaría implementar.
+•	RF-018: El sistema deberá integrar una plataforma de pago específica en el sistema de procesamiento de pagos.
+•	RF-019: Incluir una amplia variedad de opciones de pago permitirá atender a más clientes.
+•	RF-020: El sistema deberá centrarse en una plataforma de redes sociales específica.
+•	RF-021: El sistema deberá proporcionar pronósticos precisos de la nieve y del tiempo a los clientes.
+•	RF-022: El sistema deberá utilizar una fuente o servicio de preferencia para proporcionar pronósticos precisos.
+•	RF-023: El sistema deberá permitir que los clientes dejen sus opiniones o comentarios en el sitio web.
+•	RF-024: El sistema deberá integrar las reseñas de Google para recopilar las opiniones de los clientes.

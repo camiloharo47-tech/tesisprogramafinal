@@ -1,0 +1,65 @@
+Resumen de las funciones identificadas, sin añadir funciones nuevas:
+•	RF-001: El sistema deberá mejorar la planificación de los horarios del personal
+•	RF-002: Automatizar el proceso contable
+•	RF-003: El sistema deberá permitir el seguimiento de los recibas, gastos, salarios e impuestos.
+•	RF-004: El sistema deberá reducir la carga de trabajo del contador.
+•	RF-005: El sistema deberá notificar al usuario cuando sea necesario realizar nuevos pedidos.
+•	RF-006: El sistema deberá implementar un sistema de gestión de relaciones con los clientes conocido como CERRemen.
+•	RF-007: Realizar un seguimiento de las preferencias de los clientes, su historial de servicios y sus comentarios, lo que podría mejorar la experiencia personalizada que ofrecemos.
+•	RF-008: El sistema deberá implementar un programa de fidelización o recompensas que se integre con el sistema de reservas para incentivar las visitas frecuentes.
+•	RF-009: El sistema deberá Simplificar la contabilidad y la preparación de las declaraciones de impuestos permitirá ahorrar tiempo.
+•	RF-010: El sistema deberá reducir errores.
+•	RF-011: Tener acceso a informes me ayudará a tomar mejores decisiones comerciales basadas en el rendimiento del negocio.
+•	RF-012: El sistema deberá ofrecer una experiencia más personalizada
+•	RF-013: El sistema deberá realizar un seguimiento de las preferencias de los clientes.
+•	RF-014: Incentivar las visitas frecuentes mediante un sistema de recompensas será valioso para la retención de clientes.
+•	RF-015: Monitoriar la efectividad de las promociones y las campañas de marketing ayudará a optimizar las estrategias de crecimiento del negocio.
+•	RF-016: El sistema deberá permitir a los clientes reservar citas fácilmente mediante un sitio web o una aplicación fácil de utilizar, accesible tanto desde computadoras de escritorio como desde dispositivos móviles.
+•	RF-017: El sistema deberá permitir que los clientes consulten en tiempo real los horarios disponibles para cada servicio y peluquero.
+•	RF-018: El sistema deberá permitir que los clientes nuevos y recurrentes iniciección y consulten su historial de reservas.
+•	RF-019: El sistema deberá permitir a los clientes seleccionar entre una variedad de servicios
+•	RF-020: El sistema deberá permitir realizar cortes de cabello
+•	RF-021: El sistema deberá permitir realizar coloración
+•	RF-022: El sistema deberá permitir realizar manicura
+•	RF-023: El sistema deberá permitir realizar tratamientos faciales
+•	RF-024: El sistema deberá ajustar automáticamente el tiempo de la reserva según la duración del servicio.
+•	RF-025: El sistema deberá permitir agregar servicios complementarios como añadir un secado después de un corte de cabello, lo que ampliaría la duración de la reserva.
+•	RF-026: El sistema deberá mostrar automáticamente que empleados están disponibles para realizar servicios específicos, basándose en sus horarios y especialidades.
+•	RF-027: El sistema deberá enviar recordatorios, por ejemplo, 24 horas antes de la cita, para reducir las inascistencias.
+•	RF-028: El sistema deberá permitir a los clientes cancelar o reprogramar sus citas en línea, siguiendo determinadas reglas.
+•	RF-029: El sistema deberá notificar tanto al cliente como al personal sobre cualquier cambio en la reserva.
+•	RF-030: El sistema deberá estar disponible la integración con pasarelas de pago como PIPAL, tarjetas de crédito u otros métodos de pago locales.
+•	RF-031: El sistema deberá gestionar las reservas desde la parte administrativa del sistema, incluyendo la posibilidad de agregar citas manualmente
+•	RF-032: El sistema deberá editar horarios.
+•	RF-033: El sistema deberá consultar la disponibilidad.
+•	RF-034: El sistema deberá generar informes que proporcionen información sobre las tendencias de las reservas, como los horarios de mayor demanda, los servicios más populares, entre otros aspectos.
+•	RF-035: El sistema deberá solicitar comentarios o calificaciones a los clientes después de cada servicio
+•	RF-036: El sistema deberá cumplir con las normativas de protección de datos, garantizando que la información de los clientes, como los datos de contacto y los detalles de pago, se almacene de manera segura y únicamente sea accesible para el personal autorizado.
+•	RF-037: El sistema deberá restringir las reservas de los servicios de manicura y tratamiento facial a los horarios en los que los empleados especializados estén disponibles.
+•	RF-038: Mostrar a todos los peluqueros disponibles para ese horario
+•	RF-039: El sistema deberá permitir que el administrador configure el horario de trabajo de cada empleado de manera fácil
+•	RF-040: El sistema deberá permitir a los clientes seleccionar a su estilista preferido al realizar una reserva.
+•	RF-041: Sin embargo, si no tienen ninguna preferencia, el sistema debería asignar automáticamente al empleado disponible más adecuado, basándose en sus habilidades y su horario actual.
+•	RF-042: El sistema deberá coordinar la participación de diferentes empleados en una cita que incluya múltiples servicios.
+•	RF-043: Debería tener en cuenta el tiempo necesario para pasar de un servicio a otro, garantizando que no existan superposiciones ni conflictos de horarios.
+•	RF-044: El sistema deberá gestionar intervalos de tiempo entre los servicios o permitir que algunos servicios se superpongan cuando participen varios empleados.
+•	RF-045: El sistema debería considerar los turnos y descanso de cada empleado al permitir nuevas reservas de manera que no se programen citas durante sus periodos de descanso o fuera de sus horarios de trabajo.
+•	RF-046: El sistema deberá ajustar manualmente los horarios o cambiar las citas cuando sea necesario, por ejemplo, en caso de emergencias o cambios de última hora.
+•	RF-047: El sistema deberá notificar a los empleados en tiempo real cuando se programen nuevas citas o se realicen cambios en sus horarios.
+•	RF-048: El sistema deberá permitir que los clientes proporcionen comentarios sobre empleados específicos.
+•	RF-049: El sistema deberá monitorear el rendimiento y la satisfacción de los clientes.
+•	RF-050: El sistema deberá permitir coordinar las habilidades y los horarios del personal con las necesidades de los clientes.
+•	RF-051: La funcionalidad de planificación automatizada de los horarios del personal debería ayudar a simplificar
+•	RF-052: El sistema deberá garantizar que los especialistas estén disponibles cuando determinados servicios tengan una alta demanda.
+•	RF-053: El sistema deberá permitir una personalización sencilla y la realización de ajustes.
+•	RF-054: El sistema deberá gestionar cambios en el tiempo libre o turnos de los empleados sin dificultades.
+•	RF-055: El sistema deberá notificar al personal sobre sus turnos con anticipación, mediante correo electrónico, mensajes de texto o una aplicación
+•	RF-056: El sistema deberá enviar recordatorios cuando se aproxime el inicio de sus turnos.
+•	RF-057: El sistema deberá programar automáticamente los descansos de acuerdo con las normativas laborales o las políticas de la empresa
+•	RF-058: El sistema deberá permitir una gestión eficiente de las solicitudes de vacaciones u otras ausencias.
+•	RF-059: El sistema deberá proporcionar información sobre patrones como la asistencia de los empleados, el rendimiento durante los turnos y las necesidades generales de personal.
+•	RF-060: El sistema deberá simplificar la creación y gestión de los horarios
+•	RF-061: El sistema deberá garantizar una cobertura adecuada durante los períodos de mayor y menor demanda
+•	RF-062: El sistema deberá permitir realizar ajustes flexibles como gestionar solicitudes de tiempo libre e intercambios de turnos, mientras reasigna automáticamente los turnos cuando se produzcan ausencias.
+•	RF-063: El sistema deberá notificar al personal sobre sus turnos
+•	RF-064: El sistema deberá cualquier cambio en tiempo real.

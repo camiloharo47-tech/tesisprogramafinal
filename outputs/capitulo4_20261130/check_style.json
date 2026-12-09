@@ -1,0 +1,82 @@
+{
+  "workbook": "outputs\\capitulo4_20261130\\Consolidado_25_entrevistas.xlsx",
+  "expected": "Helvetica Neue",
+  "pass": true,
+  "checked": {
+    "titleRanges": 6,
+    "theme": 2,
+    "normal": 1,
+    "worksheets": 6,
+    "cells": 4901,
+    "ordinaryTableRows": 108,
+    "charts": 1,
+    "chartThemeDefault": 1,
+    "chartTypefaces": 5
+  },
+  "titleRanges": {
+    "Resumen!B2:Q2": {
+      "expectedColumns": 16,
+      "missing": [],
+      "extendsTo": []
+    },
+    "Pares!B2:K2": {
+      "expectedColumns": 10,
+      "missing": [],
+      "extendsTo": []
+    },
+    "Estadisticas!B2:Q2": {
+      "expectedColumns": 16,
+      "missing": [],
+      "extendsTo": []
+    },
+    "Datos!B2:O2": {
+      "expectedColumns": 14,
+      "missing": [],
+      "extendsTo": []
+    },
+    "Protocolos!B2:H2": {
+      "expectedColumns": 7,
+      "missing": [],
+      "extendsTo": []
+    },
+    "Trazabilidad!B2:P2": {
+      "expectedColumns": 15,
+      "missing": [],
+      "extendsTo": []
+    }
+  },
+  "gutters": {},
+  "resultBodies": {},
+  "periodHeaders": {},
+  "supportingLabels": {},
+  "neutralHeaders": [],
+  "centerValues": {},
+  "authoredProse": {},
+  "stackedText": {},
+  "decisionFontSizes": {
+    "Resumen": {
+      "bodySizePt": 10,
+      "checkedCells": 56
+    },
+    "Pares": {
+      "bodySizePt": 10,
+      "checkedCells": 700
+    },
+    "Protocolos": {
+      "bodySizePt": 10,
+      "checkedCells": 28
+    },
+    "Trazabilidad": {
+      "bodySizePt": 10,
+      "checkedCells": 125
+    }
+  },
+  "violations": {},
+  "examples": {},
+  "coverGeometry": {},
+  "scope": "Saved Latin typography on worksheet cells and standard charts. Title spans are caller-specified; immediate neighbors are checked. Rendering, installed fonts, external templates and non-Latin fallback are outside this check.",
+  "printLayout": {
+    "pass": true,
+    "mismatchedParts": []
+  }
+}

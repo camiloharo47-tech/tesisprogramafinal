@@ -1,0 +1,180 @@
+{
+  "created": "2025-03-13T09:10:39.292751+00:00",
+  "modified": "2025-07-03T09:21:42.760819+00:00",
+  "id": 15016930,
+  "conceptrecid": "14988928",
+  "doi": "10.5281/zenodo.15016930",
+  "conceptdoi": "10.5281/zenodo.14988928",
+  "doi_url": "https://doi.org/10.5281/zenodo.15016930",
+  "metadata": {
+    "title": "LLMREI: Automating Requirements Elicitation Interviews with LLMs",
+    "doi": "10.5281/zenodo.15016930",
+    "publication_date": "2025-03-13",
+    "description": "<p>This replication package contains the following files:</p>\n<table>\n<tbody>\n<tr>\n<td><strong>File</strong></td>\n<td><strong>Description</strong></td>\n</tr>\n<tr>\n<td>requirements.csv</td>\n<td>All requirements from the two scenarios + IDs</td>\n</tr>\n<tr>\n<td>RQ1_data.csv</td>\n<td>The questionnaire data used for RQ1</td>\n</tr>\n<tr>\n<td>RQ2_data.csv</td>\n<td>The data used for RQ2</td>\n</tr>\n<tr>\n<td>interviews_json.zip</td>\n<td>All included interviews as json files</td>\n</tr>\n<tr>\n<td>interviews_categorized_rq3.zip</td>\n<td>All included interviews as xlsx files including the message categories used for RQ3</td>\n</tr>\n<tr>\n<td>Evaluation_Plots.ipynb</td>\n<td>A Jupyter notebook containing the code for our evaluations and generating the plots shown in the paper</td>\n</tr>\n<tr>\n<td>long_prompt.txt</td>\n<td>The long prompt used in the study</td>\n</tr>\n<tr>\n<td>short_prompt.txt</td>\n<td>The short prompt used in the study</td>\n</tr>\n</tbody>\n</table>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Korn, Alexander",
+        "affiliation": "University of Duisburg-Essen",
+        "orcid": "0009-0002-6258-6791"
+      },
+      {
+        "name": "Gorsch, Samuel",
+        "affiliation": "University of Cologne"
+      },
+      {
+        "name": "Vogelsang, Andreas",
+        "affiliation": "University of Duisburg-Essen",
+        "orcid": "0000-0003-1041-0815"
+      }
+    ],
+    "resource_type": {
+      "title": "Dataset",
+      "type": "dataset"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 1,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "14988928"
+          }
+        }
+      ]
+    }
+  },
+  "title": "LLMREI: Automating Requirements Elicitation Interviews with LLMs",
+  "links": {
+    "self": "https://zenodo.org/api/records/15016930",
+    "self_html": "https://zenodo.org/records/15016930",
+    "preview_html": "https://zenodo.org/records/15016930?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.15016930",
+    "self_doi": "https://doi.org/10.5281/zenodo.15016930",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.15016930",
+    "reserve_doi": "https://zenodo.org/api/records/15016930/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/14988928",
+    "parent_html": "https://zenodo.org/records/14988928",
+    "parent_doi": "https://doi.org/10.5281/zenodo.14988928",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.14988928",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:15016930/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:15016930/sequence/default",
+    "files": "https://zenodo.org/api/records/15016930/files",
+    "media_files": "https://zenodo.org/api/records/15016930/media-files",
+    "latest": "https://zenodo.org/api/records/15016930/versions/latest",
+    "latest_html": "https://zenodo.org/records/15016930/latest",
+    "versions": "https://zenodo.org/api/records/15016930/versions",
+    "draft": "https://zenodo.org/api/records/15016930/draft",
+    "access_links": "https://zenodo.org/api/records/15016930/access/links",
+    "access_grants": "https://zenodo.org/api/records/15016930/access/grants",
+    "access_users": "https://zenodo.org/api/records/15016930/access/users",
+    "access_request": "https://zenodo.org/api/records/15016930/access/request",
+    "access": "https://zenodo.org/api/records/15016930/access",
+    "communities": "https://zenodo.org/api/records/15016930/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/15016930/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/15016930/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/15016930/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/15016930/quota-increase",
+    "requests": "https://zenodo.org/api/records/15016930/requests"
+  },
+  "updated": "2025-07-03T09:21:42.760819+00:00",
+  "recid": "15016930",
+  "revision": 8,
+  "files": [
+    {
+      "id": "46d668db-7cbc-4826-abfd-a8cf2979e53d",
+      "key": "RQ1_data.csv",
+      "size": 10750,
+      "checksum": "md5:f0a086ecddbf1c46b7609d28097e8fce",
+      "links": {
+        "self": "https://zenodo.org/api/records/15016930/files/RQ1_data.csv/content"
+      }
+    },
+    {
+      "id": "821cac18-87d6-49fa-854f-1208d85bf402",
+      "key": "requirements.csv",
+      "size": 2026,
+      "checksum": "md5:0eb848d74512e39e055e0132546322c1",
+      "links": {
+        "self": "https://zenodo.org/api/records/15016930/files/requirements.csv/content"
+      }
+    },
+    {
+      "id": "da3453c2-8563-42c5-9cc8-99c086712b44",
+      "key": "long_prompt.txt",
+      "size": 5660,
+      "checksum": "md5:2ffd3ba20304f21f69a3322c1717538f",
+      "links": {
+        "self": "https://zenodo.org/api/records/15016930/files/long_prompt.txt/content"
+      }
+    },
+    {
+      "id": "e51d5d87-d7fa-4880-8c25-5bbdf8818951",
+      "key": "interviews_categorized_rq3.zip",
+      "size": 450105,
+      "checksum": "md5:527cad93a331d1a964abd03f337c5e88",
+      "links": {
+        "self": "https://zenodo.org/api/records/15016930/files/interviews_categorized_rq3.zip/content"
+      }
+    },
+    {
+      "id": "79381749-5e96-4f19-86dd-1d057ab80c56",
+      "key": "Evaluation_Plots.ipynb",
+      "size": 50662,
+      "checksum": "md5:cf1fc58de0da1607e24c5386c5397acd",
+      "links": {
+        "self": "https://zenodo.org/api/records/15016930/files/Evaluation_Plots.ipynb/content"
+      }
+    },
+    {
+      "id": "ac05cc95-23fc-469c-b514-4ce7809ad693",
+      "key": "short_prompt.txt",
+      "size": 362,
+      "checksum": "md5:57638fe4a5d4e98f16690eaff5ced6cc",
+      "links": {
+        "self": "https://zenodo.org/api/records/15016930/files/short_prompt.txt/content"
+      }
+    },
+    {
+      "id": "c68a7de2-a7f3-45a2-b3ed-3d3bb0b884b3",
+      "key": "interviews_json.zip",
+      "size": 175964,
+      "checksum": "md5:fc646b0d817d51c3b5fa3e50e3cd8928",
+      "links": {
+        "self": "https://zenodo.org/api/records/15016930/files/interviews_json.zip/content"
+      }
+    },
+    {
+      "id": "2719431a-c5a2-46dd-9602-a61ca2699f2a",
+      "key": "RQ2_data.csv",
+      "size": 4866,
+      "checksum": "md5:179b995d6647fe44a77c77d016a4b858",
+      "links": {
+        "self": "https://zenodo.org/api/records/15016930/files/RQ2_data.csv/content"
+      }
+    }
+  ],
+  "swh": {},
+  "owners": [
+    {
+      "id": "1278492"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 1348,
+    "unique_downloads": 1266,
+    "views": 987,
+    "unique_views": 908,
+    "version_downloads": 1213,
+    "version_unique_downloads": 1140,
+    "version_unique_views": 798,
+    "version_views": 872
+  },
+  "state": "done",
+  "submitted": true
+}

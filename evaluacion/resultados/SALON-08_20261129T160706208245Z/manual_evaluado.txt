@@ -1,0 +1,84 @@
+REFERENCIA POR ENTREVISTA
+
+Extraída de salon/requisitos_funcionales.txt, sin modificar sus enunciados,
+clasificaciones ni citas. Esta referencia fue preparada con ayuda de IA;
+no constituye todavía un documento elaborado o validado manualmente.
+
+RESPALDADO: incluir el alcance confirmado tras revisar la evidencia.
+PARCIAL: considerar solo el enunciado limitado a lo expresado.
+NO IDENTIFICADO: se conserva para trazabilidad; NO es un RF esperado.
+ADICIONALES: revisar y considerar las funciones respaldadas por el diálogo.
+Las citas se mantienen en su idioma original. No se han traducido aquí.
+Las rutas JSON y Excel parten de la carpeta entrevistas del proyecto.
+
+========================================================================
+SALON-08
+========================================================================
+Entrevista limpia: entrevistas/SALON-08.txt
+JSON de origen: interviews_json/62eae299-e773-4cb1-8873-915c1b853e58.json
+Excel correspondiente: interviews_categorized_rq3/62eae299-e773-4cb1-8873-915c1b853e58.xlsx
+Fuente de las citas: messages[position].message_text del JSON.
+El Excel clasifica preguntas; no se utilizó como catálogo de RF.
+
+SALON-08-R1 | Salon-R1 | RESPALDADO
+  El sistema deberá permitir a los clientes reservar citas.
+    Evidencia M007 (Participante):
+      Me gustaría contar con un sistema para mi salón que ofrezca un sistema de reservas para que los clientes puedan programar citas, que realice un seguimiento de los registros de mi negocio, controle los suministros y me notifique cuando estén por agotarse y sea necesario realizar nuevos pedidos. Además, debería proporcionar información mediante informes para administrar el negocio de manera más eficiente.
+    Evidencia M017 (Participante):
+      Debido a la gran cantidad de empleados, la planificación de horarios y la asignación del personal se han convertido en un problema importante que espero mejorar con el nuevo sistema. También quiero ofrecer una solución conveniente para que los clientes puedan reservar citas.
+
+SALON-08-R2 | Salon-R2 | PARCIAL
+  El sistema deberá registrar las citas de los clientes.
+    Evidencia M007 (Participante):
+      Me gustaría contar con un sistema para mi salón que ofrezca un sistema de reservas para que los clientes puedan programar citas, que realice un seguimiento de los registros de mi negocio, controle los suministros y me notifique cuando estén por agotarse y sea necesario realizar nuevos pedidos. Además, debería proporcionar información mediante informes para administrar el negocio de manera más eficiente.
+    Alcance / observación: No se concreta la agenda ni el seguimiento de demanda.
+
+SALON-08-R3 | Salon-R3 | NO IDENTIFICADO
+  No se incluye como requisito esperado de esta entrevista.
+
+SALON-08-R4 | Salon-R4 | PARCIAL
+  El sistema deberá generar informes para mejorar la gestión del negocio.
+    Evidencia M007 (Participante):
+      Me gustaría contar con un sistema para mi salón que ofrezca un sistema de reservas para que los clientes puedan programar citas, que realice un seguimiento de los registros de mi negocio, controle los suministros y me notifique cuando estén por agotarse y sea necesario realizar nuevos pedidos. Además, debería proporcionar información mediante informes para administrar el negocio de manera más eficiente.
+    Alcance / observación: No se especifica la recopilación de datos de reservas.
+
+SALON-08-R5 | Salon-R5 | RESPALDADO
+  El sistema deberá controlar las existencias de suministros y notificar cuando se estén agotando.
+    Evidencia M007 (Participante):
+      Me gustaría contar con un sistema para mi salón que ofrezca un sistema de reservas para que los clientes puedan programar citas, que realice un seguimiento de los registros de mi negocio, controle los suministros y me notifique cuando estén por agotarse y sea necesario realizar nuevos pedidos. Además, debería proporcionar información mediante informes para administrar el negocio de manera más eficiente.
+
+SALON-08-R6 | Salon-R6 | PARCIAL
+  El sistema deberá mejorar la programación y asignación del personal.
+    Evidencia M017 (Participante):
+      Debido a la gran cantidad de empleados, la planificación de horarios y la asignación del personal se han convertido en un problema importante que espero mejorar con el nuevo sistema. También quiero ofrecer una solución conveniente para que los clientes puedan reservar citas.
+    Alcance / observación: No se concreta su integración en la agenda digital.
+
+SALON-08-R7 | Salon-R7 | PARCIAL
+  El sistema deberá mantener los registros del negocio.
+    Evidencia M007 (Participante):
+      Me gustaría contar con un sistema para mi salón que ofrezca un sistema de reservas para que los clientes puedan programar citas, que realice un seguimiento de los registros de mi negocio, controle los suministros y me notifique cuando estén por agotarse y sea necesario realizar nuevos pedidos. Además, debería proporcionar información mediante informes para administrar el negocio de manera más eficiente.
+    Alcance / observación: No se enumeran los conceptos contables.
+
+SALON-08-R8 | Salon-R8 | NO IDENTIFICADO
+  No se incluye como requisito esperado de esta entrevista.
+
+FUNCIONES ADICIONALES CON EVIDENCIA
+
+SALON-08-A01 | Adicional al catálogo
+  Permitir seleccionar servicios, empleado y horario, registrar datos del cliente o iniciar sesión y recibir una confirmación de reserva.
+    Evidencia M022 (Entrevistador):
+      ¡Por supuesto, Nancy! A continuación, te presento un posible escenario:
+
+      1. **Página de inicio**: Cuando un cliente accede a la aplicación o al sitio web, visualiza una página de inicio que ofrece la opción de "Reservar una cita".
+
+      2. **Selección de servicios**: Al seleccionar esta opción, el cliente es dirigido a una página que muestra todos los servicios disponibles. Allí puede seleccionar uno o varios servicios de su interés.
+
+      3. **Selección del empleado y del horario**: A continuación, el cliente visualiza los empleados y los horarios disponibles según los servicios seleccionados. Puede elegir al peluquero de su preferencia y un horario disponible.
+
+      4. **Datos del cliente**: Después de seleccionar un horario, el cliente ingresa sus datos personales si es un cliente nuevo o inicia sesión si es un cliente recurrente.
+
+      5. **Confirmación**: Finalmente, el cliente recibe un mensaje de confirmación que resume los detalles de su reserva.
+
+      ¿Este proceso coincide con lo que tienes en mente o existe algún aspecto que te gustaría cambiar o agregar?
+    Evidencia M023 (Participante):
+      Eso es perfecto. Muchas gracias y hasta la próxima.

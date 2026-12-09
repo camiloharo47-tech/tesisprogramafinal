@@ -1,0 +1,98 @@
+REFERENCIA POR ENTREVISTA — PENDIENTE DE VALIDACIÓN HUMANA
+
+Extraída de esqui/requisitos_funcionales.txt, sin modificar sus enunciados,
+clasificaciones ni citas. Esta referencia fue preparada con ayuda de IA;
+no constituye todavía un documento elaborado o validado manualmente.
+
+RESPALDADO: incluir el alcance confirmado tras revisar la evidencia.
+PARCIAL: considerar solo el enunciado limitado a lo expresado.
+NO IDENTIFICADO: se conserva para trazabilidad; NO es un RF esperado.
+ADICIONALES: revisar y considerar las funciones respaldadas por el diálogo.
+Las citas se mantienen en su idioma original. No se han traducido aquí.
+Las rutas JSON y Excel parten de la carpeta entrevistas del proyecto.
+
+========================================================================
+ESQUI-02
+========================================================================
+Entrevista limpia: entrevistas/ESQUI-02.txt
+JSON de origen: interviews_json/3a6077fa-20e9-4eb9-b590-00e5dde74ca3.json
+Excel correspondiente: interviews_categorized_rq3/3a6077fa-20e9-4eb9-b590-00e5dde74ca3.xlsx
+Fuente de las citas: messages[position].message_text del JSON.
+El Excel clasifica preguntas; no se utilizó como catálogo de RF.
+
+Observaciones de la entrevista:
+  - La conversación se cierra por falta de tiempo. No se asume que las necesidades no mencionadas estén cubiertas.
+  - La nueva imagen o logo, la facilidad de uso y la apariencia se excluyen de esta lista funcional.
+
+ESQUI-02-R1 | Ski-R1 | RESPALDADO
+  El sistema deberá permitir reservar habitaciones mediante un proceso por pasos con complementos y personalizaciones, como vuelo, desayuno, alojamiento sin pase de esquí, autobús, vales de restaurante y seguro.
+    Evidencia M011 (Participante):
+      Online hotel reservation
+    Evidencia M027 (Participante):
+      Step by step, with the option for add ons or customizations
+    Evidencia M029 (Participante):
+      With flight, breakfast included, just hostel and no ski pass, bus ticket, restaurant vouchers, insurance
+
+ESQUI-02-R2 | Ski-R2 | RESPALDADO
+  El sistema deberá integrar Twitter, Facebook e Instagram para promocionar el centro.
+    Evidencia M007 (Participante):
+      we would like to be present on social media to promote our resort
+    Evidencia M033 (Participante):
+      Twitter, Facebook, and Instagram
+
+ESQUI-02-R3 | Ski-R3 | NO IDENTIFICADO
+  No se incluye como requisito esperado de esta entrevista.
+  Observación: Se describen bases de datos locales del sistema actual en M009; no se solicita expresamente una base centralizada para el nuevo sistema.
+
+ESQUI-02-R4 | Ski-R4 | PARCIAL
+  El sistema deberá gestionar el inventario de los artículos de alquiler y los recursos del establecimiento.
+    Evidencia M011 (Participante):
+      Inventory management
+    Evidencia M037 (Participante):
+      Yes all rentals and inventory of utilities etc in the house
+    Alcance / observación: No se detalla expresamente la gestión conjunta entre los tres centros ni todas las categorías del catálogo.
+
+ESQUI-02-R5 | Ski-R5 | RESPALDADO
+  El sistema deberá consultar y mostrar pronósticos de tiempo y nieve mediante servicios locales.
+    Evidencia M011 (Participante):
+      Query weather and snow condition forecasts for customers staying at the resort
+    Evidencia M035 (Participante):
+      The best local services
+
+ESQUI-02-R6 | Ski-R6 | PARCIAL
+  El sistema deberá permitir reservar clases de entrenamiento y gestionar alquileres en línea.
+    Evidencia M011 (Participante):
+      Online hotel reservation, hiring, and booking training classes
+    Evidencia M037 (Participante):
+      all rentals
+    Alcance / observación: Se interpretan los alquileres por M037. No se identifican por separado equipo de esquí y ropa.
+
+ESQUI-02-R7 | Ski-R7 | RESPALDADO
+  El sistema deberá procesar pagos en línea con una variedad amplia de medios de pago.
+    Evidencia M007 (Participante):
+      handle reservations, bookings, payments and our website digitally
+    Evidencia M030 (Entrevistador):
+      payment processing system
+    Evidencia M030 (Entrevistador):
+      specific payment methods or platforms
+    Evidencia M031 (Participante):
+      As many as possible
+    Alcance / observación: No se fija una lista cerrada de proveedores.
+
+ESQUI-02-R8 | Ski-R8 | NO IDENTIFICADO
+  No se incluye como requisito esperado de esta entrevista.
+  Observación: No se solicita generación de informes del sistema nuevo.
+
+FUNCIONES ADICIONALES CON EVIDENCIA
+
+ESQUI-02-A01 | Adicional al catálogo
+  El sistema deberá integrar las reseñas de Google como mecanismo de comentarios de clientes.
+    Evidencia M014 (Entrevistador):
+      integrated feedback system for customer reviews
+    Evidencia M015 (Participante):
+      Yes
+    Evidencia M038 (Entrevistador):
+      how would you like customers to leave reviews or feedback on your website?
+    Evidencia M039 (Participante):
+      Through google
+

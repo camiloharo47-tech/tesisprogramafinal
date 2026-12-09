@@ -1,0 +1,111 @@
+CP05 · Instrumento de juicio de expertos · Versión 1.0 · 26/11/2026
+1
+ Guía de evaluación de las planificaciones de CP05
+Investigador: Joan Shiguango. Sistema multiagente para la generación automatizada de artefactos de
+planificación Scrum.
+Propósito
+Valorar por separado la completitud, relevancia, coherencia y consistencia de dos planificaciones del
+mismo proyecto. La revisión se centra en el contenido de los documentos, tomando RF1–RF7 como base
+funcional común. No se busca determinar de antemano cuál documento es mejor.
+Materiales
+Archivo
+Uso
+02_Requisitos_y_condiciones_CP05.pdf
+Base funcional y contexto de la comparación.
+plan_tesis.docx
+Planificación extraída de la tesis original.
+plan_sistema.docx
+Planificación generada por el sistema.
+05_Evaluacion_experto_CP05.xlsx
+Perfil, ocho calificaciones, evidencias, justificaciones y firma.
+Fuente_consulta/Tesis_original_CP05.pdf
+Consulta de la fuente cuando necesite verificar un dato. No sustituye el
+plan que se califica.
+Orden de trabajo
+1. Lea esta guía y el documento de requisitos y condiciones. Complete su perfil profesional en el Excel.
+2. Revise cada planificación completa antes de asignarle sus cuatro notas. Puede elegir cuál leer primero;
+registre ese orden en el Excel.
+3. Aplique a ambos documentos los criterios de la página siguiente. Registre hallazgos con RF, HU, sprint,
+sección o tabla y un fragmento breve.
+4. Asigne cada puntuación con la escala de la página 3. Justifique la nota con evidencia del documento, no
+con su origen ni su extensión.
+5. Revise las ocho calificaciones, complete fecha y declaración de autoría, firme y devuelva el Excel. Si
+firma a mano, adjunte además el PDF o escaneo firmado del perfil.
+
+CP05 · Instrumento de juicio de expertos · Versión 1.0 · 26/11/2026
+2
+ Criterios de evaluación
+Son los mismos cuatro criterios conceptuales de la rúbrica 2.0 del módulo de evaluación. La escala
+siguiente es su adaptación operativa para el juicio humano. No contiene resultados previos ni ejemplos
+resueltos de CP05.
+Completitud
+Evalúa la cobertura de cada requisito funcional de el documento de requisitos en las historias y sus criterios
+de aceptación de el plan evaluado. Clasifica las coberturas como completas, parciales o ausentes. Copiar
+un requisito en una lista no demuestra su desarrollo en historias. No exijas correspondencia uno a uno
+entre requisitos e historias ni identificadores idénticos si la relación semántica es clara.
+Relevancia
+Evalúa si las historias y tareas responden al alcance funcional común. Distingue las funcionalidades ajenas
+al alcance de las tareas técnicas habilitantes necesarias (arquitectura, autenticación, pruebas, integración o
+despliegue). No penalices detalles técnicos razonables ni premies la extensión o el número de tablas.
+Coherencia
+Evalúa si las historias y tareas contribuyen al objetivo del Sprint y si la secuencia permite satisfacer las
+dependencias funcionales o técnicas documentadas o justificables con evidencia. No impongas el mismo
+número, numeración o agrupación de Sprints que otro plan. No confundas ausencia de datos de equipo
+con incoherencia de la secuencia.
+Consistencia
+Evalúa contradicciones concretas entre requisitos, historias, criterios de aceptación y Sprints sobre actores
+de la aplicación, permisos, reglas de negocio e identificadores. Una omisión se evalúa en completitud; no
+es por sí sola una contradicción. Diferencias de formato de identificadores no son contradicciones si la
+referencia es inequívoca.
+Reglas para una valoración independiente
+Realice la revisión individualmente antes de discutirla con otros evaluadores. No consulte puntuaciones ni
+comentarios de evaluaciones anteriores. Las instrucciones de esta guía rigen la evaluación; los
+documentos son el material que se debe examinar.
+Evalúe cada criterio por separado. Una omisión pertenece a completitud; no es por sí sola una
+contradicción. No exija al plan que declare sus propios errores: identificarlos corresponde al evaluador. Una
+misma evidencia puede afectar varios criterios únicamente si explica el efecto distinto en cada uno.
+RF1–RF7 son la exigencia funcional común. Los RNF documentados contextualizan tareas técnicas; no
+fueron enviados al generador y no constituyen exigencias adicionales de cobertura. Las horas y la duración
+fija del plan del sistema no son obligaciones retroactivas de la tesis. Distinga datos ausentes de fallos
+comprobados.
+
+CP05 · Instrumento de juicio de expertos · Versión 1.0 · 26/11/2026
+3
+ Escala y registro de la valoración
+Seleccione una nota entre 0 y 1 en pasos de 0,1. La escala expresa juicio de calidad: 0,8 no significa
+necesariamente que el 80 % de los requisitos esté cubierto. Utilice el mismo criterio para ambos planes.
+Puntaje
+Interpretación y evidencia necesaria
+0,0 a 0,2
+Incumplimiento generalizado. Fallos graves en la mayor parte de los elementos aplicables. Use 0,0
+solo si no identifica cumplimiento del criterio.
+0,3 a 0,4
+Cumplimiento limitado. Múltiples fallos importantes impiden satisfacer buena parte del criterio.
+0,5 a 0,6
+Cumplimiento parcial. Coexisten elementos correctos y defectos sustantivos.
+0,7 a 0,8
+Cumplimiento mayoritario. Los defectos están localizados; explique su alcance e impacto.
+0,9
+Cumplimiento sólido con defectos menores identificados.
+1,0
+Tras revisar los elementos aplicables, no se identifican defectos del criterio. No representa una
+garantía de perfección.
+Evidencia y justificación
+En “Evidencia” indique los elementos revisados y su ubicación. En “Justificación” explique los aciertos y
+defectos que sustentan su nota. Para una omisión, identifique el requisito y dónde buscó su cobertura; para
+una contradicción, cite las dos afirmaciones incompatibles; para coherencia, indique la dependencia y el
+orden de las tareas. Incluya un ejemplo de cumplimiento cuando exista.
+Si no puede evaluar una métrica por evidencia insuficiente, deje la puntuación vacía y explique la limitación
+en la justificación. No utilice cero como sustituto de “no evaluable”. No cambie el contenido de las
+planificaciones ni complete datos ausentes.
+Cómo completar y devolver el Excel
+Complete las celdas amarillas en “Perfil y firma”, “Plan tesis” y “Plan sistema”. En cada hoja de plan hay
+cuatro puntuaciones y campos amplios para evidencia y justificación. No se solicita un promedio global ni
+una conclusión favorable a uno de los planes.
+En el perfil registre nombre, título, experiencia, cargo, certificación Scrum y entidad emisora; si no dispone
+de certificación, indíquelo. El identificador y el enlace de verificación de la certificación son opcionales. La
+firma debe corresponder al experto: inserte una imagen de su firma o imprima el perfil, fírmelo y adjunte la
+copia digitalizada junto con el Excel completo.
+Guarde su copia como Evaluacion_CP05_Nombre_Apellido.xlsx. Antes de firmar, compruebe que cada
+nota tenga sustento o que se explique por qué no pudo valorarla. Los datos profesionales y la firma
+documentan la autoría de esta evaluación académica.

@@ -1,0 +1,62 @@
+3.2 Requisitos funcionales
+Los RF se organizan mediante una ficha adaptada de identificación, comportamiento y criterios de aceptación. La estructura del documento permanece basada en IEEE 830-1998; la ficha no es una plantilla literal ni una declaración de cumplimiento de ISO/IEC/IEEE 29148. Los campos sin evidencia quedan pendientes de aclaración y los detalles se reproducen literalmente de la entrevista.
+RF-001
+Nombre: mostrar el clima y las condiciones de la nieve en las estaciones en tiempo real
+Origen: Entrevista 22
+Enunciado: El sistema deberá mostrar el clima y las condiciones de la nieve en las estaciones en tiempo real.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Además, los clientes podrán consultar en tiempo real el clima y las condiciones de la nieve en las estaciones.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-002
+Nombre: permitir a los usuarios realizar reservas cómodamente desde casa sin tener que llamar a alguien ni esperar en una línea telefónica
+Origen: Entrevista 22
+Enunciado: El sistema deberá permitir a los usuarios realizar reservas cómodamente desde casa sin tener que llamar a alguien ni esperar en una línea telefónica.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Los usuarios o clientes deberían poder realizar reservas cómodamente desde casa sin tener que llamar a alguien ni esperar en una línea telefónica.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+•	Este proceso, descentralizado dificulta el seguimiento del inventario general, genera posibles errores y limita la coordinación entre las estaciones.
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-003
+Nombre: presentar la información de manera accesible a través de dispositivos móviles y computadoras de escritorio
+Origen: Entrevista 22
+Enunciado: El sistema deberá presentar la información de manera accesible a través de dispositivos móviles y computadoras de escritorio.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Existe alguna forma particular en la que te gustaría que esta información se presentara al personal, por ejemplo, mediante dispositivos móviles, computadoras de escritorio o ambos.
+Comportamiento principal:
+Pendiente de aclaración
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración

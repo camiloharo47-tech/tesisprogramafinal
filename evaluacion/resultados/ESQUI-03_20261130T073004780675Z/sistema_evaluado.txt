@@ -1,0 +1,163 @@
+3.2 Requisitos funcionales
+Los RF se organizan mediante una ficha adaptada de identificación, comportamiento y criterios de aceptación. La estructura del documento permanece basada en IEEE 830-1998; la ficha no es una plantilla literal ni una declaración de cumplimiento de ISO/IEC/IEEE 29148. Los campos sin evidencia quedan pendientes de aclaración y los detalles se reproducen literalmente de la entrevista.
+RF-001
+Nombre: Incluir una funcionalidad de pronóstico del tiempo en el sitio web de una estación de SKY
+Origen: Entrevista 18
+Enunciado: Incluir una funcionalidad de pronóstico del tiempo en el sitio web de una estación de SKY.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Incluir una funcionalidad de pronóstico del tiempo es una excelente idea para el sitio web de una estación de SKY.
+•	Por ejemplo, preferirías una descripción general diaria, un pronóstico semanal o actualizaciones en tiempo real integradas en el proceso de reservas.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-002
+Nombre: indicar métodos de pago adicionales o preferencias específicas sobre cómo gestionar los pagos
+Origen: Entrevista 18
+Enunciado: El sistema deberá indicar métodos de pago adicionales o preferencias específicas sobre cómo gestionar los pagos.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+Pendiente de aclaración
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-003
+Nombre: Gestionar el inventario
+Origen: Entrevista 18
+Enunciado: Gestionar el inventario
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	También quiero gestionar el inventario.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-004
+Nombre: Incluir la gestión del inventario es fundamental
+Origen: Entrevista 18
+Enunciado: Incluir la gestión del inventario es fundamental.
+Actor: Pendiente de aclaración
+Prioridad: Esencial
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Incluir la gestión del inventario es fundamental.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-005
+Nombre: Realizar un seguimiento de los equipos que están disponibles
+Origen: Entrevista 18
+Enunciado: Realizar un seguimiento de los equipos que están disponibles.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	Realizar un seguimiento de los equipos que están disponibles.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-006
+Nombre: tener una integración con el sistema de reservas para ajustar automáticamente el inventario
+Origen: Entrevista 18
+Enunciado: El sistema deberá tener una integración con el sistema de reservas para ajustar automáticamente el inventario.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	Por ejemplo, te gustaría contar con actualizaciones en tiempo real sobre la disponibilidad de los equipos o con una integración con el sistema de reservas para ajustar automáticamente el inventario.
+Comportamiento principal:
+•	Por ejemplo, te gustaría contar con actualizaciones en tiempo real sobre la disponibilidad de los equipos o con una integración con el sistema de reservas para ajustar automáticamente el inventario.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-007
+Nombre: incorporar actualizaciones en tiempo real y una integración con el sistema de reservas permitiría agilizar las operaciones
+Origen: Entrevista 18
+Enunciado: El sistema deberá incorporar actualizaciones en tiempo real y una integración con el sistema de reservas permitiría agilizar las operaciones.
+Actor: Pendiente de aclaración
+Prioridad: No especificada
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+•	incorporar actualizaciones en tiempo real y una integración con el sistema de reservas permitiría agilizar las operaciones.
+Comportamiento principal:
+•	incorporar actualizaciones en tiempo real y una integración con el sistema de reservas permitiría agilizar las operaciones.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración
+RF-008
+Nombre: permitir actualizar en tiempo real la disponibilidad de los equipos
+Origen: Entrevista 18
+Enunciado: El sistema deberá permitir actualizar en tiempo real la disponibilidad de los equipos.
+Actor: Pendiente de aclaración
+Prioridad: Esencial
+Precondiciones:
+Pendiente de aclaración
+Datos de entrada y validaciones:
+Pendiente de aclaración
+Comportamiento principal:
+•	En quinto lugar, un sistema de gestión de inventario que permite actualizar en tiempo real la disponibilidad de los equipos.
+Reglas de negocio:
+Pendiente de aclaración
+Excepciones y alternativas:
+Pendiente de aclaración
+Resultado esperado:
+Pendiente de aclaración
+Criterios de aceptación:
+Pendiente de aclaración

@@ -1,0 +1,16 @@
+Resumen de las funciones identificadas, sin añadir funciones nuevas:
+•	RF-001: Aumentar la visibilidad de la empresa
+•	RF-002: El sistema deberá permitir a los usuarios registrarse en las redes sociales.
+•	RF-003: El sistema deberá mostrar una lista de las redes sociales en las que el usuario está conectado.
+•	RF-004: El sistema deberá permitir a los usuarios compartir contenido en las redes sociales.
+•	RF-005: El sistema deberá existir para atender a grupos de clientes o mercados específicos a través de las redes sociales.
+•	RF-006: El sistema deberá considerar plataformas de redes sociales específicas como Instagram, Facebook o TikTok.
+•	RF-007: Contar con un plan acorto plazo puede facilitar considerablemente la implementación.
+•	RF-008: El sistema deberá reestructurar completamente nuestro sistema de reservas y administración.
+•	RF-009: El sistema deberá contar con una base de datos centralizada.
+•	RF-010: El sistema deberá ofrecer integración con los sistemas existentes
+•	RF-011: El sistema deberá permitir accesibilidad desde dispositivos móviles
+•	RF-012: El sistema deberá ofrecer funcionalidades de generación de informes
+•	RF-013: El sistema deberá realizar las capacitaciones internamente mediante instructores propios o planeas recurrir a proveedores externos de capacitación.
+•	RF-014: Existen periodos o intervalos de tiempo específicos, en los que deseas programar estas capacitaciones para no interrumpir las operaciones actuales de tus estaciones de esquí.
+•	RF-015: El sistema deberá garantizar que siempre haya suficiente personal disponible para realizar las capacitaciones por grupos de manera escalonada.

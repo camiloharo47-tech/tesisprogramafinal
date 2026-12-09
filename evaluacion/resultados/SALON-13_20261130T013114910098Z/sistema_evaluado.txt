@@ -1,0 +1,41 @@
+•	RF-001: El sistema deberá hacer que el trabajo en el salón sea más rápido, eficiente y sencillo.
+•	RF-002: El sistema deberá tener un sistema de reservas para nuestros clientes
+•	RF-003: El sistema deberá tener una visión clara de los registros del negocio
+•	RF-004: El sistema deberá Realizar un seguimiento de nuestros ministros.
+•	RF-005: El sistema deberá presentar toda esta información mediante informes y gráficos para analizar el negocio.
+•	RF-006: El sistema deberá gestionar cuando y qué cliente acudirá al salón
+•	RF-007: El sistema deberá gestionar cuando un cliente cancela una cita
+•	RF-008: El sistema deberá gestionar cuáles de nuestros empleados estarán disponibles
+•	RF-009: El sistema deberá gestionar qué empleado prefiere cada cliente para recibir su atención
+•	RF-010: El sistema deberá eliminar su registro si una persona solicita abandonar el servicio.
+•	RF-011: El sistema deberá comprender la situación financiera y el rendimiento de los empleados.
+•	RF-012: El sistema deberá permitir a un cliente seleccionar si le gustó el servicio, si estuvo bien o si fue malo con un solo clic en un botón.
+•	RF-013: El sistema deberá analizar los comentarios para identificar patrones comunes o áreas específicas de preocupación.
+•	RF-014: El sistema deberá organizar sesiones de capacitación para el personal basadas en estos comentarios e invitar a los clientes a proporcionar sugerencias más detalladas si están dispuestos a hacerlo, son estrategias eficaces.
+•	RF-015: El sistema deberá informar sobre los niveles de existencias del inventario.
+•	RF-016: El sistema deberá realizar un escaneo de los productos recibidos para incorporarlos a una lista.
+•	RF-017: El sistema deberá utilizar algún software o herramienta específica para la gestión del inventario o de las reservas con la que les gustaría integrar este nuevo sistema.
+•	RF-018: El sistema deberá acceder al sistema mediante una aplicación de escritorio.
+•	RF-019: El sistema deberá acceder desde dispositivos móviles.
+•	RF-020: El sistema deberá permitir chatear con los demás empleados para comunicarse rápidamente si alguien está enfermo o sucede algo similar.
+•	RF-021: El sistema deberá permitir chats grupales.
+•	RF-022: El sistema deberá permitir el intercambio de archivos.
+•	RF-023: El sistema deberá permitir actualizaciones de estado, como disponible o ocupado.
+•	RF-024: Deberían ser cinco personas las que necesiten acceso, pero no debería ser demasiado complicado ampliar el sistema.
+•	RF-025: Eso sería conveniente, pero este proyecto no debería ser demasiado costoso.
+•	RF-026: Mantener los costos bajo controles una preocupación común.
+•	RF-027: Comenzar con una versión básica del sistema que incluya las funcionalidades esenciales y posteriormente incorporar otras funcionalidades de manera gradual, como los recursos de capacitación según sea necesario.
+•	RF-028: Una estrategia como esta coincidiría con sus consideraciones presupuestarias o tienen un presupuesto específico que desean respetar.
+•	RF-029: El sistema deberá tener en cuenta los horarios tanto de los clientes como de los empleados.
+•	RF-030: El sistema deberá realizar un seguimiento de los datos financieros, incluidos los ingresos, los gastos y las ganancias.
+•	RF-031: El sistema deberá monitorear el rendimiento de los empleados, considerando las horas trabajadas y las valoraciones de los clientes sobre los servicios recibidos.
+•	RF-032: El sistema deberá recopilar comentarios anónimos
+•	RF-033: Análizar las valoraciones negativas para mejorar la calidad de los servicios.
+•	RF-034: El sistema deberá mantener una lista de existencias con funcionalidades de escaneo.
+•	RF-035: Proporcionar notificaciones cuando los suministros estén por agotarse
+•	RF-036: Proporcionar recomendaciones de precios para realizar nuevos pedidos
+•	RF-037: El sistema deberá incorporar una función de chat para facilitar la comunicación rápida entre los empleados.
+•	RF-038: El sistema deberá incluir funcionalidades como chats grupales y actualizaciones de estado, por ejemplo, disponible o ocupado.
+•	RF-039: El sistema deberá tener una aplicación de escritorio y acceso opcional desde dispositivos móviles.
+•	RF-040: El sistema deberá permitir el acceso a cinco empleados con opciones de escalabilidad.
+•	RF-041: El sistema deberá buscar una solución económicamente eficiente con la posibilidad de incorporar tutoriales o guías de usuario.
